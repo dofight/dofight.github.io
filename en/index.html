@@ -92,6 +92,9 @@ kbd{font:600 .88em var(--body);background:var(--bar);border:1px solid var(--line
 .btn{display:inline-flex;align-items:center;gap:10px;background:var(--gold);color:#1e2831;font-weight:700;font-size:17px;text-decoration:none;padding:13px 22px;border-radius:10px}
 .btn:hover{filter:brightness(1.08)}
 .btn svg{flex:none}
+.btn.ghost{background:none;color:var(--gold);border:1.5px solid var(--gold);padding:11.5px 20.5px;margin-left:10px}
+.btn.ghost:hover{filter:none;background:var(--gold-soft)}
+@media (max-width:520px){.btn.ghost{margin:10px 0 0}}
 .facts{color:var(--muted);font-size:14.5px;margin:14px 0 0}
 .promise{margin-top:26px;padding:12px 14px;border-left:3px solid var(--gold);background:var(--gold-soft);border-radius:0 8px 8px 0;font-size:15.5px;max-width:52ch}
 .promise a{white-space:nowrap;font-weight:600}
@@ -162,6 +165,8 @@ kbd{font:600 .88em var(--body);background:var(--bar);border:1px solid var(--line
 .need{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin-bottom:26px;font-size:15.5px}
 .need p{margin:0}
 .need p+p{margin-top:8px}
+.web{margin:-8px 0 22px;font-size:15.5px;color:var(--muted)}
+.web a{font-weight:600;white-space:nowrap}
 .steps{list-style:none;margin:0;padding:0;counter-reset:s;display:grid;gap:18px;max-width:70ch}
 .steps li{counter-increment:s;position:relative;padding-left:48px}
 .steps li::before{content:counter(s);position:absolute;left:0;top:0;width:32px;height:32px;border-radius:50%;background:var(--gold-soft);color:var(--gold);font-weight:700;display:grid;place-items:center}
@@ -221,10 +226,10 @@ document.addEventListener("loadeddata", function (e) {
   <div class="wrap">
     <a class="brand" href="#top"><img src="/images/logo.png" alt="" width="32" height="32">Dofight</a>
     <nav lang="fr" aria-label="Sections">
-      <a href="#features">Fonctions</a><a href="#reads">Ce qu'il lit</a><a href="#install">Installation</a><a href="#faq">Questions</a>
+      <a href="#features">Fonctions</a><a href="#reads">Ce qu'il lit</a><a href="#install">Installation</a><a href="#faq">Questions</a><a href="/app/">Version web</a>
     </nav>
     <nav lang="en" aria-label="Sections">
-      <a href="#features">Features</a><a href="#reads">What it reads</a><a href="#install">Install</a><a href="#faq">FAQ</a>
+      <a href="#features">Features</a><a href="#reads">What it reads</a><a href="#install">Install</a><a href="#faq">FAQ</a><a href="/app/?lang=en">Web version</a>
     </nav>
     <div class="toplinks">
       <a class="tl tl-discord" href="https://discord.gg/G8G4cyvpx6" title="Discord"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M20.317 4.3698a19.7913 19.7913 0 00-4.8851-1.5152.0741.0741 0 00-.0785.0371c-.211.3753-.4447.8648-.6083 1.2495-1.8447-.2762-3.68-.2762-5.4868 0-.1636-.3933-.4058-.8742-.6177-1.2495a.077.077 0 00-.0785-.037 19.7363 19.7363 0 00-4.8852 1.515.0699.0699 0 00-.0321.0277C.5334 9.0458-.319 13.5799.0992 18.0578a.0824.0824 0 00.0312.0561c2.0528 1.5076 4.0413 2.4228 5.9929 3.0294a.0777.0777 0 00.0842-.0276c.4616-.6304.8731-1.2952 1.226-1.9942a.076.076 0 00-.0416-.1057c-.6528-.2476-1.2743-.5495-1.8722-.8923a.077.077 0 01-.0076-.1277c.1258-.0943.2517-.1923.3718-.2914a.0743.0743 0 01.0776-.0105c3.9278 1.7933 8.18 1.7933 12.0614 0a.0739.0739 0 01.0785.0095c.1202.099.246.1981.3728.2924a.077.077 0 01-.0066.1276 12.2986 12.2986 0 01-1.873.8914.0766.0766 0 00-.0407.1067c.3604.698.7719 1.3628 1.225 1.9932a.076.076 0 00.0842.0286c1.961-.6067 3.9495-1.5219 6.0023-3.0294a.077.077 0 00.0313-.0552c.5004-5.177-.8382-9.6739-3.5485-13.6604a.061.061 0 00-.0312-.0286zM8.02 15.3312c-1.1825 0-2.1569-1.0857-2.1569-2.419 0-1.3332.9555-2.4189 2.157-2.4189 1.2108 0 2.1757 1.0952 2.1568 2.419 0 1.3332-.9555 2.4189-2.1569 2.4189zm7.9748 0c-1.1825 0-2.1569-1.0857-2.1569-2.419 0-1.3332.9554-2.4189 2.1569-2.4189 1.2108 0 2.1757 1.0952 2.1568 2.419 0 1.3332-.946 2.4189-2.1568 2.4189Z"/></svg><span>Discord</span></a>
@@ -251,7 +256,7 @@ document.addEventListener("loadeddata", function (e) {
       <a class="btn" href="https://github.com/dofight/dofight/releases/latest">
         <svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M9 2v9m0 0L5 7.2M9 11l4-3.8M3 15h12" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
         <span lang="fr">Télécharger pour Windows ou Mac</span><span lang="en">Download for Windows or Mac</span>
-      </a>
+      </a><a class="btn ghost" lang="fr" href="/app/">Essayer dans le navigateur</a><a class="btn ghost" lang="en" href="/app/?lang=en">Try it in your browser</a>
       <p class="facts" lang="fr">Gratuit · Open source · Windows 10 et 11 · macOS 14 et plus</p>
       <p class="facts" lang="en">Free · Open source · Windows 10 and 11 · macOS 14 and later</p>
 
@@ -415,6 +420,8 @@ document.addEventListener("loadeddata", function (e) {
     <h2 lang="en">Install</h2>
     <p class="lead" lang="fr">Dofight à installer, puis deux réglages à faire dans Dofus.</p>
     <p class="lead" lang="en">Install Dofight, then change two settings in Dofus.</p>
+    <p class="web" lang="fr">Pas envie d'installer ? La version web donne la recherche, sans rien lire de ton écran : <a href="/app/">Essayer dans le navigateur</a>.</p>
+    <p class="web" lang="en">Rather not install? The web version gives you the search, and reads nothing on your screen: <a href="/app/?lang=en">Try it in your browser</a>.</p>
 
     <div class="need" lang="fr">
       <p><strong>Avant de commencer :</strong> Dofus 3 (en français ou en anglais), sur Windows 10 ou 11, ou sur un Mac avec macOS 14 ou plus récent.</p>
@@ -462,7 +469,8 @@ document.addEventListener("loadeddata", function (e) {
     <div class="faq" lang="fr">
       <details id="faq-allowed"><summary>C'est autorisé ?</summary><div>
         <p>Dofight n'est ni un bot ni un mod : il ne clique pas, n'envoie rien au jeu et ne modifie rien. Il lit uniquement le coin en haut à gauche de la fenêtre Dofus (et, en mode Songes, les infobulles de groupes de monstres, où qu'elles soient dans la fenêtre) et affiche des informations publiques (données du jeu, guides).</p>
-        <p>C'est un outil fait par des fans, sans lien avec Ankama, qui ne l'a ni validé ni approuvé : tu l'utilises sous ta propre responsabilité.</p></div></details>
+        <p>C'est un outil fait par des fans, sans lien avec Ankama, qui ne l'a ni validé ni approuvé : tu l'utilises sous ta propre responsabilité.</p>
+        <p>Les règles d'Ankama (<a href="https://www.dofus.com/fr/cgu">CGU</a>, art. 5.2.5, et <a href="https://www.dofus.com/fr/mmorpg/communaute/reglement">règlement de DOFUS</a>) interdisent les programmes tiers non autorisés, sous peine de bannissement définitif, et ne nomment pas la lecture d'écran : les textes, cités, et notre avis sont sur <a href="/app/#ankama">cette page</a>. La version web, elle, ne lit rien.</p></div></details>
       <details id="faq-reads"><summary>Que lit Dofight, et quand ?</summary><div>
         <p>Le coin en haut à gauche de la fenêtre Dofus (la barre d'icônes, le nom de la sous-zone et les coordonnées de la carte), et seulement quand Dofus est au premier plan. En combat, il lit surtout la barre d'icônes ; s'il ne connaît pas encore ta sous-zone (Dofight ouvert en plein combat), il relit le nom de la sous-zone plus souvent, jusqu'à la trouver. En mode Songes, hors combat, quand ta souris s'arrête, il cherche les infobulles de groupes de monstres dans toute la fenêtre du jeu : elles s'affichent où se trouve le groupe, et le jeu peut toutes les montrer d'un coup. Il n'en retient que leur texte, et rien d'autre de l'écran n'est gardé ni envoyé : ni le tchat, ni les noms de joueurs, de guilde ou d'alliance, ni ton inventaire.</p>
         <p>Tu peux tout couper dans Paramètres → « Lecture de l'écran » : Dofight ne capture alors la fenêtre Dofus que lorsque tu cliques sur « Scanner ma sous-zone ». <a href="#reads">Le détail est plus haut.</a></p></div></details>
@@ -498,7 +506,8 @@ document.addEventListener("loadeddata", function (e) {
     <div class="faq" lang="en">
       <details data-q="faq-allowed"><summary>Is it allowed?</summary><div>
         <p>Dofight isn't a bot or a mod: it doesn't click, sends nothing to the game and changes nothing. It only reads the top-left corner of the Dofus window (and, in Dreams mode, monster group tooltips, wherever they are in the window) and shows public information (game data, guides).</p>
-        <p>It's a fan-made tool, not affiliated with, reviewed or approved by Ankama: you use it at your own risk.</p></div></details>
+        <p>It's a fan-made tool, not affiliated with, reviewed or approved by Ankama: you use it at your own risk.</p>
+        <p>Ankama's rules (the <a href="https://www.dofus.com/fr/cgu">terms of use</a>, art. 5.2.5, and the <a href="https://www.dofus.com/fr/mmorpg/communaute/reglement">DOFUS rules</a>, in French) forbid unauthorised third-party programs, with a permanent ban as the sanction, and do not name screen reading: the texts, quoted, and our view are on <a href="/app/?lang=en#ankama">this page</a>. The web version reads nothing.</p></div></details>
       <details data-q="faq-reads"><summary>What does Dofight read, and when?</summary><div>
         <p>The top-left corner of the Dofus window (the icon bar, the subarea name and the map coordinates), and only while Dofus is in the foreground. In a fight it mostly reads the icon bar; if it doesn't know your subarea yet (Dofight opened mid-fight), it re-reads the subarea name more often until it finds it. In Dreams mode, out of a fight, when your mouse stops, it looks for monster group tooltips anywhere in the game window: they appear where the group is, and the game can show them all at once. It keeps only their text, and nothing else on screen is kept or sent: not the chat, not player, guild or alliance names, not your inventory.</p>
         <p>You can turn it all off in Settings → “Screen reading”: Dofight then captures the Dofus window only when you click “Scan my subarea”. <a href="#reads">The details are above.</a></p></div></details>
