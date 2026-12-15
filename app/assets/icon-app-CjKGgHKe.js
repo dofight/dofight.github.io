@@ -1,0 +1,1 @@
+var e=`/app/assets/icon-app-bbJQrgis.png`;export{e as t};
