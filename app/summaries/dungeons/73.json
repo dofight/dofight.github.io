@@ -1,0 +1,168 @@
+{
+ "dungeonId": 73,
+ "dungeon": "Aquadôme de Merkator",
+ "guide": "https://www.dofuspourlesnoobs.com/aquadocircme-de-merkator.html",
+ "guideUpdated": "04/10/2025",
+ "mechanics": [
+  "gen-73-room"
+ ],
+ "status": "draft",
+ "strategy": "Tous les monstres sont Indéplaçables. Quand un monstre est frappé au CaC, il repousse de 3 cases, en poussée forcée, ceux autour de lui. Qui tente de retirer des PM à un monstre se fait voler de la vie en Feu.",
+ "monsters": {
+  "3534": {
+   "tags": [
+    {
+     "id": "ranged_resist",
+     "param": "50 %"
+    },
+    {
+     "id": "moves",
+     "param": "attire en croix vers soi"
+    },
+    {
+     "id": "removes",
+     "param": "PM et 50 % des PV max"
+    },
+    {
+     "id": "inflicts",
+     "param": "Pesanteur au CaC"
+    },
+    {
+     "id": "revives",
+     "param": "le dernier mort, à 50 % PV"
+    }
+   ],
+   "detail": "Il subit moitié moins de dommages à distance et gagne 2 % de Dommages finaux pour 3 tours par coup à distance reçu, sans limite de cumul. Torpillage de glace (CaC) retire 50 % des PV max de sa cible pour 1 tour et la met en Pesanteur.",
+   "mechanics": [
+    "gen-73-3534"
+   ],
+   "deductions": [
+    {
+     "text": "Le frapper au CaC plutôt qu'à distance : à distance, il subit moitié moins de dommages et cumule des Dommages finaux. Au CaC, gare à la poussée de Mer Kantile.",
+     "status": "validé"
+    }
+   ]
+  },
+  "3535": {
+   "tags": [
+    {
+     "id": "moves_you",
+     "param": "attire près de soi, -4 PM"
+    },
+    {
+     "id": "moves",
+     "param": "échange de place"
+    },
+    {
+     "id": "inflicts",
+     "param": "Pesanteur"
+    }
+   ],
+   "detail": "Par ici échange sa place avec sa cible et attire tes personnages en croix de 10 cases autour de la case visée, mis en Pesanteur et à -4 PM. Au tour suivant, Les feux de la mer frappe en Feu tous ceux de 1 à 4 cases de lui, monstres compris.",
+   "mechanics": [
+    "gen-73-3535"
+   ],
+   "deductions": [
+    {
+     "text": "attire près de soi, -4 PM",
+     "status": "validé"
+    },
+    {
+     "text": "À 5 cases de lui, ni Les feux de la mer (1 à 4 cases) ni Perforage (6 cases et plus) ne touchent.",
+     "status": "validé"
+    },
+    {
+     "text": "Plus il a perdu de PV, plus Perforage frappe fort : une fois qu'on l'attaque, le tuer dans le même tour.",
+     "status": "à vérifier"
+    }
+   ]
+  },
+  "3538": {
+   "tags": [
+    {
+     "id": "removes",
+     "param": "PO"
+    },
+    {
+     "id": "moves",
+     "param": "repousse"
+    },
+    {
+     "id": "heals",
+     "param": "tous à 5 cases ou plus de lui"
+    }
+   ],
+   "detail": "Le tour après Campeur et sans reproches : -10 PM, Moule Chote +210 dégâts de base, 1000 Dommages Poussée (désenvoûtable). Pendant 1 tour dès ce sort, chaque dommage de poussée subi (2 par tour au plus) soigne de 10 % ceux à 5 cases ou plus.",
+   "mechanics": [
+    "gen-73-3538"
+   ],
+   "deductions": [
+    {
+     "text": "Le tour suivant, se cacher de sa ligne de vue ou rester à moins de 5 cases de lui : Moule Chote (+210 dégâts de base) se lance de 5 à 12 cases et il a -10 PM.",
+     "status": "à vérifier"
+    }
+   ]
+  },
+  "3542": {
+   "tags": [
+    {
+     "id": "moves_you",
+     "param": "à ta case de début de tour"
+    },
+    {
+     "id": "team_damage",
+     "param": "à 4 cases si frappé à distance"
+    },
+    {
+     "id": "moves",
+     "param": "attire"
+    },
+    {
+     "id": "inflicts",
+     "param": "Pesanteur"
+    }
+   ],
+   "detail": "Pendant 2 tours après Flou de mer, qui le frappe à distance (5 fois par tour au plus) est téléporté à sa case de début de tour, Indéplaçable 1 tour. Les dommages du coup sont répercutés en Neutre sur ceux à exactement 4 cases.",
+   "deductions": [
+    {
+     "text": "à ta case de début de tour",
+     "status": "validé"
+    }
+   ]
+  },
+  "3543": {
+   "tags": [
+    {
+     "id": "one_shot",
+     "param": "finir son tour sur son glyphe"
+    },
+    {
+     "id": "glyphs",
+     "param": "tue qui y finit son tour"
+    },
+    {
+     "id": "buffs_allies",
+     "param": "si frappé à distance"
+    }
+   ],
+   "detail": "Le glyphe de Glycol Roulé (croix de 6 cases, 3 tours) tue qui y finit son tour. Pendant 2 tours après Prédateur de gloire, chaque coup à distance reçu (3 par tour au plus) donne 100 Dommages et 1 PM aux monstres à 8 cases ou plus."
+  },
+  "3544": {
+   "tags": [
+    {
+     "id": "moves",
+     "param": "attire puis repousse"
+    },
+    {
+     "id": "erodes",
+     "param": "30 %"
+    },
+    {
+     "id": "buffs_allies",
+     "param": "bouclier si frappé au CaC"
+    }
+   ],
+   "detail": "Relou de mer lui donne 1000 Dommages Poussée pour 2 tours (désenvoûtable). Pendant ces 2 tours, quand il est frappé au CaC, les monstres à 1, 3 ou 5 cases de lui gagnent 1500 de bouclier, tes personnages à ces distances 500."
+  }
+ }
+}

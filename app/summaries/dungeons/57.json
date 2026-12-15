@@ -1,0 +1,181 @@
+{
+ "dungeonId": 57,
+ "dungeon": "Hypogée de l'Obsidiantre",
+ "guide": "https://www.dofuspourlesnoobs.com/hypogeacutee-de-lobsidiantre.html",
+ "guideUpdated": "15/04/2018",
+ "status": "draft",
+ "strategy": "Le Crapeur attire. L'Atomystique ressuscite le dernier monstre mort en état Zombi, avec 10 % de ses PV : le Zombi meurt avec celui qui l'a ressuscité. Un Zombi sous Neuthron frappe en Feu autour de lui en mourant.",
+ "monsters": {
+  "2924": {
+   "tags": [
+    {
+     "id": "invulnerable",
+     "param": "sauf poussée à son contact"
+    },
+    {
+     "id": "summons",
+     "param": "Pougnette, si invulnérable"
+    },
+    {
+     "id": "revives",
+     "param": "avec 10 % de leurs PV"
+    },
+    {
+     "id": "moves",
+     "param": "échange de place"
+    },
+    {
+     "id": "heals",
+     "param": "autour d'un monstre poussé"
+    }
+   ],
+   "detail": "L'état Invulnérable est retiré 3 tours quand un de tes personnages subit des dommages de poussée collé à l'Obsidiantre. Invulnérable, il invoque une Pougnette s'il n'y en a pas.",
+   "mechanics": [
+    "gen-57-2924"
+   ],
+   "deductions": [
+    {
+     "text": "Quand un de tes personnages subit des dommages de poussée collé à l'Obsidiantre, l'état Invulnérable est retiré 3 tours",
+     "status": "validé"
+    }
+   ]
+  },
+  "2951": {
+   "tags": [
+    {
+     "id": "team_damage",
+     "param": "à 8 cases ou plus, à son tour 5"
+    }
+   ],
+   "detail": "Elle ne se déplace pas. Frappée, elle inflige des dommages Terre à tes personnages dans un cercle de 5 cases autour d'elle. À son 5e tour, elle frappe en Feu tes personnages à 8 cases ou plus d'elle, puis meurt.",
+   "deductions": [
+    {
+     "text": "à 8 cases ou plus, à son tour 5",
+     "status": "validé"
+    }
+   ]
+  },
+  "2865": {
+   "tags": [
+    {
+     "id": "moves",
+     "param": "attire"
+    },
+    {
+     "id": "removes",
+     "param": "PA autour de soi, se cumule"
+    },
+    {
+     "id": "buffs_allies",
+     "param": "PM et Dommages"
+    }
+   ],
+   "detail": "Crapture attire sa cible de 8 cases vers lui ; elle subit des dommages Eau 3 tours plus tard. Crapitulation soigne un autre monstre, lui donne des PM et des Dommages (désenvoûtables) et l'attire."
+  },
+  "2866": {
+   "tags": [
+    {
+     "id": "revives",
+     "param": "avec 10 % de leurs PV"
+    },
+    {
+     "id": "buffs_allies",
+     "param": "ses Zombis"
+    },
+    {
+     "id": "inflicts",
+     "param": "Affaibli au CaC"
+    }
+   ],
+   "detail": "Il ressuscite le dernier monstre mort en état Zombi, qui meurt avec lui. Neuthron donne des Dommages à un Zombi (désenvoûtable). Si ce Zombi meurt dans les 2 tours, il frappe en Feu tes personnages et les monstres à 2 cases ou moins."
+  },
+  "2867": {
+   "tags": [
+    {
+     "id": "erodes",
+     "param": "au CaC, se cumule"
+    },
+    {
+     "id": "heals",
+     "param": "ses alliés"
+    },
+    {
+     "id": "moves_self",
+     "param": "se téléporte"
+    }
+   ],
+   "detail": "Démère dure 2 tours sur un autre monstre (désenvoûtable). À chaque dommage subi, il a une chance sur deux d'en être soigné, sinon il le subit doublé. En coup critique : soigné du double, sinon dommages x4."
+  },
+  "2868": {
+   "tags": [
+    {
+     "id": "steals",
+     "param": "PO, se cumule"
+    },
+    {
+     "id": "removes",
+     "param": "Fuite, se cumule"
+    }
+   ],
+   "detail": "Fumigène minimise les effets aléatoires d'un de tes personnages pendant 2 tours : ses dommages et soins prennent la valeur la plus basse.",
+   "deductions": [
+    {
+     "text": "ses dommages et soins prennent la valeur la plus basse",
+     "status": "validé"
+    }
+   ]
+  },
+  "2869": {
+   "tags": [
+    {
+     "id": "steals",
+     "param": "PM"
+    },
+    {
+     "id": "heals",
+     "param": "ses alliés si frappé"
+    }
+   ],
+   "detail": "Après Soufre douleur, pendant 1 tour, chaque coup qu'il reçoit soigne les monstres dans un cercle de 3 cases autour de lui."
+  },
+  "2938": {
+   "tags": [
+    {
+     "id": "poison_ap",
+     "param": "Feu"
+    },
+    {
+     "id": "erodes",
+     "param": "toute l'équipe, tout le combat"
+    },
+    {
+     "id": "removes",
+     "param": "Résistance Feu et Terre"
+    },
+    {
+     "id": "no_ap_mp_removal",
+     "param": "un retrait de PM le soigne"
+    },
+    {
+     "id": "inflicts",
+     "param": "Corrompu, toute l'équipe"
+    },
+    {
+     "id": "reflect"
+    }
+   ],
+   "detail": "Un retrait de PM, même esquivé, le soigne et lui donne des Dommages ; être déplacé le soigne et lui donne de l'Intelligence. Dès le tour 4, Jugement de Gros Med retire 50 % de Résistance Feu et Terre, puis ses poisons Feu frappent.",
+   "deductions": [
+    {
+     "text": "Dès le tour 4, Jugement de Gros Med retire 50 % de Résistance Feu et Terre, puis ses poisons Feu frappent",
+     "status": "validé"
+    }
+   ]
+  }
+ },
+ "bossSummons": {
+  "2924": [
+   2951
+  ]
+ }
+}

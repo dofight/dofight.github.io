@@ -1,0 +1,129 @@
+{
+ "dungeonId": 107,
+ "dungeon": "Belvédère d'Ilyzaelle",
+ "guide": "https://www.dofuspourlesnoobs.com/belvedere-d-ilyzaelle.html",
+ "guideUpdated": "?",
+ "roomTags": [
+  {
+   "id": "state",
+   "param": "Brûlure si on déplace un monstre"
+  }
+ ],
+ "status": "draft",
+ "strategy": "Un personnage qui déplace un monstre (pousse, attire, échange, porte) ou tente de lui retirer des PM prend l'état Brûlure. Chaque Brûlâme a un sort qui n'agit que sur un personnage qui a l'état Brûlure, et le lui retire.",
+ "monsters": {
+  "4967": {
+   "tags": [
+    {
+     "id": "invulnerable",
+     "param": "3 tours à 75 % et à 50 % PV"
+    },
+    {
+     "id": "kill_condition",
+     "param": "le faire passer sous 50 % PV"
+    },
+    {
+     "id": "phase",
+     "param": "à 75 % et à 50 % PV"
+    },
+    {
+     "id": "summons",
+     "param": "Brûlâmes tous les 3 tours"
+    },
+    {
+     "id": "moves",
+     "param": "attire l'équipe tous les 3 tours"
+    },
+    {
+     "id": "glyphs",
+     "param": "aura qui aide tes personnages"
+    },
+    {
+     "id": "buffs_allies",
+     "param": "Vitalité, PM aux seuils"
+    },
+    {
+     "id": "erodes",
+     "param": "se cumule"
+    },
+    {
+     "id": "inflicts",
+     "param": "Pacifiste 1 tour"
+    }
+   ],
+   "detail": "À 75 % puis à 50 % de ses PV, elle prend l'état Défense des Rois : invulnérable, sans PM ni sorts, jusqu'à la fin de son 2e tour, puis invulnérable 1 tour. Quand l'état pris à 50 % prend fin, elle tue tous les monstres et elle-même.",
+   "mechanics": [
+    "gen-107-4967"
+   ]
+  },
+  "4968": {
+   "tags": [
+    {
+     "id": "buffs_allies",
+     "param": "+400 Puissance, désenvoûtable"
+    },
+    {
+     "id": "removes",
+     "param": "PA, se cumule"
+    },
+    {
+     "id": "removes",
+     "param": "Critique si état Brûlure"
+    }
+   ],
+   "detail": "Flâmi met l'état Flâmi sur lui et un autre monstre, Ilyzaelle comprise : 2 tours, ils partagent les dommages subis. Sur un personnage qui a l'état Brûlure, Doublâme lui retire 50 % de Critique et l'état."
+  },
+  "4969": {
+   "tags": [
+    {
+     "id": "steals",
+     "param": "PM en zone, se cumule"
+    }
+   ],
+   "detail": "Combustions en chaîne frappe en Feu chaque personnage d'une croix de 2 cases et ceux en croix de 2 autour de chacun. Combustion spontanée frappe ceux en croix de 2 autour d'un personnage qui a l'état Brûlure, pas lui, et lui retire l'état."
+  },
+  "4970": {
+   "tags": [
+    {
+     "id": "inflicts",
+     "param": "Insoignable 1 tour"
+    },
+    {
+     "id": "steals",
+     "param": "Puissance, se cumule"
+    }
+   ],
+   "detail": "Les dommages de Bouillie dépendent des PM qu'il reste à l'Esprigné. Sur un personnage qui a l'état Brûlure, Sens spectral lui retire l'état, le met à tes personnages autour de lui (cercle de 2 cases) et révèle les invisibles."
+  },
+  "4971": {
+   "tags": [
+    {
+     "id": "steals",
+     "param": "4 PM si état Brûlure"
+    },
+    {
+     "id": "inflicts",
+     "param": "Pesanteur 1 tour"
+    },
+    {
+     "id": "moves_self",
+     "param": "se téléporte, avance au contact"
+    },
+    {
+     "id": "removes",
+     "param": "Critique, se cumule"
+    }
+   ],
+   "detail": "Avec Revenant, sur un personnage en ligne avec lui qui a l'état Brûlure, le Feutôme avance à son contact, lui vole 4 PM et lui retire l'état Brûlure."
+  },
+  "4972": {
+   "tags": [
+    {
+     "id": "moves",
+     "param": "ramène où son tour a commencé"
+    }
+   ],
+   "detail": "Fin de tour sans Boule d'eau : +3 PM (2 tours) et +100 % de dommages finaux (4 tours). Lance lumière ramène un personnage qui a l'état Brûlure à sa case de début de tour, lui retire l'état ; celui-ci subit x150 % de dommages 2 tours."
+  }
+ }
+}

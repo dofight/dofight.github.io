@@ -1,0 +1,82 @@
+{
+ "zone": "Expédition - Caverne du Koulosse",
+ "dungeonId": 30,
+ "dungeon": "Caverne du Koulosse",
+ "guide": "https://www.dofuspourlesnoobs.com/caverne-du-koulosse.html",
+ "guideUpdated": "?",
+ "status": "draft",
+ "strategy": "",
+ "monsters": {
+  "7896": {
+   "tags": [
+    {
+     "id": "one_shot",
+     "param": "en Kewlitude, aligné, si frappé"
+    },
+    {
+     "id": "invulnerable",
+     "param": "sauf Métamorphine ou poussée"
+    },
+    {
+     "id": "inflicts",
+     "param": "Pacifiste et -100 PA si aligné"
+    },
+    {
+     "id": "buffs_allies",
+     "param": "alignés avec lui, si frappé"
+    },
+    {
+     "id": "moves",
+     "param": "attire ; échange avec un monstre"
+    },
+    {
+     "id": "steals",
+     "param": "2 PM, se cumule"
+    },
+    {
+     "id": "summons",
+     "param": "Bouftou des cavernes"
+    },
+    {
+     "id": "invisible",
+     "param": "1 tour"
+    }
+   ],
+   "detail": "Il a 100 % de résistances, mais 0 % aux dommages de poussée. Au début de son tour, chaque entité transformée par Métamorphine baisse de 20 % les résistances de tous à 1 ou 2 cases d'elle.",
+   "mechanics": [
+    "gen-x-caverne-du-koulosse-7896"
+   ],
+   "deductions": [
+    {
+     "text": "Placer des invocations alignées avec lui, à 2 cases au plus, puis le frapper une fois : transformées, elles baissent ses résistances au début de leur tour.",
+     "status": "validé"
+    },
+    {
+     "text": "Ne pas le frapper de nouveau tant qu'un personnage transformé reste aligné avec lui : ce personnage serait tué.",
+     "status": "validé"
+    },
+    {
+     "text": "Les baisses de 20 % se cumulent sans limite : c'est ce qui fait tomber ses 100 % de résistances.",
+     "status": "validé"
+    }
+   ]
+  },
+  "7897": {
+   "tags": [
+    {
+     "id": "inflicts",
+     "param": "Pesanteur, Affaibli en Kewlitude"
+    },
+    {
+     "id": "removes",
+     "param": "Puissance et Fuite"
+    },
+    {
+     "id": "erodes",
+     "param": "10 % autour de soi"
+    }
+   ],
+   "detail": "En état Kewlitude : Morsure frappe Neutre et met Indéplaçable au lieu de Pesanteur, Crachouille met Affaibli, Bavouille lui donne 300 % de son niveau en bouclier par cible touchée. En Kewlitude maximale : Allégorie de la caverne."
+  }
+ }
+}

@@ -1,0 +1,214 @@
+{
+ "zone": "Expédition de la Bravoure - Ventre de la Baleine",
+ "dungeonId": 84,
+ "dungeon": "Ventre de la Baleine",
+ "guide": "https://www.dofuspourlesnoobs.com/ventre-de-la-baleine.html",
+ "guideUpdated": "05/10/2026",
+ "roomTags": [
+  {
+   "id": "one_shot",
+   "param": "si la Malamibe vit 2 tours"
+  },
+  {
+   "id": "invulnerable",
+   "param": "meurt si condition tenue 3 tours"
+  }
+ ],
+ "mechanics": [
+  "krobes",
+  "gen-x-de-la-bravoure-ventre-de-la-baleine-room"
+ ],
+ "status": "draft",
+ "strategy": "La Malamibe tue toute l'équipe 2 tours après son invocation. Un Krobe frappé lui répercute 200 % des dommages initiaux. Les Krobes hors boss, invulnérables, se tuent au début de leur 4e tour, sauf si leur délai repart.",
+ "monsters": {
+  "3823": {
+   "tags": [
+    {
+     "id": "invulnerable",
+     "param": "jusqu'à sa mort (4e tour)"
+    },
+    {
+     "id": "kill_condition",
+     "param": "3 tours sans aucun soin"
+    },
+    {
+     "id": "summons",
+     "param": "Malamibe"
+    },
+    {
+     "id": "moves",
+     "param": "échange de place"
+    },
+    {
+     "id": "dispels_you",
+     "param": "-1 tour aux effets de sa cible"
+    }
+   ],
+   "detail": "Il se tue au début de son 4e tour. Sa Puissance monte de 150 au début de chacun de ses tours, sans limite. Dès qu'un personnage est soigné, ce délai repart et il perd cette Puissance."
+  },
+  "3824": {
+   "tags": [
+    {
+     "id": "invulnerable",
+     "param": "jusqu'à sa mort (4e tour)"
+    },
+    {
+     "id": "kill_condition",
+     "param": "un personnage au CaC à son tour"
+    },
+    {
+     "id": "summons",
+     "param": "Malamibe"
+    },
+    {
+     "id": "moves",
+     "param": "attire de 3 cases"
+    }
+   ],
+   "detail": "Elle se tue au début de son 4e tour. Ce délai repart si elle est portée, ou si aucun personnage n'est à son contact (croix de 1 case) au début de son tour : elle ne prend alors pas l'état Infection."
+  },
+  "3825": {
+   "tags": [
+    {
+     "id": "invulnerable",
+     "param": "jusqu'à sa mort (4e tour)"
+    },
+    {
+     "id": "kill_condition",
+     "param": "tous à 6 cases ou plus de lui"
+    },
+    {
+     "id": "summons",
+     "param": "Malamibe"
+    },
+    {
+     "id": "dispels_you",
+     "param": "à 6 cases ou plus, à son tour"
+    },
+    {
+     "id": "removes",
+     "param": "PM et PO"
+    },
+    {
+     "id": "moves",
+     "param": "repousse de 3 cases"
+    }
+   ],
+   "detail": "Elle se tue au début de son 4e tour. Ce délai repart si un personnage est à 5 cases ou moins d'elle au début de son tour. Au même moment, elle réduit d'1 tour la durée des effets des personnages à 6 cases ou plus."
+  },
+  "3826": {
+   "tags": [
+    {
+     "id": "invulnerable",
+     "param": "jusqu'à sa mort (4e tour)"
+    },
+    {
+     "id": "kill_condition",
+     "param": "ni déplacer ni retirer ses PM"
+    },
+    {
+     "id": "no_ap_mp_removal",
+     "param": "retirer des PM repousse sa mort"
+    },
+    {
+     "id": "no_summon",
+     "param": "Contamination les tue au CaC"
+    },
+    {
+     "id": "summons",
+     "param": "Malamibe"
+    }
+   ],
+   "detail": "Il se tue au début de son 4e tour ; ce délai repart s'il est déplacé, porté ou visé par un retrait de PM, même esquivé. Chaque dommage de poussée lui retire 1 PM non esquivable, jusqu'à ce qu'il reparte. Boulet Viral frappe selon ses PM."
+  },
+  "3827": {
+   "tags": [
+    {
+     "id": "invulnerable",
+     "param": "jusqu'à sa mort (4e tour)"
+    },
+    {
+     "id": "kill_condition",
+     "param": "Feu, Eau, Air, Terre chaque tour"
+    },
+    {
+     "id": "summons",
+     "param": "Malamibe"
+    },
+    {
+     "id": "removes",
+     "param": "PM"
+    }
+   ],
+   "detail": "Il se tue au début de son 4e tour. Ce délai repart s'il est porté, ou s'il n'a pas été frappé en Feu, Eau, Air et Terre depuis son tour précédent (l'état Infection). Brûlure d'estomac ajoute des dommages de chaque élément subi."
+  },
+  "3828": {
+   "tags": [
+    {
+     "id": "invulnerable",
+     "param": "jusqu'à sa mort"
+    },
+    {
+     "id": "kill_condition",
+     "param": "6 tours en état Infection"
+    },
+    {
+     "id": "glyphs",
+     "param": "dommages Air, Infection sur soi"
+    },
+    {
+     "id": "moves_self",
+     "param": "attiré vers qui le frappe aligné"
+    },
+    {
+     "id": "team_damage",
+     "param": "sort Infection"
+    },
+    {
+     "id": "erodes",
+     "param": "toute l'équipe (sort Infection)"
+    },
+    {
+     "id": "moves",
+     "param": "attire, repousse"
+    },
+    {
+     "id": "removes",
+     "param": "PM, ou PA en état Infection"
+    },
+    {
+     "id": "no_summon",
+     "param": "Infection les tue autour de lui"
+    },
+    {
+     "id": "summons",
+     "param": "Malamibe"
+    }
+   ],
+   "detail": "Il est invulnérable et indéplaçable. Il se tue 6 tours après avoir pris l'état Infection, s'il l'a encore à la fin de chacun de ses tours. Il prend cet état dans un Protoglyphe infectieux. Sa Puissance monte de 100 à chacun de ses tours.",
+   "mechanics": [
+    "gen-x-de-la-bravoure-ventre-de-la-baleine-3828"
+   ],
+   "deductions": [
+    {
+     "text": "Pour lui donner l'état Infection : le frapper en étant aligné avec lui, sur la case voisine d'un Protoglyphe infectieux, pour qu'il soit attiré dessus.",
+     "status": "validé"
+    }
+   ]
+  },
+  "3822": {
+   "tags": [
+    {
+     "id": "one_shot",
+     "param": "toute l'équipe, 2 tours après"
+    }
+   ],
+   "detail": "Statique. 4 000 PV par personnage en vie, 4 000 de moins quand un personnage meurt. Elle ne subit que 50 % des dommages qui la visent, mais 200 % des dommages initiaux d'un Krobe frappé. Elle tue toute l'équipe 2 tours après son invocation."
+  }
+ },
+ "bossSummons": {
+  "3823": [
+   3822
+  ]
+ }
+}

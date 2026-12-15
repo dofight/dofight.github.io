@@ -1,0 +1,104 @@
+{
+ "dungeonId": 54,
+ "dungeon": "Serre du Royalmouth",
+ "guide": "https://www.dofuspourlesnoobs.com/serre-du-royalmouth.html",
+ "guideUpdated": "21/06/2026",
+ "status": "draft",
+ "strategy": "Les Boufmouth donnent aux monstres des boosts désenvoûtables : Dommages Renvoyés, Dommages, PM. Le Boufmouth de guerre retire 50 % de résistances à sa cible pour 1 tour, mais lui donne +50 Dommages par coup reçu.",
+ "monsters": {
+  "2854": {
+   "tags": [
+    {
+     "id": "one_shot",
+     "param": "s'il heurte ou est heurté"
+    },
+    {
+     "id": "invulnerable",
+     "param": "retiré 1 tour s'il est poussé"
+    },
+    {
+     "id": "summons",
+     "param": "un des 4 Boufmouth au hasard"
+    },
+    {
+     "id": "state",
+     "param": "bonus par Boufmouth (4 sortes)"
+    },
+    {
+     "id": "moves",
+     "param": "attire en croix de 3 cases"
+    }
+   ],
+   "detail": "En état Invulnérable tout le combat. Poussé, l'état Invulnérable lui est retiré 1 tour et il gagne 4 PM. S'il subit des dommages de poussée, il tue les personnages en ligne avec lui ; lui et les autres monstres gagnent 100 Dommages.",
+   "mechanics": [
+    "gen-54-2854"
+   ],
+   "deductions": [
+    {
+     "text": "s'il heurte ou est heurté",
+     "status": "validé"
+    },
+    {
+     "text": "Ne pas lui faire heurter un obstacle, un personnage ou un monstre, ni pousser personne contre lui : sinon le choc déclenche Berserkmouth.",
+     "status": "validé"
+    }
+   ]
+  },
+  "2850": {
+   "tags": [
+    {
+     "id": "steals",
+     "param": "PO, se cumule"
+    },
+    {
+     "id": "buffs_allies",
+     "param": "Dommages Renvoyés"
+    }
+   ],
+   "detail": "Il donne des Dommages Renvoyés à un autre monstre pour 1 tour, un boost désenvoûtable. Quand le Royalmouth l'invoque avec Aléamouth, celui-ci gagne 200 Puissance pour tout le combat."
+  },
+  "2851": {
+   "tags": [
+    {
+     "id": "removes",
+     "param": "50 % de résistances"
+    },
+    {
+     "id": "steals",
+     "param": "PM"
+    },
+    {
+     "id": "buffs_allies",
+     "param": "Dommages, cercle de 2 cases"
+    }
+   ],
+   "detail": "Koudblouze retire 50 % de résistances à sa cible 1 tour et se cumule. Hubermouth donne des Dommages 2 tours à lui et aux monstres à 2 cases ou moins, désenvoûtable. Invoqué par Aléamouth, il réduit les dommages subis par le Royalmouth."
+  },
+  "2852": {
+   "tags": [
+    {
+     "id": "removes",
+     "param": "PA au CaC"
+    },
+    {
+     "id": "moves",
+     "param": "pousse de 4 cases"
+    },
+    {
+     "id": "buffs_allies",
+     "param": "3 PM"
+    }
+   ],
+   "detail": "Il donne 3 PM pour 2 tours à un autre monstre, un boost désenvoûtable. Quand le Royalmouth l'invoque avec Aléamouth, celui-ci gagne 20 % Critique et 30 Dommages Critiques."
+  },
+  "2853": {
+   "tags": [
+    {
+     "id": "steals",
+     "param": "200 Agilité"
+    }
+   ],
+   "detail": "Il soigne un autre monstre. Quand le Royalmouth l'invoque avec Aléamouth, celui-ci gagne 1 PM pour tout le combat."
+  }
+ }
+}

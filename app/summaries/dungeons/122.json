@@ -1,0 +1,191 @@
+{
+ "dungeonId": 122,
+ "dungeon": "Dojo du Vent",
+ "guide": "https://www.dofuspourlesnoobs.com/dojo-du-vent.html",
+ "guideUpdated": "?",
+ "status": "draft",
+ "strategy": "Chaque monstre porte l'état Souffle du Wukin (Shihan, Ino-Naru, Kurookin) ou Souffle du Wukang (les autres). Leurs soins et boosts de PM, PO, dommages et Invulnérable à Distance ne vont qu'à l'autre souffle.",
+ "monsters": {
+  "6204": {
+   "tags": [
+    {
+     "id": "ranged_resist",
+     "param": "50 %"
+    },
+    {
+     "id": "state",
+     "param": "Souffle du Wukin"
+    },
+    {
+     "id": "phase",
+     "param": "sous 75 % et 25 % PV"
+    },
+    {
+     "id": "removes",
+     "param": "PM, Fuite et Tacle dans l'aura"
+    },
+    {
+     "id": "moves",
+     "param": "repousse de 3 cases, attire de 1"
+    },
+    {
+     "id": "heals",
+     "param": "Uchiwang, Fangshu, Lichangoro"
+    },
+    {
+     "id": "erodes",
+     "param": "10 %, cumulable 2 fois"
+    }
+   ],
+   "detail": "Il partage les dommages avec le Hanshi. Dans l'aura en ligne de sa Grande Lame du Vent, tes personnages perdent 2 PM, 20 Fuite et 20 Tacle. Les monstres dedans subissent 15 % de dommages en moins.",
+   "mechanics": [
+    "gen-122-6204"
+   ],
+   "deductions": [
+    {
+     "text": "Frapper le Shihan en mêlée et le Hanshi à distance : chacun résiste à 50 % à l'autre forme de dommages.",
+     "status": "validé"
+    }
+   ]
+  },
+  "6212": {
+   "tags": [
+    {
+     "id": "melee_resist",
+     "param": "50 %"
+    },
+    {
+     "id": "state",
+     "param": "Souffle du Wukang"
+    },
+    {
+     "id": "phase",
+     "param": "sous 50 % et 25 % PV"
+    },
+    {
+     "id": "moves",
+     "param": "téléporte, attire de 6 cases"
+    },
+    {
+     "id": "inflicts",
+     "param": "Pesanteur"
+    },
+    {
+     "id": "heals",
+     "param": "Shihan, Ino-Naru, Kurookin"
+    }
+   ],
+   "detail": "Il partage les dommages avec le Shihan. Son Jufang frappe en carré de 2 cases autour de lui, et à son tour suivant. Chaque personnage touché atterrit à 1 à 4 cases de lui, Indéplaçable 1 tour ; le Hanshi gagne 50 Tacle, perd ses PM 1 tour.",
+   "mechanics": [
+    "gen-122-6212"
+   ],
+   "deductions": [
+    {
+     "text": "Pendant 2 tours, le Shihan, l'Ino-Naru ou le Kurookin qui frappe ce personnage est soigné de 75 % des dommages qu'il lui inflige, à chaque coup.",
+     "status": "à vérifier"
+    }
+   ]
+  },
+  "6213": {
+   "tags": [
+    {
+     "id": "state",
+     "param": "Souffle du Wukang"
+    },
+    {
+     "id": "glyphs",
+     "param": "-4 PO"
+    },
+    {
+     "id": "removes",
+     "param": "PA au CaC"
+    },
+    {
+     "id": "moves_self",
+     "param": "avance de 5 cases"
+    }
+   ],
+   "detail": "Son Étreinte du Vent pose une aura de 3 cases pour 3 tours : tes personnages dedans perdent 4 PO et les monstres dedans gagnent 15 Fuite."
+  },
+  "6214": {
+   "tags": [
+    {
+     "id": "state",
+     "param": "Souffle du Wukin"
+    },
+    {
+     "id": "invisible",
+     "param": "les monstres près de son piège"
+    },
+    {
+     "id": "buffs_allies",
+     "param": "PM aux monstres du Wukang"
+    }
+   ],
+   "detail": "Quand un personnage déclenche son piège Stratus, les monstres à 3 cases ou moins du piège deviennent invisibles 1 tour (désenvoûtable). Son Zéphyr donne 3 PM et 25 Esquive PM pour 2 tours à un monstre sans l'état Souffle du Wukin."
+  },
+  "6215": {
+   "tags": [
+    {
+     "id": "state",
+     "param": "Souffle du Wukin"
+    },
+    {
+     "id": "invisible",
+     "param": "après son Rinku"
+    },
+    {
+     "id": "buffs_allies",
+     "param": "dommages, Vitalité, bouclier"
+    },
+    {
+     "id": "removes",
+     "param": "PA"
+    },
+    {
+     "id": "moves",
+     "param": "repousse de 1 case"
+    },
+    {
+     "id": "moves_self",
+     "param": "se téléporte"
+    }
+   ],
+   "detail": "Dès le tour 2, tant qu'il vit, son Rinku donne 15 % de dommages finaux et de Vitalité à un monstre sans l'état Souffle du Wukin. Le Kurookin gagne alors 3 PM et devient invisible au début de ses tours, jusqu'à la mort de ce monstre."
+  },
+  "6216": {
+   "tags": [
+    {
+     "id": "state",
+     "param": "Souffle du Wukang"
+    },
+    {
+     "id": "buffs_allies",
+     "param": "+1 PO aux monstres du Wukin"
+    },
+    {
+     "id": "moves_self",
+     "param": "se téléporte"
+    }
+   ],
+   "detail": "Son Altocumulus donne 1 PO pendant 1 tour aux monstres sans l'état Souffle du Wukang, pour chacun de tes personnages touchés à 2 cases ou moins."
+  },
+  "6217": {
+   "tags": [
+    {
+     "id": "state",
+     "param": "Souffle du Wukang"
+    },
+    {
+     "id": "buffs_allies",
+     "param": "Invulnérable à Distance"
+    },
+    {
+     "id": "moves_self",
+     "param": "se téléporte, échange de place"
+    }
+   ],
+   "detail": "Dès le tour 2, son Vent contraire met un monstre sans l'état Souffle du Wukang dans l'état Invulnérable à Distance pour 2 tours, tant que le Lichangoro vit. Frappé en mêlée, ce monstre échange sa place avec le Lichangoro, qui frappe autour."
+  }
+ }
+}

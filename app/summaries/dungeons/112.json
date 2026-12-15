@@ -1,0 +1,191 @@
+{
+ "dungeonId": 112,
+ "dungeon": "Croquanterie",
+ "guide": "https://www.dofuspourlesnoobs.com/croquanterie.html",
+ "guideUpdated": "07/04/2026",
+ "roomTags": [
+  {
+   "id": "summons",
+   "param": "Pépite croquante quand frappés"
+  }
+ ],
+ "status": "draft",
+ "strategy": "Frappé, chaque monstre sauf le Croqueleur a 50 % de chance d'invoquer une Pépite croquante à 2 cases ; mangée au contact, elle soigne et renforce. Sa mort donne +50 Puissance et un bouclier à tes personnages au contact.",
+ "monsters": {
+  "5664": {
+   "tags": [
+    {
+     "id": "invulnerable",
+     "param": "tout le combat"
+    },
+    {
+     "id": "kill_condition",
+     "param": "tuer la quatrième Pépite"
+    },
+    {
+     "id": "phase",
+     "param": "à la mort de chaque Pépite"
+    },
+    {
+     "id": "summons",
+     "param": "Pépite"
+    },
+    {
+     "id": "poison_ap",
+     "param": "Air"
+    },
+    {
+     "id": "moves",
+     "param": "attire sa cible, repousse"
+    },
+    {
+     "id": "inflicts",
+     "param": "Affaibli, Insoignable, Pesanteur"
+    },
+    {
+     "id": "removes",
+     "param": "PA, PM, Portée, Fuite"
+    },
+    {
+     "id": "erodes",
+     "param": "en Mousse Lavée"
+    }
+   ],
+   "detail": "Invulnérable tout le combat, il meurt avec la quatrième Pépite. Il invoque une Pépite quand il est déplacé dans le tour où il a été frappé dans l'élément de son état : Feu, puis Air, Eau, Terre.",
+   "mechanics": [
+    "gen-112-5664"
+   ],
+   "deductions": [
+    {
+     "text": "Il invoque une Pépite quand il est déplacé dans le tour où il a été frappé dans l'élément de son état",
+     "status": "validé"
+    }
+   ]
+  },
+  "5665": {
+   "tags": [
+    {
+     "id": "invulnerable",
+     "param": "à distance, Pépite 1"
+    },
+    {
+     "id": "ranged_resist",
+     "param": "70 %, 40 %, 10 % (Pépites 2 à 4)"
+    }
+   ],
+   "detail": "Statique. Sa mort fait passer le Croqueleur à l'état suivant ; la mort de la quatrième le tue."
+  },
+  "5677": {
+   "tags": [
+    {
+     "id": "removes",
+     "param": "PA en croix de 1 case"
+    },
+    {
+     "id": "summons",
+     "param": "Pépite croquante si frappé"
+    }
+   ],
+   "detail": "Manger une Pépite croquante lui donne pour 2 tours +1 lancer par tour et +10 Dommages sur Pluie de Pépite."
+  },
+  "5678": {
+   "tags": [
+    {
+     "id": "moves_self",
+     "param": "se téléporte"
+    },
+    {
+     "id": "removes",
+     "param": "PA autour de son arrivée"
+    },
+    {
+     "id": "summons",
+     "param": "Pépite croquante si frappé"
+    }
+   ],
+   "detail": "Mansaut le téléporte et retire des PA à tes personnages en croix de 1 case autour de son arrivée. Manger une Pépite croquante lui donne 50 Puissance et 1 PM pour 2 tours."
+  },
+  "5679": {
+   "tags": [
+    {
+     "id": "moves",
+     "param": "attire de 2 cases vers soi"
+    },
+    {
+     "id": "steals",
+     "param": "Intelligence"
+    },
+    {
+     "id": "removes",
+     "param": "Fuite autour de soi"
+    },
+    {
+     "id": "summons",
+     "param": "Pépite croquante si frappé"
+    }
+   ],
+   "detail": "Attrape Gourmand attire de 2 cases tes personnages en croix jusqu'à 5 cases de lui. Englumauve frappe en vol de vie tes personnages autour de lui. Manger une Pépite croquante lui donne un bouclier et 20 Tacle pour 2 tours."
+  },
+  "5680": {
+   "tags": [
+    {
+     "id": "heals",
+     "param": "les monstres"
+    },
+    {
+     "id": "buffs_allies",
+     "param": "PM, Croqueleur compris"
+    },
+    {
+     "id": "invisible",
+     "param": "en mangeant une Pépite croquante"
+    },
+    {
+     "id": "erodes"
+    },
+    {
+     "id": "summons",
+     "param": "Pépite croquante si frappé"
+    }
+   ],
+   "detail": "Enrobage soigne les monstres en croix de 1 case et leur donne 2 PM. Le Croqueleur reçoit ces 2 PM où qu'il soit (désenvoûtable). Chocoskarfarce : les monstres à 1 ou 2 cases de sa cible sont soignés des dommages qu'elle subit."
+  },
+  "5681": {
+   "tags": [
+    {
+     "id": "poison_mp",
+     "param": "Air"
+    },
+    {
+     "id": "inflicts",
+     "param": "Pesanteur"
+    },
+    {
+     "id": "steals",
+     "param": "Intelligence"
+    },
+    {
+     "id": "state",
+     "param": "Kwakalorie"
+    },
+    {
+     "id": "summons",
+     "param": "Pépite croquante si frappé"
+    }
+   ],
+   "detail": "Manger une Pépite croquante lui donne l'état Kwakalorie et 3 Portée pour 2 tours. Dans cet état, au début du tour de sa cible, Kwakaoust frappe tes personnages à 1 ou 2 cases d'elle et Skwalala retire 2 PA à ceux en diagonale d'elle."
+  },
+  "5676": {
+   "tags": [],
+   "detail": "Statique, 200 PV. Les monstres la mangent au contact pour se soigner de 5 % de leurs PV max et gagner un bonus. Sa mort (ou celle de son invocateur) donne à tes personnages au contact +50 Puissance et un bouclier 2 tours, cumulable 4 fois."
+  }
+ },
+ "bossSummons": {
+  "5664": [
+   5665
+  ],
+  "5677": [
+   5676
+  ]
+ }
+}

@@ -1,0 +1,167 @@
+{
+ "dungeonId": 82,
+ "dungeon": "Cave du Toxoliath",
+ "guide": "https://www.dofuspourlesnoobs.com/cave-du-toxoliath.html",
+ "guideUpdated": "10/02/2022",
+ "roomTags": [],
+ "mechanics": [
+  "dimension-waves",
+  "srambad-modifiers"
+ ],
+ "status": "draft",
+ "strategy": "Le Lucrane renvoie 50 % des dommages à qui le frappe, sauf en état Indéplaçable, que lui donnent les dommages de poussée. La Puceronde attire tes personnages en zone. L'Éperfide pose des étoiles à -4 PM et Pesanteur.",
+ "monsters": {
+  "3735": {
+   "tags": [
+    {
+     "id": "no_summon",
+     "param": "tue les invocations au CaC"
+    },
+    {
+     "id": "inflicts",
+     "param": "Insoignable si frappé à distance"
+    },
+    {
+     "id": "steals",
+     "param": "2 PM si frappé à distance"
+    },
+    {
+     "id": "erodes",
+     "param": "se cumule sans limite"
+    },
+    {
+     "id": "poison_mp",
+     "param": "Terre"
+    },
+    {
+     "id": "moves",
+     "param": "attire de 1 case"
+    }
+   ],
+   "detail": "Pendant 2 tours après Poison incurable, qui le frappe à distance prend l'état Insoignable 1 tour et se fait voler 2 PM. Coup percutant tue d'un coup une invocation de tes personnages."
+  },
+  "3736": {
+   "tags": [
+    {
+     "id": "moves",
+     "param": "attire de 2 cases en zone"
+    },
+    {
+     "id": "moves_self",
+     "param": "se téléporte"
+    },
+    {
+     "id": "inflicts",
+     "param": "Pesanteur"
+    },
+    {
+     "id": "poison_ap",
+     "param": "Air, sur qui le pousse"
+    }
+   ],
+   "detail": "Langagement, dès son tour 3, téléporte la Puceronde sur la case visée et attire tes personnages autour. Brazéro : dommages Feu de 30 % des PV manquants de la Puceronde. Largage personnel ajoute 50 % des PV érodés de tes personnages autour."
+  },
+  "3737": {
+   "tags": [
+    {
+     "id": "reflect",
+     "param": "50 %, sauf en état Indéplaçable"
+    },
+    {
+     "id": "removes",
+     "param": "50 % des PV max, se cumule"
+    },
+    {
+     "id": "moves_self",
+     "param": "avance de 5 cases"
+    }
+   ],
+   "detail": "Sans l'état Indéplaçable, il renvoie 50 % des dommages à qui le frappe, qui subit aussi des dommages Neutre au début de son tour suivant. Le pousser contre un obstacle avant de le frapper : en état Indéplaçable, il ne renvoie rien.",
+   "deductions": [
+    {
+     "text": "Le pousser contre un obstacle avant de le frapper : en état Indéplaçable, il ne renvoie rien.",
+     "status": "validé"
+    }
+   ]
+  },
+  "3738": {
+   "tags": [
+    {
+     "id": "glyphs",
+     "param": "-4 PM et Pesanteur, cumulables"
+    },
+    {
+     "id": "removes",
+     "param": "5 PA en zone"
+    },
+    {
+     "id": "heals",
+     "param": "soi-même (vol de vie)"
+    }
+   ],
+   "detail": "Etoile d'arakne pose une aura en étoile de 2 cases : -4 PM et l'état Pesanteur pour tes personnages qui y restent. Quand l'un d'eux dedans subit des dommages, l'étoile inflige des dommages Terre en vol de vie."
+  },
+  "3739": {
+   "tags": [
+    {
+     "id": "steals",
+     "param": "3 PO, cumulable 2 fois"
+    },
+    {
+     "id": "buffs_allies",
+     "param": "+100 Puissance à tous si frappé"
+    },
+    {
+     "id": "flees"
+    }
+   ],
+   "detail": "Pendant 2 tours après Puissance cible, chaque fois qu'il subit des dommages, les monstres et tes personnages à 2 cases de lui gagnent +100 Puissance 2 tours, jusqu'à 5 cumuls. Dardagnan frappe au début de chaque tour de sa cible, 3 tours."
+  },
+  "3752": {
+   "tags": [
+    {
+     "id": "poison_mp",
+     "param": "Eau, sur qui le frappe"
+    },
+    {
+     "id": "team_damage",
+     "param": "Poison volatile, dès son tour 6"
+    },
+    {
+     "id": "removes",
+     "param": "2 PA à tes personnages"
+    },
+    {
+     "id": "heals",
+     "param": "ceux qui frappent sa cible"
+    },
+    {
+     "id": "glyphs",
+     "param": "x150 % de dommages dès 8 cases"
+    },
+    {
+     "id": "poison_ap",
+     "param": "Neutre"
+    },
+    {
+     "id": "erodes",
+     "param": "20 %"
+    }
+   ],
+   "detail": "Qui le frappe prend l'état Toxmose 2 tours : 100 dommages Eau par PM utilisé, à la fin de son tour. Dès son tour 6, Poison volatile retire 2 PA et donne 2 PM à tes personnages. Vile ruse : 50 dommages Air à chaque fin de tour, 5 tours.",
+   "mechanics": [
+    "gen-82-3752"
+   ],
+   "deductions": [
+    {
+     "text": "Ne pas utiliser les +2 PM en état Toxmose : chaque PM coûte 100 dommages Eau.",
+     "status": "validé"
+    },
+    {
+     "text": "Rester à moins de 8 cases de lui : au-delà, les poisons rendent les dommages subis x150 %.",
+     "status": "validé"
+    }
+   ]
+  }
+ }
+}

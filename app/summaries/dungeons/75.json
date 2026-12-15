@@ -1,0 +1,119 @@
+{
+ "dungeonId": 75,
+ "dungeon": "Grotte de Kanigroula",
+ "guide": "https://www.dofuspourlesnoobs.com/grotte-de-kanigroula.html",
+ "guideUpdated": "25/09/2022",
+ "status": "draft",
+ "strategy": "Le Kanihilan renvoie les sorts à distance pendant 1 tour. Le Panthègros tue tes invocations à exactement 2 cases de lui. Félygiène, Panthègros, Kaniblou et Orfélin volent chacun une caractéristique, cumulable.",
+ "monsters": {
+  "3556": {
+   "tags": [
+    {
+     "id": "buffs_allies",
+     "param": "3 PA, tous les 2 tours"
+    },
+    {
+     "id": "removes",
+     "param": "PM et Fuite autour de soi"
+    },
+    {
+     "id": "no_summon",
+     "param": "en tue une tous les 2 tours"
+    },
+    {
+     "id": "flees"
+    }
+   ],
+   "detail": "Au début et à la fin du tour de chacun de tes personnages, les monstres à 2 cases ou moins de ce personnage gagnent Critique et Puissance. À sa mort, les autres monstres gagnent PM, Puissance et résistances jusqu'à la fin du combat.",
+   "mechanics": [
+    "gen-75-3556"
+   ],
+   "deductions": [
+    {
+     "text": "Rester à plus de 2 cases des monstres au début et à la fin de ton tour : sinon ils gagnent Critique et Puissance.",
+     "status": "validé"
+    }
+   ]
+  },
+  "3557": {
+   "tags": [
+    {
+     "id": "reflect",
+     "param": "sorts à distance, 1 tour"
+    },
+    {
+     "id": "removes",
+     "param": "PM au CaC"
+    },
+    {
+     "id": "moves_self",
+     "param": "avance de 5 cases vers sa cible"
+    }
+   ],
+   "detail": "Avec Grrr, il renvoie les sorts lancés à distance contre lui pendant 1 tour (désenvoûtable) ; au CaC, pas de renvoi. Casse-caillou retire 2 PM en croix de 1 case autour de lui et frappe selon les PM qu'il lui reste."
+  },
+  "3559": {
+   "tags": [
+    {
+     "id": "removes",
+     "param": "résistances, PO et Tacle"
+    },
+    {
+     "id": "steals",
+     "param": "Agilité"
+    }
+   ],
+   "detail": "Hygiène douteuse touche tes personnages en demi-cercle de 3 cases : au début de chacun de leurs 2 prochains tours, chacun perd 10 % de résistances, cumulable. Griffes aveuglantes retire 4 PO pendant 1 tour."
+  },
+  "3560": {
+   "tags": [
+    {
+     "id": "no_summon",
+     "param": "tue celles à 2 cases de lui"
+    },
+    {
+     "id": "steals",
+     "param": "Chance"
+    }
+   ],
+   "detail": "Boulet sauteur tue les invocations de tes personnages à exactement 2 cases de lui et frappe tes personnages à cette distance. Choc électrique met au minimum les effets aléatoires du personnage visé pendant 1 tour."
+  },
+  "3561": {
+   "tags": [
+    {
+     "id": "inflicts",
+     "param": "Tour annulé si poussé"
+    },
+    {
+     "id": "heals",
+     "param": "soi et ses alliés"
+    },
+    {
+     "id": "steals",
+     "param": "Intelligence"
+    },
+    {
+     "id": "flees"
+    }
+   ],
+   "detail": "Griffes enflammées frappe à 10 % de ses PV actuels ; pendant 1 tour, le personnage touché perd son tour s'il est poussé ou subit des dommages de poussée. Après Motivation captivante du Kanigroula, elle se lance sans ligne de vue."
+  },
+  "3562": {
+   "tags": [
+    {
+     "id": "erodes",
+     "param": "20 %, 2 tours"
+    },
+    {
+     "id": "melee_resist",
+     "param": "si frappé au CaC"
+    },
+    {
+     "id": "steals",
+     "param": "Force"
+    }
+   ],
+   "detail": "Avec Boubou, les dommages qu'il subit au CaC sont réduits d'environ 224 pendant 2 tours (désenvoûtable). Tranchlame érode sa cible et le soigne."
+  }
+ }
+}

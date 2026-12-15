@@ -1,0 +1,142 @@
+{
+ "dungeonId": 15,
+ "dungeon": "Tanière du Meulou",
+ "guide": "https://www.dofuspourlesnoobs.com/taniere-du-meulou.html",
+ "status": "draft",
+ "strategy": "Le Mergranlou repousse de 1 case en croix de 1 case autour de lui et donne à un autre monstre de la Puissance et 4 PA, désenvoûtables. Mulou, Cocholou et Mulounoké dévoilent les invisibles.",
+ "monsters": {
+  "232": {
+   "tags": [
+    {
+     "id": "summons",
+     "param": "Milimeulou, Mulou"
+    },
+    {
+     "id": "no_summon",
+     "param": "Étripage les change en Mulou"
+    },
+    {
+     "id": "heals",
+     "param": "soi-même sous 80 % de ses PV"
+    }
+   ],
+   "mechanics": [
+    "gen-15-232"
+   ],
+   "deductions": [
+    {
+     "text": "Seule la première attaque de chaque tour sur lui est réduite de moitié : l'ouvrir par une attaque secondaire, garder la principale pour après.",
+     "status": "validé"
+    }
+   ]
+  },
+  "4870": {
+   "tags": [
+    {
+     "id": "buffs_allies",
+     "param": "à sa mort : Puissance et 2 PM"
+    },
+    {
+     "id": "summons",
+     "param": "Mulou"
+    }
+   ],
+   "detail": "À sa mort (il meurt avec le Meulou), les monstres gagnent 200 Puissance et 2 PM pour 2 tours. Un personnage ou une invocation touché par Mulanthropie qui meurt devient un Mulou. Grigriffes retire 20 Fuite et se cumule sans limite."
+  },
+  "102": {
+   "tags": [
+    {
+     "id": "inflicts",
+     "param": "Pesanteur"
+    },
+    {
+     "id": "no_summon",
+     "param": "les tape en cercle de 5 cases"
+    }
+   ],
+   "detail": "Cri du Mulou ne tape que les invocations des personnages, dans un cercle de 5 cases autour de lui, et dévoile les invisibles. Soin Accéléré le soigne à la fin de son tour pendant 4 tours, désenvoûtable."
+  },
+  "299": {
+   "tags": [
+    {
+     "id": "removes",
+     "param": "PA"
+    },
+    {
+     "id": "dispels_you",
+     "param": "jusqu'à 9 PO"
+    }
+   ],
+   "detail": "Déchirement Intestinal coûte 1 PA et retire 2 PA pour 1 tour (3 en coup critique), une fois par cible. Désenvoutement Canin retire les envoûtements d'un personnage ou d'un monstre, jusqu'à 9 PO."
+  },
+  "4866": {
+   "tags": [
+    {
+     "id": "poison_ap",
+     "param": "Terre"
+    },
+    {
+     "id": "removes",
+     "param": "% de PV, se propage au contact"
+    },
+    {
+     "id": "no_ap_mp_removal",
+     "param": "gagne 2 PM à chaque tentative"
+    },
+    {
+     "id": "state",
+     "param": "Inébranlable"
+    }
+   ],
+   "detail": "Riffes retire 20 % de PV max à sa cible pour 2 tours, puis à la fin du tour de celle-ci à ceux en croix de 1 case autour d'elle. Baïkeur se cumule sans limite, désenvoûtable : il subit moins de dommages à distance et reçoit x50 % de soins."
+  },
+  "4867": {
+   "tags": [
+    {
+     "id": "removes",
+     "param": "PM en cercle de 2 cases"
+    }
+   ],
+   "detail": "Dents Longues : 2 tours, sa cible subit x115 % de dommages. Faim de Mulou retire 2 PM en cercle de 2 cases et se cumule sans limite. Grand Méchant, 2 tours : il subit x85 % de dommages (désenvoûtable) et en tire jusqu'à 100 Puissance."
+  },
+  "4868": {
+   "tags": [
+    {
+     "id": "erodes",
+     "param": "20 % autour de soi"
+    },
+    {
+     "id": "moves_self",
+     "param": "avance de 5 cases vers sa cible"
+    },
+    {
+     "id": "removes",
+     "param": "PO, Tacle, Fuite autour de soi"
+    }
+   ],
+   "detail": "Froid de Mulou, en croix de 1 case autour de lui : 20 % d'Érosion, -20 Tacle, -20 Fuite et -2 PO pour 2 tours. Esprits Vengeurs : les personnages touchés reçoivent x70 % de soins pendant 1 tour."
+  },
+  "4869": {
+   "tags": [
+    {
+     "id": "buffs_allies",
+     "param": "Puissance et PA, désenvoûtables"
+    },
+    {
+     "id": "moves",
+     "param": "repousse de 1 case autour de soi"
+    },
+    {
+     "id": "removes",
+     "param": "Retrait PA et PM"
+    }
+   ],
+   "detail": "Chaperon soigne un autre monstre et lui donne 200 Puissance et 4 PA pour 2 tours, désenvoûtables, mais aussi -10 % de résistances. Peur du Mulou repousse de 1 case en croix de 1 case autour de lui."
+  }
+ },
+ "bossSummons": {
+  "232": [
+   4870
+  ]
+ }
+}

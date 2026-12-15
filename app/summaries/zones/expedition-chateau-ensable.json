@@ -1,0 +1,194 @@
+{
+ "zone": "Expédition - Château Ensablé",
+ "dungeonId": 19,
+ "dungeon": "Château Ensablé",
+ "guide": "https://www.dofuspourlesnoobs.com/chateau-ensable.html",
+ "guideUpdated": "?",
+ "status": "draft",
+ "strategy": "Les Pichons Vert, Orange, Bleu et Blanc sont invulnérables : leurs dommages subis passent au Mob l'Éponge. Sa mort tue tous les monstres. Montée Hydrothermale pose sous chaque personnage un glyphe retirant ses PM.",
+ "monsters": {
+  "7872": {
+   "tags": [
+    {
+     "id": "invulnerable",
+     "param": "baisse si un Pichon est frappé"
+    },
+    {
+     "id": "redirects",
+     "param": "subis par les Pichons"
+    },
+    {
+     "id": "moves",
+     "param": "repousse 20 cases si Dégraissé"
+    },
+    {
+     "id": "dispels_you",
+     "param": "si Dégraissé"
+    },
+    {
+     "id": "inflicts",
+     "param": "Dégraissé 2 tours"
+    },
+    {
+     "id": "heals",
+     "param": "soi-même"
+    },
+    {
+     "id": "summons",
+     "param": "Pichon Kloune"
+    }
+   ],
+   "detail": "Dégraissage met un personnage en état Dégraissé et lui inflige des dommages Feu au début de son tour, 2 tours. Sur un personnage en état Dégraissé, Rinçage le désenvoûte, le repousse de 20 cases et lui inflige en plus des dommages Terre.",
+   "mechanics": [
+    "gen-x-chateau-ensable-7872"
+   ],
+   "deductions": [
+    {
+     "text": "Chaque coup reçu par un Pichon compte : plusieurs coups baissent les résistances du Mob l'Éponge plus vite qu'un seul.",
+     "status": "validé"
+    }
+   ]
+  },
+  "7873": {
+   "tags": [
+    {
+     "id": "moves",
+     "param": "repousse de 6 cases"
+    },
+    {
+     "id": "invisible",
+     "param": "1 tour, au 1er coup reçu du tour"
+    },
+    {
+     "id": "moves_self",
+     "param": "2 à 6 cases au 1er coup du tour"
+    },
+    {
+     "id": "erodes",
+     "param": "10 %"
+    }
+   ],
+   "detail": "Tué par un personnage, il revient dans le camp des joueurs, joué par celui qui l'a tué. Si un monstre le tue ensuite, ce monstre en prend le contrôle et le Mob l'Éponge en invoque un autre."
+  },
+  "7878": {
+   "tags": [],
+   "detail": "Il est dans le camp des joueurs, joué par le personnage qui a tué le Pichon Kloune. Le garder en vie : tué par un monstre, il passe sous le contrôle de ce monstre.",
+   "mechanics": [
+    "gen-x-chateau-ensable-7878"
+   ],
+   "deductions": [
+    {
+     "text": "Le garder en vie : tué par un monstre, il passe sous le contrôle de ce monstre.",
+     "status": "validé"
+    }
+   ]
+  },
+  "7874": {
+   "tags": [
+    {
+     "id": "invulnerable",
+     "param": "tout le combat"
+    },
+    {
+     "id": "removes",
+     "param": "PA et Force"
+    },
+    {
+     "id": "buffs_allies",
+     "param": "Puissance"
+    }
+   ],
+   "detail": "Quand il subit des dommages, le Mob l'Éponge en subit autant en Terre et perd 1 % de résistance Terre. Poison Lanterne inflige des dommages Terre au début du tour du personnage touché, cumulable 4 fois."
+  },
+  "7875": {
+   "tags": [
+    {
+     "id": "invulnerable",
+     "param": "tout le combat"
+    },
+    {
+     "id": "glyphs",
+     "param": "dommages Air en fin de tour"
+    },
+    {
+     "id": "invisible",
+     "param": "monstres dans l'aura Bélougaz"
+    },
+    {
+     "id": "removes",
+     "param": "PO, Esquive PM, Agilité"
+    },
+    {
+     "id": "buffs_allies",
+     "param": "Tacle et Fuite"
+    }
+   ],
+   "detail": "Quand il subit des dommages, le Mob l'Éponge en subit autant en Air et perd 1 % de résistance Air. Dans l'aura Bélougaz, les monstres sont invisibles et les personnages perdent 4 PO."
+  },
+  "7876": {
+   "tags": [
+    {
+     "id": "invulnerable",
+     "param": "tout le combat"
+    },
+    {
+     "id": "removes",
+     "param": "PM et Chance"
+    },
+    {
+     "id": "inflicts",
+     "param": "Intacleur"
+    },
+    {
+     "id": "inflicts",
+     "param": "Insoignable en critique"
+    },
+    {
+     "id": "buffs_allies",
+     "param": "Critique"
+    }
+   ],
+   "detail": "Quand il subit des dommages, le Mob l'Éponge en subit autant en Eau et perd 1 % de résistance Eau. Chaque Espadon qu'il lance lui donne 20 % de critique, jusqu'à 5 cumuls."
+  },
+  "7877": {
+   "tags": [
+    {
+     "id": "team_damage",
+     "param": "Montée Hydrothermale"
+    },
+    {
+     "id": "glyphs",
+     "param": "-10 PM, Pesanteur, Feu"
+    },
+    {
+     "id": "erodes",
+     "param": "30 %"
+    },
+    {
+     "id": "invulnerable",
+     "param": "tout le combat"
+    },
+    {
+     "id": "removes",
+     "param": "Intelligence"
+    },
+    {
+     "id": "buffs_allies",
+     "param": "Dommages"
+    }
+   ],
+   "detail": "Ce qu'il subit, le Mob l'Éponge le subit en Feu et perd 1 % de résistance Feu. Montée Hydrothermale : sous chaque personnage, un glyphe à -10 PM et Pesanteur ; Feu et érosion s'il y finit son tour. Le pousser de 2 cases l'en sort.",
+   "deductions": [
+    {
+     "text": "Le pousser de 2 cases l'en sort.",
+     "status": "à vérifier"
+    }
+   ]
+  }
+ },
+ "bossSummons": {
+  "7873": [
+   7878
+  ]
+ }
+}

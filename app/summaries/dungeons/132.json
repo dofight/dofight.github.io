@@ -1,0 +1,167 @@
+{
+ "dungeonId": 132,
+ "dungeon": "Tombe du Shogun Tofugawa",
+ "guide": "https://www.dofuspourlesnoobs.com/tombe-du-shogun-tofugawa.html",
+ "guideUpdated": "?",
+ "status": "draft",
+ "strategy": "Presque tous poussent ou attirent. Tous ont l'état Intaclable, retiré 1 tour quand ils gagnent l'état Lueur d'Externam. Un personnage dans l'état Lueur d'Externam subit environ moitié moins de dommages.",
+ "monsters": {
+  "6388": {
+   "tags": [
+    {
+     "id": "invulnerable",
+     "param": "sauf 2 tours si Lueur d'Externam"
+    },
+    {
+     "id": "summons",
+     "param": "Assaïshin"
+    },
+    {
+     "id": "invisible",
+     "param": "soi et les monstres, 2 tours"
+    },
+    {
+     "id": "moves",
+     "param": "attire, repousse"
+    },
+    {
+     "id": "dispels_you",
+     "param": "réduit tes effets de 1 tour"
+    },
+    {
+     "id": "buffs_allies",
+     "param": "Dommages, croix de 3 cases"
+    },
+    {
+     "id": "flees"
+    }
+   ],
+   "detail": "Il commence le combat dans l'état Invulnérable. Quand il gagne l'état Lueur d'Externam, l'état Invulnérable lui est retiré 2 tours. Il invoque alors un Assaïshin, et lui et les autres monstres deviennent invisibles 2 tours.",
+   "mechanics": [
+    "gen-132-6388"
+   ]
+  },
+  "6457": {
+   "tags": [],
+   "detail": "Invoqué par le Shogun Tofugawa quand l'état Invulnérable du Shogun lui est retiré. Dans l'état Intaclable. Frappe au corps à corps, de 1 à 4 coups par lancer."
+  },
+  "6383": {
+   "tags": [
+    {
+     "id": "reflect",
+     "param": "50 % pendant 1 tour"
+    },
+    {
+     "id": "moves",
+     "param": "attire et repousse en zone"
+    },
+    {
+     "id": "steals",
+     "param": "PM"
+    },
+    {
+     "id": "heals",
+     "param": "soi-même"
+    }
+   ],
+   "detail": "Commence en Lune Ascendante : +3 PO, il attire de 2 cases tes personnages à 6 cases. Un tour sur 2, Lune Descendante : il se soigne de 10 % de ses PV max et les repousse de 2 cases. Croissant Réflecteur : tous les 3 tours, dès son tour 2."
+  },
+  "6384": {
+   "tags": [
+    {
+     "id": "summons",
+     "param": "si aucun monstre à 6 cases"
+    },
+    {
+     "id": "buffs_allies",
+     "param": "bouclier à 6 cases, 2 PM"
+    },
+    {
+     "id": "removes",
+     "param": "Fuite, PO et Critique"
+    },
+    {
+     "id": "moves",
+     "param": "repousse"
+    },
+    {
+     "id": "moves_self",
+     "param": "avance vers sa cible"
+    }
+   ],
+   "detail": "Au début de son tour, il compte les monstres à 6 cases. S'il n'y en a aucun, il invoque au hasard un Tsukinochi, une Onabu-Geisha ou un Jiangshi-Nobi. Sinon, ces monstres gagnent un bouclier et tes personnages à 6 cases perdent de la Fuite.",
+   "mechanics": [
+    "gen-132-6384"
+   ]
+  },
+  "6385": {
+   "tags": [
+    {
+     "id": "moves",
+     "param": "échange de place, repousse"
+    },
+    {
+     "id": "state",
+     "param": "Sakura puis Senbonzakura"
+    },
+    {
+     "id": "removes",
+     "param": "PA et Puissance"
+    },
+    {
+     "id": "heals",
+     "param": "un autre monstre"
+    }
+   ],
+   "detail": "À la fin de chaque tour où elle n'a pas frappé au CaC, elle gagne l'état Sakura, puis l'état Senbonzakura. Son Usugasumi Senbonzakura, autour d'elle, fait alors plus de dommages et repousse jusqu'à 4 cases, puis elle perd ces états."
+  },
+  "6386": {
+   "tags": [
+    {
+     "id": "moves",
+     "param": "attire qui le frappe à distance"
+    },
+    {
+     "id": "removes",
+     "param": "PM et PO"
+    },
+    {
+     "id": "inflicts",
+     "param": "Insoignable"
+    }
+   ],
+   "detail": "Quand il est frappé à distance, il attire de 2 cases celui qui l'a frappé et lui retire 3 PO. Griffes de la Nuit fait aussi des dommages Terre à sa cible au début de chacun des 3 tours suivants de celle-ci."
+  },
+  "6387": {
+   "tags": [
+    {
+     "id": "one_shot",
+     "param": "au CaC, selon ses PV perdus"
+    },
+    {
+     "id": "moves",
+     "param": "repousse"
+    },
+    {
+     "id": "moves_self",
+     "param": "se téléporte derrière sa cible"
+    },
+    {
+     "id": "erodes"
+    }
+   ],
+   "detail": "Au CaC, Shishi Sonson inflige 50 % des PV actuels de sa cible plus 50 % des PV perdus du Kabushido, puis il se téléporte derrière elle. À la fin de son tour : bouclier et Tacle par personnage à 4 cases ; sinon, l'état Indéplaçable.",
+   "deductions": [
+    {
+     "text": "au CaC, selon ses PV perdus",
+     "status": "validé"
+    }
+   ]
+  }
+ },
+ "bossSummons": {
+  "6388": [
+   6457
+  ]
+ }
+}

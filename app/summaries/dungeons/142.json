@@ -1,0 +1,92 @@
+{
+ "dungeonId": 142,
+ "dungeon": "Refuge sylvestre",
+ "guide": "https://www.dofuspourlesnoobs.com/refuge-sylvestre.html",
+ "guideUpdated": "?",
+ "roomTags": [
+  {
+   "id": "removes",
+   "param": "Résistance de l'élément frappé"
+  }
+ ],
+ "status": "draft",
+ "strategy": "Chaque monstre sauf le Rakoopeur retire à sa cible 20 % de résistance dans son élément (3 tours, cumulable 3 fois : -60 %) ; le Rakoopeur, 10 % dans les cinq (2 tours, -30 %). Tous se l'infligent aussi.",
+ "monsters": {
+  "7192": {
+   "tags": [
+    {
+     "id": "buffs_allies",
+     "param": "3 PA"
+    },
+    {
+     "id": "moves",
+     "param": "attire de 1 case"
+    }
+   ],
+   "detail": "Cri d'alerte donne 3 PA pour 1 tour aux monstres en croix autour de la case visée. Jet de salive attire sa cible de 1 case."
+  },
+  "7193": {
+   "tags": [
+    {
+     "id": "buffs_allies",
+     "param": "2 PM autour de soi"
+    },
+    {
+     "id": "moves",
+     "param": "repousse de 1 case"
+    }
+   ],
+   "detail": "Atterrissage donne 2 PM pour 1 tour à lui et à ses alliés, dans un cercle de 2 cases autour de lui. Rafale de plumes repousse sa cible de 1 case."
+  },
+  "7194": {
+   "tags": [
+    {
+     "id": "moves_self",
+     "param": "avance de 4 cases"
+    }
+   ],
+   "detail": "Plaquage : il avance de 4 cases en ligne vers la case visée, puis frappe ses ennemis en croix autour de lui."
+  },
+  "7195": {
+   "tags": [
+    {
+     "id": "buffs_allies",
+     "param": "partage les dommages"
+    }
+   ],
+   "detail": "Empressement : pendant 2 tours, lui et ses alliés en croix autour de la case visée partagent entre eux les dommages que l'un d'eux subit."
+  },
+  "7196": {
+   "tags": [
+    {
+     "id": "removes",
+     "param": "moitié des soins reçus"
+    }
+   ],
+   "detail": "Croc brûlant : si sa cible reçoit des soins dans le tour, elle n'en reçoit que la moitié pendant 1 tour. Lacération lui donne 10 % de Critique pendant 2 tours, cumulable 3 fois.",
+   "deductions": [
+    {
+     "text": "cumulable 3 fois",
+     "status": "à vérifier"
+    }
+   ]
+  },
+  "7197": {
+   "tags": [
+    {
+     "id": "removes",
+     "param": "résistances, cumulable 3 fois"
+    },
+    {
+     "id": "moves_self",
+     "param": "se téléporte en ligne"
+    },
+    {
+     "id": "buffs_allies",
+     "param": "bouclier"
+    }
+   ],
+   "detail": "Serpe boomerang et Serpette frappent dans les cinq éléments et retirent 10 % de résistance dans chacun à sa cible et à lui-même (2 tours, cumulable 3 fois). Camaraderie : il se téléporte en ligne et donne un bouclier à un monstre (2 tours)."
+  }
+ }
+}

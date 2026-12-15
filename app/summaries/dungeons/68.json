@@ -1,0 +1,171 @@
+{
+ "dungeonId": 68,
+ "dungeon": "Salons privés de Klime",
+ "guide": "https://www.dofuspourlesnoobs.com/salons-priveacutes-de-klime.html",
+ "guideUpdated": "25/09/2022",
+ "status": "draft",
+ "strategy": "Après Fierté, l'Harrogant répercute les dommages subis sur tous ceux à exactement 6 cases de lui ; après Digérer pour mieux régner, le Grodruche à exactement 5 cases. Plusieurs monstres attirent ou retirent des PM.",
+ "monsters": {
+  "3384": {
+   "tags": [
+    {
+     "id": "invulnerable",
+     "param": "sauf poussée subie sans bouger"
+    },
+    {
+     "id": "inflicts",
+     "param": "Pacifiste sans l'état Peau lisse"
+    },
+    {
+     "id": "glyphs",
+     "param": "Peau de pêche sous les monstres"
+    },
+    {
+     "id": "buffs_allies",
+     "param": "Tacle et dommages"
+    },
+    {
+     "id": "removes",
+     "param": "PM si téléfragué"
+    },
+    {
+     "id": "moves",
+     "param": "attire"
+    }
+   ],
+   "detail": "En état Invulnérable dès le début du combat. À partir de son tour 3, s'il subit des dommages de poussée sans être déplacé, l'état Invulnérable lui est retiré 1 tour, puis revient. Moustacheron fait plus de dommages selon ses PV manquants.",
+   "mechanics": [
+    "gen-68-3384"
+   ],
+   "deductions": [
+    {
+     "text": "état Pacifiste (1 tour) à tes personnages sans Peau lisse",
+     "status": "validé"
+    }
+   ]
+  },
+  "3379": {
+   "tags": [
+    {
+     "id": "reflect",
+     "param": "à 6 cases de lui, après Fierté"
+    },
+    {
+     "id": "heals",
+     "param": "autres monstres après Fierté"
+    },
+    {
+     "id": "removes",
+     "param": "PO, se cumule"
+    },
+    {
+     "id": "moves",
+     "param": "pousse"
+    }
+   ],
+   "detail": "Après Fierté, pendant 1 tour, chaque fois qu'il subit des dommages, il soigne les autres monstres à 5 cases ou moins de lui et répercute 100 % de ces dommages sur tous ceux à exactement 6 cases de lui, tes personnages comme les monstres.",
+   "deductions": [
+    {
+     "text": "à 6 cases de lui, après Fierté",
+     "status": "validé"
+    }
+   ]
+  },
+  "3380": {
+   "tags": [
+    {
+     "id": "reflect",
+     "param": "à 5 cases de lui, après Digérer"
+    },
+    {
+     "id": "moves",
+     "param": "attire"
+    },
+    {
+     "id": "inflicts",
+     "param": "Pesanteur au CaC"
+    },
+    {
+     "id": "state",
+     "param": "Indéplaçable après Digérer"
+    }
+   ],
+   "detail": "Après Digérer pour mieux régner, pendant 1 tour, chaque fois qu'il subit des dommages, il les répercute à 100 % en Air sur tous ceux à exactement 5 cases de lui, et tous ceux à 4 cases ou moins gagnent 2 PM (2 cumuls au plus).",
+   "deductions": [
+    {
+     "text": "à 5 cases de lui, après Digérer",
+     "status": "validé"
+    }
+   ]
+  },
+  "3381": {
+   "tags": [
+    {
+     "id": "one_shot",
+     "param": "au CaC, selon ses PV manquants"
+    },
+    {
+     "id": "removes",
+     "param": "PM au CaC, se cumule"
+    },
+    {
+     "id": "steals",
+     "param": "Intelligence à 2 cases de lui"
+    },
+    {
+     "id": "inflicts",
+     "param": "Affaibli autour de soi"
+    }
+   ],
+   "detail": "Ioupercute inflige la moitié des PV qui manquent au Peunch : plus il est blessé, plus ses dommages augmentent. Tayezone met tes personnages à 3 cases ou moins de lui en état Affaibli et leur retire de la Fuite.",
+   "deductions": [
+    {
+     "text": "au CaC, selon ses PV manquants",
+     "status": "à vérifier"
+    }
+   ]
+  },
+  "3382": {
+   "tags": [
+    {
+     "id": "moves",
+     "param": "attire et échange de place"
+    },
+    {
+     "id": "removes",
+     "param": "PM, se cumule"
+    },
+    {
+     "id": "inflicts",
+     "param": "Pesanteur"
+    },
+    {
+     "id": "erodes",
+     "param": "en croix de 1 case autour de soi"
+    },
+    {
+     "id": "state",
+     "param": "dommages au tour suivant"
+    }
+   ],
+   "detail": "Paillage : il se téléporte jusqu'à 3 cases, puis érode et tape tes personnages en croix de 1 case autour de lui. Gros sac : à son tour suivant, il gagne des dommages et l'état Pesanteur pour 1 tour (désenvoûtable)."
+  },
+  "3383": {
+   "tags": [
+    {
+     "id": "poison_mp",
+     "param": "Eau"
+    },
+    {
+     "id": "moves",
+     "param": "attire puis repousse"
+    },
+    {
+     "id": "state",
+     "param": "soins et dommages en taclant"
+    }
+   ],
+   "detail": "Les dommages de Maboule dépendent de ses PM restants. Gonflage : pendant 2 tours, à la fin de son tour, le personnage ciblé subit des dommages Eau par PM utilisé. Bouffée : quand il tacle, il se soigne et gagne des dommages (désenvoûtable)."
+  }
+ }
+}

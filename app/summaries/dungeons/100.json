@@ -1,0 +1,124 @@
+{
+ "dungeonId": 100,
+ "dungeon": "Cimetière des Mastodontes",
+ "guide": "https://www.dofuspourlesnoobs.com/cimetiere-des-mastodontes.html",
+ "guideUpdated": "?",
+ "status": "draft",
+ "strategy": "Un second Mort sûre du Léolhyène tue sa cible. Le Scordion Bleu, le Boulépique et l'Ouroboulos retirent des PM. Le Fennex pose un poison PM, le Léolhyène un poison PA. Soigner un personnage enlève le poison Hyaignement.",
+ "monsters": {
+  "4615": {
+   "tags": [
+    {
+     "id": "invisible",
+     "param": "2 tours, désenvoûtable"
+    },
+    {
+     "id": "glyphs",
+     "param": "aura -2 PM et -20 % Vitalité"
+    },
+    {
+     "id": "removes",
+     "param": "PM et Puissance, se cumulent"
+    }
+   ],
+   "detail": "Creuse sable le rend invisible 2 tours et pose autour de lui une aura (carré de 1 case) : -2 PM non esquivables et -20 % Vitalité tant qu'on y reste. Dard Empoisonné : 3 tours, sa cible subit des dommages Eau par tour et perd 50 Puissance."
+  },
+  "4616": {
+   "tags": [
+    {
+     "id": "poison_mp",
+     "param": "Eau"
+    },
+    {
+     "id": "buffs_allies",
+     "param": "Vitalité et Puissance"
+    }
+   ],
+   "detail": "Entrave Sableuse : 2 tours, sa cible prend en fin de tour des dommages Eau par PM utilisé. Enragement Motivant : Vitalité et Puissance à un autre monstre, désenvoûtable. Reconnaissance dévoile tes invisibles (6 cases) ; +3 PM, +150 Agilité."
+  },
+  "4617": {
+   "tags": [
+    {
+     "id": "removes",
+     "param": "PM et PA"
+    },
+    {
+     "id": "moves_self",
+     "param": "avance de 2 cases vers sa cible"
+    }
+   ],
+   "detail": "Lance-boulettes ne touche que les monstres : dommages Feu et l'état Affaibli (désenvoûtable), en cercle de 2 cases. Pique rate retire 3 PM en ligne de 4 cases. Durcissement le fait avancer de 2 cases vers sa cible et lui retire 3 PA."
+  },
+  "4619": {
+   "tags": [
+    {
+     "id": "one_shot",
+     "param": "second Mort sûre, au CaC"
+    },
+    {
+     "id": "poison_ap",
+     "param": "Feu"
+    },
+    {
+     "id": "inflicts",
+     "param": "Vulnérable"
+    },
+    {
+     "id": "buffs_allies",
+     "param": "Puissance autour de soi"
+    }
+   ],
+   "detail": "Un second Mort sûre tue une cible déjà touchée par le premier. Un tour plus tard, au début du tour de sa cible, celle-ci prend l'état Vulnérable et le Léolhyène l'état Rancune. Hyaignement : dommages Feu par PA utilisé ; un soin l'enlève."
+  },
+  "4620": {
+   "tags": [
+    {
+     "id": "steals",
+     "param": "PM"
+    },
+    {
+     "id": "moves",
+     "param": "pousse de 1 case"
+    },
+    {
+     "id": "buffs_allies",
+     "param": "résistances, désenvoûtable"
+    },
+    {
+     "id": "removes",
+     "param": "PO"
+    }
+   ],
+   "detail": "Carapassable : lui et les autres monstres en cercle de 2 cases autour de lui gagnent 10 % de résistances 2 tours (cumulable 3 fois). Pendant ces 2 tours, être frappé à distance lui donne des résistances et 1 PM : le frapper au CaC.",
+   "deductions": [
+    {
+     "text": "Pendant ces 2 tours, être frappé à distance lui donne des résistances et 1 PM : le frapper au CaC.",
+     "status": "validé"
+    }
+   ]
+  },
+  "4621": {
+   "tags": [
+    {
+     "id": "moves_self",
+     "param": "si frappé à distance"
+    },
+    {
+     "id": "moves",
+     "param": "attire toute l'équipe de 3 cases"
+    },
+    {
+     "id": "steals",
+     "param": "PA"
+    },
+    {
+     "id": "inflicts",
+     "param": "Enraciné et Sursis"
+    }
+   ],
+   "mechanics": [
+    "gen-100-4621"
+   ]
+  }
+ }
+}

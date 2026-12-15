@@ -1,0 +1,158 @@
+{
+ "dungeonId": 102,
+ "dungeon": "Boyau du Père Ver",
+ "guide": "https://www.dofuspourlesnoobs.com/boyau-du-pere-ver.html",
+ "guideUpdated": "?",
+ "status": "draft",
+ "strategy": "Un personnage déplacé subit environ 200 dommages Eau : Pikténia l'échange sur son glyphe, le Cycloporth l'attire dans le sien. Pikténia renvoie les dommages ; le Masticroc étend ceux d'un personnage touché à ses voisins.",
+ "monsters": {
+  "4726": {
+   "tags": [
+    {
+     "id": "invulnerable",
+     "param": "à distance : frapper au CaC"
+    },
+    {
+     "id": "team_damage",
+     "param": "en vue d'un monstre qui meurt"
+    },
+    {
+     "id": "poison_mp",
+     "param": "Neutre"
+    },
+    {
+     "id": "moves",
+     "param": "attire de 4 cases en fin de tour"
+    },
+    {
+     "id": "erodes",
+     "param": "10 % sur toute l'équipe"
+    },
+    {
+     "id": "buffs_allies",
+     "param": "PM, Puissance et soin"
+    },
+    {
+     "id": "state",
+     "param": "Indéplaçable"
+    }
+   ],
+   "detail": "Il a l'état Invulnérable à Distance tout le combat et n'a pas de PM : seuls les coups au corps à corps le touchent. Quand un de ses monstres meurt, il est soigné de 20 % de ses PV max et perd 10 % de résistances, cumulés tout le combat.",
+   "mechanics": [
+    "gen-102-4726"
+   ],
+   "deductions": [
+    {
+     "text": "attire de 4 cases tes personnages en ligne de vue (chacun subit alors les dommages Eau du déplacement)",
+     "status": "validé"
+    }
+   ]
+  },
+  "4727": {
+   "tags": [
+    {
+     "id": "moves_you",
+     "param": "échange de place, sur son glyphe"
+    },
+    {
+     "id": "reflect",
+     "param": "30 % pendant 2 tours"
+    },
+    {
+     "id": "glyphs",
+     "param": "-2 PA et dommages Terre"
+    }
+   ],
+   "detail": "Gyroskopik : échange de place avec sa cible, qui finit sur son glyphe (-2 PA et dommages Terre si elle y débute son tour). Pik Ver : 2 tours, renvoie 30 % des dommages à l'attaquant. Pik à Saut : +5 % de résistances par personnage touché."
+  },
+  "4728": {
+   "tags": [
+    {
+     "id": "erodes",
+     "param": "se cumule sans limite"
+    },
+    {
+     "id": "inflicts",
+     "param": "Affaibli"
+    },
+    {
+     "id": "removes",
+     "param": "Puissance"
+    },
+    {
+     "id": "moves",
+     "param": "repousse de 1 case"
+    }
+   ],
+   "detail": "Crachat Amer se cumule sans limite : chaque lancer ajoute à sa cible 10 % d'Érosion et des dommages Eau en fin de tour, pendant 2 tours. Avalement, au corps à corps : vol de vie Feu, état Affaibli, -300 Puissance et repousse de 1 case."
+  },
+  "4729": {
+   "tags": [
+    {
+     "id": "team_damage",
+     "param": "dommages transmis aux voisins"
+    },
+    {
+     "id": "invulnerable",
+     "param": "tant qu'il est invisible"
+    },
+    {
+     "id": "invisible",
+     "param": "2 tours"
+    },
+    {
+     "id": "removes",
+     "param": "3 PM autour de soi"
+    },
+    {
+     "id": "inflicts",
+     "param": "Pesanteur"
+    }
+   ],
+   "detail": "Ensablage : 2 tours invisible, avec l'état Invulnérable et 100 % de critique. Surgissement : il réapparaît, -3 PM autour de lui ; 2 tours, si un personnage touché subit des dommages, ses voisins en subissent aussi 50 % (75 % en critique)."
+  },
+  "4730": {
+   "tags": [
+    {
+     "id": "removes",
+     "param": "Tacle, rés. critiques"
+    },
+    {
+     "id": "moves_self",
+     "param": "charge en ligne"
+    }
+   ],
+   "detail": "Chaque fois qu'un de tes personnages subit des dommages, le Morsquale gagne 20 Puissance pendant 2 tours (désenvoûtable). Pattes Harassent : pendant 2 tours, les soins que reçoit sa cible sont réduits (x80 %)."
+  },
+  "4731": {
+   "tags": [
+    {
+     "id": "reflect",
+     "param": "au personnage dans son glyphe"
+    },
+    {
+     "id": "moves_you",
+     "param": "attire dans son glyphe Lasccar"
+    },
+    {
+     "id": "phase",
+     "param": "Lasccar tous les 4 tours"
+    },
+    {
+     "id": "glyphs",
+     "param": "-6 PM, Pesanteur et dommages Feu"
+    }
+   ],
+   "detail": "Hors Lasccar, il peut lancer Céphalonde (dommages Eau ; sa cible perd 4 PA si elle est déplacée dans les 3 tours) et Volvation (pendant 2 tours, dommages à distance qu'il subit réduits d'environ 57, désenvoûtable).",
+   "mechanics": [
+    "gen-102-4731"
+   ],
+   "deductions": [
+    {
+     "text": "subit 120 % des dommages",
+     "status": "validé"
+    }
+   ]
+  }
+ }
+}

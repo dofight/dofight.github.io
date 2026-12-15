@@ -1,0 +1,186 @@
+{
+ "dungeonId": 24,
+ "dungeon": "Gelaxième Dimension",
+ "guide": "https://www.dofuspourlesnoobs.com/gelaxieme-dimension.html",
+ "guideUpdated": "17/06/2024",
+ "status": "draft",
+ "strategy": "Chaque Gelée pose une Tartinade, un glyphe de sa couleur. Qui y commence son tour : un personnage subit des dommages de son élément, une Gelée de même couleur est soignée, une autre perd 15 % de résistance à cet élément.",
+ "monsters": {
+  "430": {
+   "tags": [
+    {
+     "id": "summons",
+     "param": "Gelée Citron"
+    },
+    {
+     "id": "glyphs",
+     "param": "Air, soigne les Gelées Citron"
+    },
+    {
+     "id": "moves_self",
+     "param": "se téléporte"
+    },
+    {
+     "id": "removes",
+     "param": "Puissance"
+    }
+   ],
+   "detail": "Fixation Béton : pendant 2 tours, elle subit environ 24 dommages de moins à chaque coup reçu (désenvoûtable, se cumule sans limite)."
+  },
+  "58": {
+   "tags": [
+    {
+     "id": "removes",
+     "param": "PA"
+    },
+    {
+     "id": "buffs_allies",
+     "param": "+3 PA autour de soi"
+    },
+    {
+     "id": "summons",
+     "param": "Gelée Bleuet"
+    },
+    {
+     "id": "glyphs",
+     "param": "Eau, soigne les Gelées Bleuet"
+    },
+    {
+     "id": "moves_self",
+     "param": "se téléporte"
+    }
+   ],
+   "detail": "Royale Bleuet Os retire 2 PA à sa cible pour 1 tour. Isométrie donne 3 PA pendant 2 tours à elle-même et aux autres monstres autour d'elle (désenvoûtable)."
+  },
+  "85": {
+   "tags": [
+    {
+     "id": "removes",
+     "param": "PM"
+    },
+    {
+     "id": "buffs_allies",
+     "param": "+2 PM autour de soi"
+    },
+    {
+     "id": "summons",
+     "param": "Gelée Menthe"
+    },
+    {
+     "id": "glyphs",
+     "param": "Terre, soigne les Gelées Menthe"
+    },
+    {
+     "id": "moves_self",
+     "param": "se téléporte"
+    }
+   ],
+   "detail": "Royale Menthe Os retire 2 PM à sa cible pour 1 tour. Pik-assaut donne 2 PM pendant 2 tours à elle-même et aux autres monstres autour d'elle (désenvoûtable)."
+  },
+  "86": {
+   "tags": [
+    {
+     "id": "heals",
+     "param": "soi ou un autre monstre"
+    },
+    {
+     "id": "removes",
+     "param": "Soins"
+    },
+    {
+     "id": "summons",
+     "param": "Gelée Fraise"
+    },
+    {
+     "id": "glyphs",
+     "param": "Feu, soigne les Gelées Fraise"
+    },
+    {
+     "id": "moves_self",
+     "param": "se téléporte"
+    }
+   ],
+   "detail": "Gélifiant soigne un monstre (elle-même ou un autre) de 10 % des PV max de celui-ci ; ensuite, pendant 2 tours, les soins qu'il reçoit sont à 130 %."
+  },
+  "429": {
+   "tags": [
+    {
+     "id": "glyphs",
+     "param": "Air, soigne les Gelées Citron"
+    },
+    {
+     "id": "moves_self",
+     "param": "se téléporte"
+    },
+    {
+     "id": "removes",
+     "param": "Agilité"
+    }
+   ],
+   "detail": "Fixation Béton : pendant 2 tours, elle subit environ 25 dommages de moins à chaque coup reçu (désenvoûtable, se cumule sans limite). Invoquée par la Gelée Royale Citron, elle a 20 % de Vitalité en moins."
+  },
+  "55": {
+   "tags": [
+    {
+     "id": "buffs_allies",
+     "param": "+3 PA autour de soi"
+    },
+    {
+     "id": "glyphs",
+     "param": "Eau, soigne les Gelées Bleuet"
+    },
+    {
+     "id": "moves_self",
+     "param": "se téléporte"
+    },
+    {
+     "id": "removes",
+     "param": "Chance"
+    }
+   ],
+   "detail": "Isométrie donne 3 PA pendant 2 tours à elle-même et aux autres monstres autour d'elle (désenvoûtable). Invoquée par la Gelée Royale Bleuet, elle a 20 % de Vitalité en moins."
+  },
+  "56": {
+   "tags": [
+    {
+     "id": "buffs_allies",
+     "param": "+2 PM autour de soi"
+    },
+    {
+     "id": "glyphs",
+     "param": "Terre, soigne les Gelées Menthe"
+    },
+    {
+     "id": "moves_self",
+     "param": "se téléporte"
+    },
+    {
+     "id": "removes",
+     "param": "Force"
+    }
+   ],
+   "detail": "Pik-assaut donne 2 PM pendant 2 tours à elle-même et aux autres monstres autour d'elle (désenvoûtable). Invoquée par la Gelée Royale Menthe, elle a 20 % de Vitalité en moins."
+  },
+  "57": {
+   "tags": [
+    {
+     "id": "heals",
+     "param": "soi ou un autre monstre"
+    },
+    {
+     "id": "glyphs",
+     "param": "Feu, soigne les Gelées Fraise"
+    },
+    {
+     "id": "moves_self",
+     "param": "se téléporte"
+    },
+    {
+     "id": "removes",
+     "param": "Intelligence"
+    }
+   ],
+   "detail": "Gélifiant soigne un monstre (elle-même ou un autre) de 10 % des PV max de celui-ci ; ensuite, pendant 2 tours, les soins qu'il reçoit sont à 130 %. Invoquée par la Gelée Royale Fraise, elle a 20 % de Vitalité en moins."
+  }
+ }
+}

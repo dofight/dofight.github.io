@@ -1,0 +1,110 @@
+{
+ "dungeonId": 207,
+ "dungeon": "Temple de Gargandyas",
+ "guide": "https://www.dofuspourlesnoobs.com/temple-de-gargandyas.html",
+ "guideUpdated": "09/12/2025",
+ "mechanics": [
+  "osavora-seasons"
+ ],
+ "status": "draft",
+ "strategy": "",
+ "monsters": {
+  "8062": {
+   "tags": [
+    {
+     "id": "one_shot",
+     "param": "sans l'état Bénidyas"
+    },
+    {
+     "id": "one_shot",
+     "param": "fin de tour sur glyphe d'Impact"
+    },
+    {
+     "id": "one_shot",
+     "param": "cases fixes après des morts"
+    },
+    {
+     "id": "invulnerable",
+     "param": "sauf 2 tours, à 3 puis 4 morts"
+    },
+    {
+     "id": "team_damage",
+     "param": "Gargameha et Éboulement"
+    },
+    {
+     "id": "phase",
+     "param": "sous 50 % puis 1 % PV ou 2 tours"
+    },
+    {
+     "id": "moves",
+     "param": "repousse puis attire de 6 cases"
+    },
+    {
+     "id": "moves",
+     "param": "repousse de 7 cases, forcé"
+    },
+    {
+     "id": "removes",
+     "param": "résistances, PA, PM, PO"
+    },
+    {
+     "id": "erodes"
+    },
+    {
+     "id": "dispels_you",
+     "param": "réduit la durée de tes effets"
+    },
+    {
+     "id": "buffs_allies",
+     "param": "soin, Puissance ou bouclier"
+    },
+    {
+     "id": "inflicts",
+     "param": "Pesanteur"
+    },
+    {
+     "id": "summons",
+     "param": "Sceaux telluriques"
+    }
+   ],
+   "detail": "L'état Gargandyas l'empêche de regagner de la vie et d'être déplacé. En phases I et II, à la mort de 3 puis 4 monstres de son camp, l'état Invulnérable lui est retiré 2 tours. En phase III, la 5e mort le fait passer dans ton camp.",
+   "mechanics": [
+    "gen-207-8062"
+   ],
+   "deductions": [
+    {
+     "text": "Rester dans l'aura du personnage visé par Rituel Primordial : sans l'état Bénidyas qu'elle donne, un personnage meurt au tour suivant.",
+     "status": "validé"
+    },
+    {
+     "text": "Frapper pendant les 2 tours où il est vulnérable : passer sous le seuil de PV évite l'Éboulement.",
+     "status": "validé"
+    }
+   ]
+  },
+  "8065": {
+   "tags": [],
+   "detail": "Statique. Gargandyas tue ses Sceaux telluriques au tour qui suit leur invocation, et chaque fois qu'il en invoque de nouveaux."
+  },
+  "8064": {
+   "tags": [],
+   "detail": "Statique. Gargandyas tue ses Sceaux telluriques au tour qui suit leur invocation, et chaque fois qu'il en invoque de nouveaux."
+  },
+  "8066": {
+   "tags": [],
+   "detail": "Statique. Gargandyas tue ses Sceaux telluriques au tour qui suit leur invocation, et chaque fois qu'il en invoque de nouveaux."
+  },
+  "8067": {
+   "tags": [],
+   "detail": "Statique. Gargandyas tue ses Sceaux telluriques au tour qui suit leur invocation, et chaque fois qu'il en invoque de nouveaux."
+  }
+ },
+ "bossSummons": {
+  "8062": [
+   8064,
+   8065,
+   8066,
+   8067
+  ]
+ }
+}

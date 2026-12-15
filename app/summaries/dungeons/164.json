@@ -1,0 +1,305 @@
+{
+ "dungeonId": 164,
+ "dungeon": "Breuil du Vénérable",
+ "guide": "https://www.dofuspourlesnoobs.com/breuil-du-venerable.html",
+ "guideUpdated": "13/10/2026",
+ "roomTags": [
+  {
+   "id": "state",
+   "param": "Apathique puis Alerté, 2 tours"
+  },
+  {
+   "id": "state",
+   "param": "Troupeau : partage à 3 PO"
+  }
+ ],
+ "mechanics": [
+  "dimension-waves",
+  "osavora-seasons",
+  "gen-164-room"
+ ],
+ "status": "draft",
+ "strategy": "Hors Vénérable et Monture, les monstres alternent l'état Apathique (aucun dommage) et l'état Alerté. Celui qui perd des PV ou meurt alerte les monstres à 3 cases, qui partagent ses dommages. Presque tous repoussent.",
+ "monsters": {
+  "8042": {
+   "tags": [
+    {
+     "id": "moves",
+     "param": "repousse de 2 à 4 cases"
+    },
+    {
+     "id": "removes",
+     "param": "PO (se cumule) et Critique"
+    },
+    {
+     "id": "buffs_allies",
+     "param": "+2 PO aux monstres à 3 cases"
+    },
+    {
+     "id": "summons",
+     "param": "Bébé Gyrafor"
+    }
+   ],
+   "detail": "À la fin de son tour, il donne +2 PO pour 2 tours aux monstres à 3 cases de lui et rend visibles tes personnages invisibles à 3 cases. Cou Ragan repousse aussi les monstres autour de lui. Kilin Tor retire 50 % de Critique pour 1 tour."
+  },
+  "8057": {
+   "tags": [
+    {
+     "id": "moves",
+     "param": "repousse de 2 à 4 cases"
+    },
+    {
+     "id": "removes",
+     "param": "PO (se cumule) et Critique"
+    }
+   ],
+   "detail": "Bébé invoqué par le Gyrafor : mêmes sorts d'attaque que lui. Cou Ragan repousse aussi les monstres autour de lui, de 2 cases."
+  },
+  "8043": {
+   "tags": [
+    {
+     "id": "moves",
+     "param": "échange de place"
+    },
+    {
+     "id": "erodes",
+     "param": "10 %, jusqu'à 2 cumuls"
+    },
+    {
+     "id": "moves_self",
+     "param": "se téléporte"
+    },
+    {
+     "id": "buffs_allies",
+     "param": "+60 Fuite aux monstres à 3 cases"
+    },
+    {
+     "id": "summons",
+     "param": "Bébé Lapilope"
+    }
+   ],
+   "detail": "Rabitole échange sa place avec sa cible, un personnage ou un monstre. Lagomorsure fait passer le Lapilope de l'autre côté de sa cible. À la fin de son tour, il donne +60 Fuite pour 2 tours aux monstres à 3 cases de lui."
+  },
+  "8058": {
+   "tags": [
+    {
+     "id": "moves",
+     "param": "échange de place"
+    },
+    {
+     "id": "erodes",
+     "param": "10 %, jusqu'à 2 cumuls"
+    },
+    {
+     "id": "moves_self",
+     "param": "se téléporte"
+    }
+   ],
+   "detail": "Bébé invoqué par le Lapilope : mêmes sorts d'attaque que lui. Rabitole échange sa place avec sa cible, un personnage ou un monstre."
+  },
+  "8044": {
+   "tags": [
+    {
+     "id": "moves",
+     "param": "repousse de 2 à 4 cases"
+    },
+    {
+     "id": "heals",
+     "param": "ses alliés"
+    },
+    {
+     "id": "steals",
+     "param": "PM"
+    },
+    {
+     "id": "buffs_allies",
+     "param": "PM"
+    },
+    {
+     "id": "removes",
+     "param": "Fuite"
+    },
+    {
+     "id": "summons",
+     "param": "Bébé Brutapir"
+    }
+   ],
+   "detail": "Tapirateur attire un autre monstre jusqu'à lui, lui rend 8 % de ses PV max et lui donne 1 PM. Tapiroulant repousse de 4 cases tout ce qui est sur sa ligne. Il invoque un Bébé Brutapir au début du combat."
+  },
+  "8059": {
+   "tags": [
+    {
+     "id": "moves",
+     "param": "repousse de 2 à 4 cases"
+    },
+    {
+     "id": "heals",
+     "param": "ses alliés"
+    },
+    {
+     "id": "steals",
+     "param": "PM"
+    },
+    {
+     "id": "buffs_allies",
+     "param": "PM"
+    },
+    {
+     "id": "removes",
+     "param": "Fuite"
+    }
+   ],
+   "detail": "Bébé invoqué par le Brutapir : mêmes sorts que lui. Tapirateur attire un autre monstre jusqu'à lui, lui rend 8 % de ses PV max et lui donne 1 PM."
+  },
+  "8045": {
+   "tags": [
+    {
+     "id": "inflicts",
+     "param": "tour perdu si poussé au mur"
+    },
+    {
+     "id": "moves",
+     "param": "repousse de 4 cases"
+    },
+    {
+     "id": "removes",
+     "param": "Critique et Dommages Critiques"
+    },
+    {
+     "id": "summons",
+     "param": "Bébé Gropotam"
+    }
+   ],
+   "detail": "Hajimeno Hippo : le Gropotam avance, frappe et repousse sa cible de 4 cases. Si cette poussée la blesse, elle passe son prochain tour, sauf si elle subit des dommages directs avant. Il invoque un Bébé Gropotam au début du combat."
+  },
+  "8060": {
+   "tags": [
+    {
+     "id": "inflicts",
+     "param": "tour perdu si poussé au mur"
+    },
+    {
+     "id": "moves",
+     "param": "repousse de 4 cases"
+    },
+    {
+     "id": "removes",
+     "param": "Critique et Dommages Critiques"
+    }
+   ],
+   "detail": "Bébé invoqué par le Gropotam : mêmes sorts que lui. Hajimeno Hippo : il avance, frappe et repousse sa cible de 4 cases. Si cette poussée la blesse, elle passe son prochain tour, sauf si elle subit des dommages directs avant."
+  },
+  "8046": {
+   "tags": [
+    {
+     "id": "moves",
+     "param": "attire, téléporte symétriquement"
+    },
+    {
+     "id": "moves_self",
+     "param": "avance, se téléporte"
+    },
+    {
+     "id": "removes",
+     "param": "Fuite"
+    },
+    {
+     "id": "summons",
+     "param": "Bébé Amphibouc"
+    }
+   ],
+   "detail": "Cornebouc fait passer tes personnages au contact de l'autre côté de lui. Perlambouc attire sa cible de 4 cases et lui pose un poison Eau en vol de vie, au début de ses 2 prochains tours."
+  },
+  "8061": {
+   "tags": [
+    {
+     "id": "moves",
+     "param": "attire, téléporte symétriquement"
+    },
+    {
+     "id": "moves_self",
+     "param": "avance, se téléporte"
+    },
+    {
+     "id": "removes",
+     "param": "Fuite"
+    }
+   ],
+   "detail": "Bébé invoqué par l'Amphibouc : mêmes sorts que lui. Cornebouc fait passer tes personnages au contact de l'autre côté de lui. Perlambouc attire sa cible de 4 cases et lui pose un poison Eau en vol de vie, au début de ses 2 prochains tours."
+  },
+  "8047": {
+   "tags": [
+    {
+     "id": "invulnerable",
+     "param": "tant qu'il a l'état Endormi"
+    },
+    {
+     "id": "team_damage",
+     "param": "Primartèlement, Cri Vénérable"
+    },
+    {
+     "id": "moves",
+     "param": "attire tout le monde de 4 cases"
+    },
+    {
+     "id": "phase",
+     "param": "à 50 % PV"
+    },
+    {
+     "id": "removes",
+     "param": "PA et PM en zone, se cumule"
+    },
+    {
+     "id": "summons",
+     "param": "Monture du Vénérable"
+    }
+   ],
+   "detail": "Au début du combat, il est dans l'état Endormi : invulnérable, il n'inflige aucun dommage. Il se réveille quand il reçoit l'état Alerté ou quand sa Monture meurt. Tant qu'elle vit, il se rendort une fois l'état Alerté fini.",
+   "mechanics": [
+    "gen-164-8047"
+   ],
+   "deductions": [
+    {
+     "text": "Quand sa Monture meurt, il se réveille pour tout le combat : il ne peut plus se rendormir ni redevenir invulnérable.",
+     "status": "validé"
+    }
+   ]
+  },
+  "8120": {
+   "tags": [
+    {
+     "id": "buffs_allies",
+     "param": "+2 % dommages finaux"
+    },
+    {
+     "id": "kill_condition",
+     "param": "sa mort réveille le Vénérable"
+    },
+    {
+     "id": "flees"
+    }
+   ],
+   "detail": "Elle a 0 PA et 10 PM, ne tacle pas et ne peut pas être taclée. À la fin de son tour, tant qu'elle vit, tous les monstres gagnent 2 % de dommages finaux. Sa mort réveille le Vénérable Endormi pour tout le combat."
+  }
+ },
+ "bossSummons": {
+  "8042": [
+   8057
+  ],
+  "8043": [
+   8058
+  ],
+  "8044": [
+   8059
+  ],
+  "8045": [
+   8060
+  ],
+  "8046": [
+   8061
+  ],
+  "8047": [
+   8120
+  ]
+ }
+}

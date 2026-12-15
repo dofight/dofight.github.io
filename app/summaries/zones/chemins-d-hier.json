@@ -1,0 +1,105 @@
+{
+ "zone": "Chemins d'hier",
+ "dungeonId": 85,
+ "guide": "https://www.dofuspourlesnoobs.com/meacutegalithe-de-fraktale.html",
+ "guideUpdated": "?",
+ "dungeon": "Mégalithe de Fraktale",
+ "status": "draft",
+ "strategy": "Chaque monstre renvoie 50 % des dommages qu'il subit à tous ceux à 2 cases ou moins de lui, ses alliés compris.",
+ "mechanics": [
+  "xelorium-modifiers"
+ ],
+ "monsters": {
+  "3845": {
+   "tags": [
+    {
+     "id": "reflect",
+     "param": "à tous ceux à 2 PO de lui"
+    },
+    {
+     "id": "removes",
+     "param": "PA, Puissance, durée des effets"
+    },
+    {
+     "id": "heals",
+     "param": "soi-même",
+     "source": "spells"
+    },
+    {
+     "id": "buffs_allies",
+     "param": "Puissance",
+     "source": "spells"
+    },
+    {
+     "id": "moves_self",
+     "param": "se téléporte",
+     "source": "spells"
+    },
+    {
+     "id": "moves",
+     "param": "attire",
+     "source": "spells"
+    }
+   ],
+   "detail": "Répartit la moitié des dégâts qu'il subit sur tous ceux à 2 PO ou moins de lui. Le frapper retire à l'attaquant et à ses voisins des PA (Eau), de la durée d'effets (Feu) ou de la Puissance (Air).",
+   "guide": "https://www.dofuspourlesnoobs.com/on-recherche-morblok.html"
+  },
+  "3857": {
+   "tags": [
+    {
+     "id": "moves",
+     "param": "pousse",
+     "source": "spells"
+    },
+    {
+     "id": "moves_self",
+     "param": "avance",
+     "source": "spells"
+    },
+    {
+     "id": "state",
+     "param": "frappé en ligne : te recule"
+    }
+   ]
+  },
+  "3856": {
+   "tags": [
+    {
+     "id": "heals",
+     "param": "soi et ses alliés",
+     "source": "spells"
+    },
+    {
+     "id": "heals",
+     "param": "ceux qui frappent sa cible"
+    }
+   ]
+  },
+  "3855": {
+   "tags": [
+    {
+     "id": "removes",
+     "param": "PM",
+     "source": "spells"
+    },
+    {
+     "id": "state",
+     "param": "sa cible subit 150 % des dégâts"
+    }
+   ]
+  },
+  "3854": {
+   "tags": [
+    {
+     "id": "one_shot",
+     "param": "au CaC"
+    },
+    {
+     "id": "moves",
+     "param": "échange de place",
+     "source": "spells"
+    }
+   ]
+  }
+ }
+}

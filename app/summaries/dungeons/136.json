@@ -1,0 +1,231 @@
+{
+ "dungeonId": 136,
+ "dungeon": "Bataille de l'Aurore Pourpre",
+ "guide": "https://www.dofuspourlesnoobs.com/bataille-de-l-aurore-pourpre.html",
+ "guideUpdated": "12/04/2024",
+ "roomTags": [
+  {
+   "id": "summons",
+   "param": "Cauchemar sans monstre en vue"
+  },
+  {
+   "id": "invisible",
+   "param": "monstres en vue d'un monstre tué"
+  }
+ ],
+ "mechanics": [
+  "destroyers-nightmare",
+  "gen-136-room"
+ ],
+ "status": "draft",
+ "strategy": "Chaque monstre sauf le boss reçoit au début du combat un des six effets d'Ahcos. Pugnacité Chaotique : sous 50 % de PV, il attire un personnage de 4 cases. Support Chaotique : le monstre soigné subit 15 % des dommages.",
+ "monsters": {
+  "6792": {
+   "tags": [
+    {
+     "id": "invulnerable",
+     "param": "à distance si le Bonraphin vit"
+    },
+    {
+     "id": "invulnerable",
+     "param": "au CaC si le Brâklotin vit"
+    },
+    {
+     "id": "kill_condition",
+     "param": "10 Colère et 10 Haine"
+    },
+    {
+     "id": "summons",
+     "param": "Bonraphin, Brâklotin, Cauchemar"
+    },
+    {
+     "id": "moves",
+     "param": "repousse, attire"
+    },
+    {
+     "id": "moves_self",
+     "param": "se téléporte"
+    },
+    {
+     "id": "erodes"
+    }
+   ],
+   "detail": "Ses PV ne descendent pas sous 20 %. Frapper le Bonraphin à distance ou le Brâklotin au CaC lui donne un cumul de l'état Colère Bontarienne ou Haine Brâkmarienne. À 10 et 10, au début de son tour, il tue les deux et ce seuil est retiré.",
+   "mechanics": [
+    "gen-136-6792"
+   ],
+   "deductions": [
+    {
+     "text": "ne pas rester à son CaC dos à un obstacle",
+     "status": "validé"
+    }
+   ]
+  },
+  "6793": {
+   "tags": [
+    {
+     "id": "invulnerable",
+     "param": "à distance"
+    },
+    {
+     "id": "moves",
+     "param": "repousse de 2 cases"
+    },
+    {
+     "id": "buffs_allies",
+     "param": "Colère pour L'Éternel Conflit"
+    }
+   ],
+   "detail": "Intacleur et Intaclable. Tant qu'il vit, L'Éternel Conflit est invulnérable à distance. Quand il subit des dommages à distance ou lance Colonne de Lumière, L'Éternel Conflit gagne un cumul de l'état Colère Bontarienne."
+  },
+  "6794": {
+   "tags": [
+    {
+     "id": "invulnerable",
+     "param": "au CaC"
+    },
+    {
+     "id": "moves",
+     "param": "attire, téléporte en symétrie"
+    },
+    {
+     "id": "heals",
+     "param": "L'Éternel Conflit"
+    },
+    {
+     "id": "buffs_allies",
+     "param": "Haine pour L'Éternel Conflit"
+    }
+   ],
+   "detail": "Intacleur et Intaclable. Tant qu'il vit, L'Éternel Conflit est invulnérable au CaC. Quand il subit des dommages au CaC ou lance Colonne de Flammes, L'Éternel Conflit gagne un cumul de l'état Haine Brâkmarienne."
+  },
+  "6804": {
+   "tags": [
+    {
+     "id": "moves",
+     "param": "échange de place"
+    },
+    {
+     "id": "moves",
+     "param": "ramène au début de combat"
+    },
+    {
+     "id": "removes",
+     "param": "PM"
+    }
+   ],
+   "detail": "Hors Songes, L'Éternel Conflit l'invoque à la mort du Bonraphin ou du Brâklotin, et garde 1 PV tant qu'il vit (pas quand ils l'invoquent eux-mêmes). Invoqué sans eux, il ramène tout le monde au début de combat 2 tours après, puis meurt."
+  },
+  "6787": {
+   "tags": [
+    {
+     "id": "steals",
+     "param": "Force autour de sa cible"
+    },
+    {
+     "id": "removes",
+     "param": "PM"
+    },
+    {
+     "id": "inflicts",
+     "param": "Affaibli"
+    },
+    {
+     "id": "moves_self",
+     "param": "avance de 6 cases"
+    }
+   ],
+   "detail": "Uppercut Abyssal fait plus de dommages à chaque palier de 20 % de PV qu'il a perdus. Ruade Brutale le fait avancer de 6 cases vers sa cible."
+  },
+  "6788": {
+   "tags": [
+    {
+     "id": "moves",
+     "param": "repousse de 2 cases"
+    },
+    {
+     "id": "inflicts",
+     "param": "Pesanteur"
+    }
+   ],
+   "detail": "Si la cible de Langue Démoniaque subit des dommages de poussée, elle subit en plus des dommages Air. Chaque lancer de Torrent Diabolique donne au Diabélial +40 Dommages sur ce sort (3 tours), cumulables."
+  },
+  "6789": {
+   "tags": [
+    {
+     "id": "reflect",
+     "param": "à distance, 2 tours"
+    },
+    {
+     "id": "heals",
+     "param": "monstres autour de sa cible"
+    },
+    {
+     "id": "steals",
+     "param": "PM"
+    }
+   ],
+   "detail": "Faux-Ouragan : les monstres en cercle de 2 cases autour du personnage touché sont soignés de 75 % des dommages qu'il subit. Regard de l'Hérétique marque sa cible, qui subit des dommages Air à la fin du tour du Typhomet."
+  },
+  "6790": {
+   "tags": [
+    {
+     "id": "summons",
+     "param": "Démoloch"
+    },
+    {
+     "id": "buffs_allies",
+     "param": "bouclier et critique"
+    },
+    {
+     "id": "heals",
+     "param": "un autre monstre"
+    }
+   ],
+   "detail": "Salammbô donne bouclier, critique et dommages critiques (2 tours, désenvoûtables) à lui et aux monstres en cercle de 2 cases. Le Démoloch qu'il invoque le booste ; frappé, ce Démoloch le soigne de 25 % des dommages subis."
+  },
+  "6808": {
+   "tags": [
+    {
+     "id": "buffs_allies",
+     "param": "le Démoloch qui l'a invoqué"
+    },
+    {
+     "id": "heals",
+     "param": "son invocateur si frappé"
+    }
+   ],
+   "detail": "Il donne au Démoloch qui l'a invoqué +10 % de Vitalité, +10 Dommages et +20 Soins à Appétit Infernal, cumulables. Quand il subit des dommages, son invocateur est soigné de 25 % de ces dommages."
+  },
+  "6791": {
+   "tags": [
+    {
+     "id": "glyphs",
+     "param": "Feu, -2 PA, -50 Fuite"
+    },
+    {
+     "id": "inflicts",
+     "param": "Enraciné"
+    },
+    {
+     "id": "removes",
+     "param": "4 PM dans 3 tours"
+    },
+    {
+     "id": "erodes"
+    }
+   ],
+   "detail": "Pacte Démoniaque : poison Eau 2 tours, puis 3 tours plus tard des dommages Eau et -4 PM (2 tours). Si la cible subit des dommages de poussée dans les 2 tours, Pacte Démoniaque est retiré."
+  }
+ },
+ "bossSummons": {
+  "6792": [
+   6793,
+   6794,
+   6804
+  ],
+  "6790": [
+   6808
+  ]
+ }
+}

@@ -1,0 +1,127 @@
+{
+ "dungeonId": -102,
+ "dungeon": "Cratère Minus (Grozilla et Grasmera Somnambules)",
+ "guide": "https://www.dofuspourlesnoobs.com/grozilla-et-grasmera.html",
+ "guideUpdated": "21/07/2023",
+ "status": "draft",
+ "strategy": "La Krokille Juvénile Sèche repousse de 4 cases. L'Insipide booste toutes les Krokilles, sur toute la carte. L'Humide vole des PA ; son glyphe retire 3 PA au personnage qui commence son tour dessus.",
+ "monsters": {
+  "3295": {
+   "tags": [
+    {
+     "id": "inflicts",
+     "param": "Tyrannisé (tout le combat)"
+    },
+    {
+     "id": "inflicts",
+     "param": "Tour annulé si état Météoroïde"
+    },
+    {
+     "id": "moves",
+     "param": "attire de 4 cases"
+    },
+    {
+     "id": "buffs_allies",
+     "param": "invocations : Vitalité, Dommages"
+    }
+   ],
+   "detail": "Sur un personnage en état Météoroïde (donné par Grasmera Somnambule), Tyrannisation ajoute des dommages de 50 % de ses PV actuels. L'état Apocalypse d'Atomes Crochus vise une autre Grasmera, absente de ce combat.",
+   "mechanics": [
+    "gen--102-3295"
+   ]
+  },
+  "3298": {
+   "tags": [
+    {
+     "id": "inflicts",
+     "param": "Météoroïde (tout le combat)"
+    },
+    {
+     "id": "inflicts",
+     "param": "Tour annulé si état Tyrannisé"
+    },
+    {
+     "id": "summons",
+     "param": "Krokilles Juvéniles ou Novices"
+    },
+    {
+     "id": "moves_self",
+     "param": "avance de 4 cases vers sa cible"
+    }
+   ],
+   "detail": "Sur un personnage en état Tyrannisé (donné par Grozilla Somnambule), Météore ajoute des dommages de 50 % de ses PV actuels. Apocalypse demande l'état Apocalypse, qu'aucun monstre de ce combat ne lui donne.",
+   "mechanics": [
+    "gen--102-3298"
+   ]
+  },
+  "3145": {
+   "tags": [
+    {
+     "id": "buffs_allies",
+     "param": "les Krokilles, toute la carte"
+    },
+    {
+     "id": "dispels_you",
+     "param": "sa cible, si dommages au CaC"
+    }
+   ],
+   "detail": "Esprit de Meute booste chaque Krokille selon son type, sur toute la carte : Puissance, Tacle, Soins, Retrait PA ou Fuite. Les boosts se cumulent et sont désenvoûtables. Septicémie : 6 à 10 dommages Neutre par tour, 3 tours."
+  },
+  "3146": {
+   "tags": [
+    {
+     "id": "buffs_allies",
+     "param": "Dommages, autour de soi"
+    },
+    {
+     "id": "moves_self",
+     "param": "se téléporte"
+    }
+   ]
+  },
+  "3147": {
+   "tags": [
+    {
+     "id": "heals",
+     "param": "ceux qui frappent sa cible"
+    },
+    {
+     "id": "heals",
+     "param": "soi et ses alliés"
+    }
+   ],
+   "detail": "Curée : pendant 2 tours, qui frappe le personnage ciblé se soigne de 100 % des dommages faits."
+  },
+  "3148": {
+   "tags": [
+    {
+     "id": "glyphs",
+     "param": "PA : -3 personnages, +2 monstres"
+    },
+    {
+     "id": "steals",
+     "param": "PA"
+    }
+   ]
+  },
+  "3149": {
+   "tags": [
+    {
+     "id": "moves",
+     "param": "repousse de 4 cases"
+    },
+    {
+     "id": "steals",
+     "param": "Dommages"
+    }
+   ],
+   "detail": "Souffle Percutant lui donne aussi des Dommages Poussée : le personnage repoussé contre un obstacle subit des dommages.",
+   "deductions": [
+    {
+     "text": "le personnage repoussé contre un obstacle subit des dommages",
+     "status": "validé"
+    }
+   ]
+  }
+ }
+}

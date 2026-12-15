@@ -1,0 +1,158 @@
+{
+ "dungeonId": 70,
+ "dungeon": "Laboratoire de Nileza",
+ "guide": "https://www.dofuspourlesnoobs.com/laboratoire-de-nileza.html",
+ "guideUpdated": "21/06/2026",
+ "status": "draft",
+ "strategy": "Les monstres déplacent : le Nessil attire puis repousse de 6 cases, le Drosérâle repousse qui le frappe ou frappe un monstre à son contact. Déplacé, le Krakal te met en Pesanteur et booste les monstres proches.",
+ "monsters": {
+  "3397": {
+   "tags": [
+    {
+     "id": "one_shot",
+     "param": "joueurs collés en fin de tour"
+    },
+    {
+     "id": "swaps_on_hit",
+     "param": "à distance, te met sur un glyphe"
+    },
+    {
+     "id": "inflicts",
+     "param": "Pacifiste si loin de lui"
+    },
+    {
+     "id": "inflicts",
+     "param": "Acide, Amer, Aigre selon ses PV"
+    },
+    {
+     "id": "inflicts",
+     "param": "Pesanteur à son tour 7"
+    },
+    {
+     "id": "inflicts",
+     "param": "Insoignable dès son tour 9"
+    },
+    {
+     "id": "removes",
+     "param": "Fuite puis Tacle, toute l'équipe"
+    },
+    {
+     "id": "erodes",
+     "param": "à 1-2 cases si frappé à distance"
+    },
+    {
+     "id": "glyphs",
+     "param": "PV érodés, -Fuite, -Tacle"
+    },
+    {
+     "id": "heals",
+     "param": "soi-même si frappé au CaC"
+    },
+    {
+     "id": "moves",
+     "param": "repousse, échange de place"
+    },
+    {
+     "id": "flees"
+    }
+   ],
+   "detail": "Frappé à distance, il prend la place de l'attaquant, qui arrive sur un glyphe ; tous ceux à 1 ou 2 cases de lui subissent 200 % des dommages qu'il a subis, en Air. À la fin du tour d'un joueur, les joueurs collés à ce joueur sont tués.",
+   "mechanics": [
+    "gen-70-3397"
+   ],
+   "deductions": [
+    {
+     "text": "ne jamais finir son tour collé à un autre joueur",
+     "status": "validé"
+    }
+   ]
+  },
+  "3392": {
+   "tags": [
+    {
+     "id": "reflect",
+     "param": "à distance, soi et ses alliés"
+    },
+    {
+     "id": "moves",
+     "param": "attire puis repousse de 6 cases"
+    },
+    {
+     "id": "flees"
+    }
+   ],
+   "detail": "Avec Loch, les personnages touchés subissent 40 % de dommages en plus pendant 1 tour. Avec Drako, pendant 2 tours, lui et les monstres à son contact renvoient 50 dommages subis à distance (désenvoûtable)."
+  },
+  "3393": {
+   "tags": [
+    {
+     "id": "moves",
+     "param": "attire de 1 case"
+    },
+    {
+     "id": "inflicts",
+     "param": "Pesanteur à 3 cases si déplacé"
+    },
+    {
+     "id": "buffs_allies",
+     "param": "si déplacé"
+    },
+    {
+     "id": "removes",
+     "param": "Fuite, se cumule"
+    }
+   ],
+   "detail": "Morsure de soie fait plus de dommages à mesure qu'il perd des PV. Avec Pelage de glace, pendant 2 tours, s'il est déplacé, à 3 cases : tes personnages passent en Pesanteur mais ont +50 dommages infligés ; lui et les monstres, +200 Dommages."
+  },
+  "3394": {
+   "tags": [
+    {
+     "id": "erodes",
+     "param": "se cumule"
+    },
+    {
+     "id": "removes",
+     "param": "Soins"
+    },
+    {
+     "id": "moves_self",
+     "param": "se téléporte"
+    }
+   ],
+   "detail": "L'érosion de Picorection se cumule sans limite. Avec Duvet Téran, il prend un bouclier et l'état Lourd ; frappé dans les 2 tours, il donne un bouclier à tous ceux en croix de 4 cases autour de lui, monstres et tes personnages compris."
+  },
+  "3395": {
+   "tags": [
+    {
+     "id": "poison_mp",
+     "param": "Neutre"
+    },
+    {
+     "id": "removes",
+     "param": "PM au CaC, se cumule"
+    },
+    {
+     "id": "removes",
+     "param": "PA à qui le frappe au CaC"
+    }
+   ],
+   "detail": "Glusure : le personnage touché subit, à la fin de son propre tour, des dégâts Neutre pour chaque PM qu'il a utilisé. Avec Sérum à tout faire, pendant 2 tours, celui qui le frappe au CaC perd 3 PA et subit des dégâts Eau en vol de vie."
+  },
+  "3396": {
+   "tags": [
+    {
+     "id": "steals",
+     "param": "4 PM à distance"
+    },
+    {
+     "id": "moves",
+     "param": "repousse qui frappe ses voisins"
+    },
+    {
+     "id": "flees"
+    }
+   ],
+   "detail": "Avec Bractérie, pendant 2 tours, celui qui frappe le Drosérâle ou un monstre à son contact est repoussé de 2 cases (4 en coup critique). Stigmatraque repousse de 2 cases tes personnages en croix de 2 à 4 cases autour de lui."
+  }
+ }
+}

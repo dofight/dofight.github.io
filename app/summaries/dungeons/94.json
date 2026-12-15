@@ -1,0 +1,183 @@
+{
+ "dungeonId": 94,
+ "dungeon": "Plateau de Ush",
+ "guide": "https://www.dofuspourlesnoobs.com/plateau-de-ush.html",
+ "guideUpdated": "?",
+ "roomTags": [
+  {
+   "id": "state",
+   "param": "Matoumorphose : sorts renforcés"
+  }
+ ],
+ "mechanics": [
+  "dimension-waves",
+  "ecaflipus-modifiers",
+  "gen-94-room"
+ ],
+ "status": "draft",
+ "strategy": "À chaque tour, l'état Matoumorphose passe d'un chat à un autre chat et change ses sorts : en Matoumorphose, le Chakichan tue sa cible au CaC, le Chargus met sa cible en Pacifiste et le Chacrebleu vole 2 PM.",
+ "monsters": {
+  "4264": {
+   "tags": [
+    {
+     "id": "invulnerable",
+     "param": "à distance en Rouge, CaC en Noir"
+    },
+    {
+     "id": "kill_condition",
+     "param": "tuer l'un ou l'autre Ush Galesh"
+    },
+    {
+     "id": "no_summon",
+     "param": "tuées à son CaC"
+    },
+    {
+     "id": "moves",
+     "param": "repousse de 3 cases"
+    },
+    {
+     "id": "removes",
+     "param": "15 % Résistance, 1 tour"
+    }
+   ],
+   "detail": "En état Rouge, il ne subit que les dommages au CaC ; en état Noir, que ceux à distance. Poisons et dommages de poussée ne le touchent jamais. Les deux Ush Galesh partagent leurs dommages et meurent ensemble.",
+   "mechanics": [
+    "gen-94-4264"
+   ],
+   "deductions": [
+    {
+     "text": "Frapper au CaC celui en état Rouge, à distance celui en état Noir : tout autre dommage est annulé.",
+     "status": "validé"
+    },
+    {
+     "text": "Poisons et dommages de poussée ne le touchent jamais.",
+     "status": "validé"
+    }
+   ]
+  },
+  "4265": {
+   "tags": [
+    {
+     "id": "invulnerable",
+     "param": "à distance en Rouge, CaC en Noir"
+    },
+    {
+     "id": "kill_condition",
+     "param": "tuer l'un ou l'autre Ush Galesh"
+    },
+    {
+     "id": "moves",
+     "param": "attire de 3 cases"
+    },
+    {
+     "id": "removes",
+     "param": "3 PM au CaC"
+    }
+   ],
+   "detail": "Il est en état Noir au début du combat, donné par l'autre Ush Galesh : il ne subit alors que les dommages à distance. Frappé à distance, il passe en état Rouge. Les deux partagent leurs dommages et meurent ensemble."
+  },
+  "4296": {
+   "tags": [
+    {
+     "id": "hit_to_heal",
+     "param": "et les monstres à 4 cases"
+    },
+    {
+     "id": "heals",
+     "param": "ceux qui frappent sa cible"
+    }
+   ],
+   "detail": "Une fois Ailurophilie lancé, quand il subit des dommages, une fois par tour au plus, il soigne celui qui l'a frappé et les monstres à 4 cases de lui. Pendant 1 tour, frapper le personnage touché par Léchouille soigne l'attaquant."
+  },
+  "4297": {
+   "tags": [
+    {
+     "id": "reflect",
+     "param": "CaC, vers le personnage marqué"
+    },
+    {
+     "id": "inflicts",
+     "param": "C'est toi le Chacha !"
+    },
+    {
+     "id": "moves",
+     "param": "échange de place, attire"
+    },
+    {
+     "id": "steals",
+     "param": "2 PM en Matoumorphose"
+    }
+   ],
+   "detail": "Retour de Chachaton met sa cible en état C'est toi le Chacha ! (1 tour) : frapper le Chacrebleu au CaC lui renvoie alors les dommages, en Terre. Fortifichation : un bouclier par personnage à son CaC, et en Matoumorphose 2 PM volés à chacun."
+  },
+  "4298": {
+   "tags": [
+    {
+     "id": "one_shot",
+     "param": "au CaC en Matoumorphose"
+    },
+    {
+     "id": "poison_mp",
+     "param": "Feu"
+    }
+   ],
+   "detail": "En état Matoumorphose, Griffe à un Pouce tue sa cible au CaC. Sans l'état, ses dommages augmentent avec les PM qu'il lui reste. Mawatougeri inflige des dommages Feu pour chaque PM utilisé par sa cible. Chaque coup à distance lui donne 1 PM."
+  },
+  "4299": {
+   "tags": [
+    {
+     "id": "inflicts",
+     "param": "Pacifiste en Matoumorphose"
+    },
+    {
+     "id": "removes",
+     "param": "Puissance sans Matoumorphose"
+    },
+    {
+     "id": "summons",
+     "param": "un double de soi"
+    },
+    {
+     "id": "moves",
+     "param": "repousse de 3 cases"
+    }
+   ],
+   "detail": "Il invoque un double de lui-même, tué à la fin du tour suivant. Sans l'état Matoumorphose, Vieillissement Prématuré retire de la Puissance à sa cible et se donne de la Puissance (désenvoûtable). Avec l'état, il met sa cible en Pacifiste."
+  },
+  "4314": {
+   "tags": [
+    {
+     "id": "moves",
+     "param": "repousse de 3 cases"
+    },
+    {
+     "id": "inflicts",
+     "param": "Pacifiste en Matoumorphose"
+    },
+    {
+     "id": "removes",
+     "param": "Puissance sans Matoumorphose"
+    }
+   ],
+   "detail": "Double du Chargus, sans sort de dommages. Il reçoit l'état Matoumorphose si le Chargus qui l'invoque l'a. Il est tué à la fin du tour qui suit son invocation."
+  },
+  "4300": {
+   "tags": [
+    {
+     "id": "dispels_you",
+     "param": "réduit tes effets de 1 tour"
+    },
+    {
+     "id": "removes",
+     "param": "40 Tacle autour de sa cible"
+    }
+   ],
+   "detail": "Griffure Ondulante frappe de nouveau en Terre à la fin de chaque tour de sa cible, jusqu'à ce qu'elle reçoive un soin. En état Matoumorphose, Miaoulement touche tous ses ennemis à 4 cases de lui."
+  }
+ },
+ "bossSummons": {
+  "4299": [
+   4314
+  ]
+ }
+}

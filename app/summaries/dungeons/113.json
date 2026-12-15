@@ -1,0 +1,102 @@
+{
+ "dungeonId": 113,
+ "dungeon": "Fonderie des Waddicts",
+ "guide": "https://www.dofuspourlesnoobs.com/fonderie-des-waddicts.html",
+ "guideUpdated": "22/04/2025",
+ "status": "draft",
+ "strategy": "Tous les monstres sauf Mawabouaino peuvent se téléporter n'importe où sur la carte une fois par tour (Mowfal) : rester loin d'eux ne met pas à l'abri.",
+ "monsters": {
+  "5653": {
+   "tags": [
+    {
+     "id": "glyphs",
+     "param": "à la mort d'un monstre"
+    },
+    {
+     "id": "summons",
+     "param": "Twakeuf"
+    },
+    {
+     "id": "moves",
+     "param": "repousse autour de soi"
+    },
+    {
+     "id": "removes",
+     "param": "PM"
+    }
+   ],
+   "detail": "Si un monstre meurt, Mawabouaino pose sur sa case un glyphe Fondu Déchaîné (tant qu'il vit) : 300 Puissance, 3 PA et Chocomatose (2 tours) pour tous, personnages compris. Éviter de tuer un monstre près des autres : son glyphe les booste.",
+   "deductions": [
+    {
+     "text": "Éviter de tuer un monstre près des autres : son glyphe les booste.",
+     "status": "validé"
+    },
+    {
+     "text": "rester loin d'eux ne met pas à l'abri",
+     "status": "validé"
+    }
+   ]
+  },
+  "5652": {
+   "tags": [
+    {
+     "id": "steals",
+     "param": "Vitalité"
+    },
+    {
+     "id": "removes",
+     "param": "Tacle, cumulable"
+    }
+   ],
+   "detail": "Absowption vole de la Vitalité à sa cible. Chaque Spiwitueuw retire du Tacle à sa cible ; les retraits se cumulent."
+  },
+  "5689": {
+   "tags": [
+    {
+     "id": "moves",
+     "param": "attire"
+    },
+    {
+     "id": "moves_self",
+     "param": "avance de 3 cases"
+    },
+    {
+     "id": "removes",
+     "param": "PM"
+    }
+   ],
+   "detail": "Chaque Wagglutinant lui donne du Tacle pour 2 tours ; les gains se cumulent : plus il frappe, plus il est dur de se dégager de lui."
+  },
+  "5690": {
+   "tags": [
+    {
+     "id": "steals",
+     "param": "Puissance, cumulable"
+    }
+   ],
+   "detail": "Chaque Stéwoïdes retire de la Puissance à sa cible et en donne autant à Waccro pour 2 tours ; les effets se cumulent. Le gain de Waccro est désenvoûtable."
+  },
+  "5691": {
+   "tags": [
+    {
+     "id": "removes",
+     "param": "PO, cumulable"
+    }
+   ],
+   "detail": "Chokobombawde et Twanchée touchent tout le monde dans leur zone, ses alliés compris. Chaque Ombwage retire de la PO à sa cible ; les retraits se cumulent."
+  },
+  "5692": {
+   "tags": [
+    {
+     "id": "heals",
+     "param": "monstres autour de sa cible"
+    },
+    {
+     "id": "buffs_allies",
+     "param": "PM, dommages finaux, résistances"
+    }
+   ],
+   "detail": "Céléwité donne 2 PM aux monstres proches. Secouwiste soigne les monstres collés à sa cible, autant que les dommages infligés. Œufowie donne à un monstre des dommages finaux s'il a au moins 50 % de ses PV, des résistances sinon."
+  }
+ }
+}

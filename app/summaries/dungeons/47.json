@@ -1,0 +1,114 @@
+{
+ "dungeonId": 47,
+ "dungeon": "Donjon des Squelettes",
+ "guide": "https://www.dofuspourlesnoobs.com/donjon-des-squelettes.html",
+ "guideUpdated": "12/11/2024",
+ "status": "draft",
+ "strategy": "Tous les monstres sauf le Chafer Invisible ont une Résistance Poussée négative : les pousser contre un obstacle les blesse davantage. Do Fus Rah ! du Chafer Draugr leur donne de la Résistance Poussée.",
+ "monsters": {
+  "3238": {
+   "tags": [
+    {
+     "id": "removes",
+     "param": "PM à distance"
+    },
+    {
+     "id": "steals",
+     "param": "PV au CaC"
+    }
+   ],
+   "detail": "Dès le tour 2, il peut lancer Bunshin : il crée des illusions, puis son tour se termine. Kikoha retire 1 PM non esquivable à sa cible, une fois par cible et par tour. Bushido vole de la vie au CaC, en ligne.",
+   "deductions": [
+    {
+     "text": "les pousser contre un obstacle les blesse davantage",
+     "status": "validé"
+    }
+   ]
+  },
+  "3239": {
+   "tags": [
+    {
+     "id": "poison_mp",
+     "param": "Air"
+    },
+    {
+     "id": "glyphs",
+     "param": "Helheim : vol Air en fin de tour"
+    },
+    {
+     "id": "inflicts",
+     "param": "Pesanteur au CaC"
+    },
+    {
+     "id": "moves",
+     "param": "pousse toute la ligne"
+    },
+    {
+     "id": "removes",
+     "param": "Résistance Poussée, cumul"
+    },
+    {
+     "id": "buffs_allies",
+     "param": "Résistance Poussée"
+    }
+   ],
+   "detail": "Hel : à la fin de son tour, le personnage visé perd des PV pour chaque PM utilisé. Un glyphe Helheim est posé sous lui : tout personnage qui y finit son tour se fait voler de la vie. Do Fus Rah ! pousse de 5 cases tous ceux de la ligne.",
+   "deductions": [
+    {
+     "text": "Hel : à la fin de son tour, le personnage visé perd des PV pour chaque PM utilisé. Un glyphe Helheim est posé sous lui : tout personnage qui y finit son tour se fait voler de la vie.",
+     "status": "à vérifier"
+    }
+   ]
+  },
+  "108": {
+   "tags": [
+    {
+     "id": "reflect",
+     "param": "donne un renvoi à sa cible"
+    },
+    {
+     "id": "moves",
+     "param": "pousse de 5 cases au CaC"
+    }
+   ],
+   "detail": "Disruption : pendant 2 tours, sa cible renvoie 15 dommages. Embrochement pousse de 5 cases au CaC, monstres compris."
+  },
+  "110": {
+   "tags": [
+    {
+     "id": "invisible",
+     "param": "2 tours, tous les 4 tours"
+    }
+   ]
+  },
+  "3240": {
+   "tags": [
+    {
+     "id": "removes",
+     "param": "Fuite et Résistance Eau, cumul"
+    },
+    {
+     "id": "melee_resist",
+     "param": "pendant 3 tours"
+    },
+    {
+     "id": "moves_self",
+     "param": "avance de 2 cases vers sa cible"
+    }
+   ],
+   "detail": "Élancé de Couteau retire de la Fuite et de la Résistance Eau (cumulable 5 fois), puis il avance de 2 cases vers sa cible. Curare frappe en Eau. Pendant 3 tours, sa cible subit des dommages Eau au début de son tour (cumulable 3 fois).",
+   "deductions": [
+    {
+     "text": "Fuite et Résistance Eau, cumul",
+     "status": "validé"
+    }
+   ]
+  },
+  "396": {
+   "tags": []
+  },
+  "54": {
+   "tags": []
+  }
+ }
+}

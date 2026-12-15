@@ -1,0 +1,156 @@
+{
+ "dungeonId": 69,
+ "dungeon": "Forgefroide de Missiz Frizz",
+ "guide": "https://www.dofuspourlesnoobs.com/forgefroide-de-missiz-frizz.html",
+ "guideUpdated": "25/09/2022",
+ "status": "draft",
+ "strategy": "Chaque monstre a un sort qui, pendant 1 ou 2 tours, réagit quand il subit des dommages à distance (le Frimar : quand il est déplacé) : dommages répercutés autour de lui, Pesanteur, PV max retirés, bonus aux monstres.",
+ "monsters": {
+  "3385": {
+   "tags": [
+    {
+     "id": "reflect",
+     "param": "au contact si frappé à distance"
+    },
+    {
+     "id": "moves",
+     "param": "attire, échange de place"
+    },
+    {
+     "id": "inflicts",
+     "param": "Pesanteur"
+    },
+    {
+     "id": "removes",
+     "param": "Fuite"
+    },
+    {
+     "id": "buffs_allies",
+     "param": "Dommages si frappé à distance"
+    }
+   ],
+   "detail": "Après Bidiotisme, pendant 2 tours, quand il subit des dommages à distance, il les répercute sur tes personnages et les monstres en croix de 1 case autour de lui, et ces monstres gagnent 500 Dommages, désenvoûtables."
+  },
+  "3386": {
+   "tags": [
+    {
+     "id": "reflect",
+     "param": "à 2 cases si frappé à distance"
+    },
+    {
+     "id": "erodes",
+     "param": "20 % si frappé à distance"
+    },
+    {
+     "id": "moves",
+     "param": "échange de place"
+    },
+    {
+     "id": "moves_self",
+     "param": "avance vers sa cible"
+    },
+    {
+     "id": "buffs_allies",
+     "param": "Fuite"
+    }
+   ],
+   "detail": "Légoglace inflige 15 % des PV actuels de sa cible. Après Eculbute, pendant 2 tours, quand il subit des dommages à distance, il les répercute sur tes personnages et les monstres en cercle de 2 cases et les érode de 20 %."
+  },
+  "3387": {
+   "tags": [
+    {
+     "id": "inflicts",
+     "param": "Pesanteur si frappé à distance"
+    },
+    {
+     "id": "removes",
+     "param": "PM et Portée"
+    },
+    {
+     "id": "flees"
+    }
+   ],
+   "detail": "Après Dard Tagnan, pendant 2 tours, quand il subit des dommages à distance, tes personnages en cercle de 6 cases autour de lui sont mis en état Pesanteur, avec -100 Fuite (1 tour)."
+  },
+  "3389": {
+   "tags": [
+    {
+     "id": "removes",
+     "param": "75 % PV max si frappé à distance"
+    },
+    {
+     "id": "removes",
+     "param": "PA et PM"
+    },
+    {
+     "id": "moves",
+     "param": "attire, repousse"
+    },
+    {
+     "id": "buffs_allies",
+     "param": "PM"
+    }
+   ],
+   "detail": "Après Braconnage, pendant 1 tour, quand il subit des dommages à distance, tes personnages de 1 à 5 cases autour de lui perdent 75 % de leurs PV max (1 tour), et les monstres 25 %."
+  },
+  "3390": {
+   "tags": [
+    {
+     "id": "removes",
+     "param": "Fuite"
+    },
+    {
+     "id": "buffs_allies",
+     "param": "Dommages et PM si déplacé"
+    }
+   ],
+   "detail": "Lame soeur ajoute des dommages Air égaux à 30 % des PV qui lui manquent. Après Glacerbe, pendant 2 tours, quand il est déplacé, lui et les monstres en cercle de 3 cases gagnent 500 Dommages et 4 PM, désenvoûtables."
+  },
+  "3391": {
+   "tags": [
+    {
+     "id": "invulnerable",
+     "param": "sauf près d'un combattant poussé"
+    },
+    {
+     "id": "moves",
+     "param": "attire si frappé"
+    },
+    {
+     "id": "inflicts",
+     "param": "Surgelé si frappé"
+    },
+    {
+     "id": "steals",
+     "param": "PV sur une cible en état Surgelé"
+    },
+    {
+     "id": "erodes",
+     "param": "20 %"
+    },
+    {
+     "id": "state",
+     "param": "Intacleur tous les 3 tours"
+    },
+    {
+     "id": "no_ap_mp_removal",
+     "param": "+3 PM si on tente d'en retirer"
+    }
+   ],
+   "detail": "Missiz Frizz et ses monstres sont en état Invulnérabilité glaciale. Quand un personnage ou un monstre est poussé, l'état est désactivé 1 tour autour de lui. Pour la frapper, pousser un personnage ou un monstre proche d'elle.",
+   "mechanics": [
+    "gen-69-3391"
+   ],
+   "deductions": [
+    {
+     "text": "Pour la frapper, pousser un personnage ou un monstre proche d'elle.",
+     "status": "validé"
+    },
+    {
+     "text": "Avant de la frapper, sortir tes personnages de ses lignes et diagonales (jusqu'à 7 cases) : sinon elle les attire et les met en état Surgelé.",
+     "status": "à vérifier"
+    }
+   ]
+  }
+ }
+}

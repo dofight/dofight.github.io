@@ -1,0 +1,2091 @@
+{
+ "_note": "Positions the game client does not give, and written routes, filled by hand. A dungeon (by id) or a zone (by French name) can have x, y (and world, 1 by default) and/or « route »: its steps in order, a step starting with « / » being a command the app copies (« /zaap x y », « /travel x y »), the others plain text (« Prendre le Transporteur frigostien vers Larmes d'Ouronigride »), where « [name](https://…) » links a quest to its page and « {skis} » shows the disposable skis' picture and « **name** » is bold (the zone to pick); a zaap and a /travel go in one step (« /zaap x y ; /travel x y »); « routeEn » for English (else route). A route replaces the nearest zaap the app computes. private/tools/client.py merges this file over the client's data; null = no « Aller en » button.",
+ "dungeons": {
+  "-104": {
+   "name": "Cratère Minus (Grozilla et Grasmera Fatigués)",
+   "x": null,
+   "y": null
+  },
+  "-102": {
+   "name": "Cratère Minus (Grozilla et Grasmera Somnambules)",
+   "x": null,
+   "y": null
+  },
+  "-103": {
+   "name": "Cratère Minus (Grozilla et Grasmera Épuisés)",
+   "x": null,
+   "y": null
+  },
+  "-105": {
+   "name": "Cratère Minus (Grozilla et Grasmera)",
+   "x": null,
+   "y": null
+  },
+  "56": {
+   "name": "Épave du Grolandais violent",
+   "route": [
+    "/zaap -78 -41",
+    "/travel -68 -34 | ou {skis} Paire de skis rustiques jetables ([Star ski et Dutch](https://www.dofuspourlesnoobs.com/star-ski-et-dutch.html))",
+    "Prendre le Transporteur frigostien vers **Berceau d'Alma**",
+    "/travel -60 -84"
+   ],
+   "routeEn": [
+    "/zaap -78 -41",
+    "/travel -68 -34 | or {skis} Pair of Disposable Rustic Skis ([Star Ski and Dutch](https://www.dofuspourlesnoobs.com/star-ski-et-dutch.html))",
+    "Take the Frigostian Carrier to **Alma's Cradle**",
+    "/travel -60 -84"
+   ]
+  },
+  "57": {
+   "name": "Hypogée de l'Obsidiantre",
+   "route": [
+    "/zaap -78 -41",
+    "/travel -68 -34 | ou {skis} Paire de skis rustiques jetables ([Star ski et Dutch](https://www.dofuspourlesnoobs.com/star-ski-et-dutch.html))",
+    "Prendre le Transporteur frigostien vers **Larmes d'Ouronigride**",
+    "/travel -71 -83"
+   ],
+   "routeEn": [
+    "/zaap -78 -41",
+    "/travel -68 -34 | or {skis} Pair of Disposable Rustic Skis ([Star Ski and Dutch](https://www.dofuspourlesnoobs.com/star-ski-et-dutch.html))",
+    "Take the Frigostian Carrier to **Tears of Ouronigride**",
+    "/travel -71 -83"
+   ]
+  },
+  "58": {
+   "name": "Tanière Givrefoux",
+   "route": [
+    "/zaap -78 -41",
+    "/travel -68 -34 | ou {skis} Paire de skis rustiques jetables ([Star ski et Dutch](https://www.dofuspourlesnoobs.com/star-ski-et-dutch.html))",
+    "Prendre le Transporteur frigostien vers **Crevasse Perge**",
+    "/travel -80 -75",
+    "Parler à Givrihaltès pour entrer dans la caverne, puis 1 carte à droite",
+    "/travel -76 -75"
+   ],
+   "routeEn": [
+    "/zaap -78 -41",
+    "/travel -68 -34 | or {skis} Pair of Disposable Rustic Skis ([Star Ski and Dutch](https://www.dofuspourlesnoobs.com/star-ski-et-dutch.html))",
+    "Take the Frigostian Carrier to **Asparah Gorge**",
+    "/travel -80 -75",
+    "Talk to Dave Growl to enter the cave, then 1 map to the right",
+    "/travel -76 -75"
+   ]
+  },
+  "59": {
+   "name": "Antre du Korriandre",
+   "route": [
+    "/zaap -78 -41",
+    "/travel -68 -34 | ou {skis} Paire de skis rustiques jetables ([Star ski et Dutch](https://www.dofuspourlesnoobs.com/star-ski-et-dutch.html))",
+    "Prendre le Transporteur frigostien vers **Forêt pétrifiée**",
+    "/travel -73 -69"
+   ],
+   "routeEn": [
+    "/zaap -78 -41",
+    "/travel -68 -34 | or {skis} Pair of Disposable Rustic Skis ([Star Ski and Dutch](https://www.dofuspourlesnoobs.com/star-ski-et-dutch.html))",
+    "Take the Frigostian Carrier to **Petrified Forest**",
+    "/travel -73 -69"
+   ]
+  },
+  "110": {
+   "name": "Brasserie du roi Dazak",
+   "route": [
+    "/zaap -78 -41",
+    "/travel -68 -34 | ou {skis} Paire de skis rustiques jetables ([Star ski et Dutch](https://www.dofuspourlesnoobs.com/star-ski-et-dutch.html))",
+    "Prendre le Transporteur frigostien vers **Forêt pétrifiée**",
+    "/travel -62 -70"
+   ],
+   "routeEn": [
+    "/zaap -78 -41",
+    "/travel -68 -34 | or {skis} Pair of Disposable Rustic Skis ([Star Ski and Dutch](https://www.dofuspourlesnoobs.com/star-ski-et-dutch.html))",
+    "Take the Frigostian Carrier to **Petrified Forest**",
+    "/travel -62 -70"
+   ]
+  },
+  "60": {
+   "name": "Cavernes du Kolosso",
+   "route": [
+    "/zaap -78 -41",
+    "/travel -68 -34 | ou {skis} Paire de skis rustiques jetables ([Star ski et Dutch](https://www.dofuspourlesnoobs.com/star-ski-et-dutch.html))",
+    "Prendre le Transporteur frigostien vers **Crocs de verre**",
+    "/travel -61 -69"
+   ],
+   "routeEn": [
+    "/zaap -78 -41",
+    "/travel -68 -34 | or {skis} Pair of Disposable Rustic Skis ([Star Ski and Dutch](https://www.dofuspourlesnoobs.com/star-ski-et-dutch.html))",
+    "Take the Frigostian Carrier to **Fangs of Glass**",
+    "/travel -61 -69"
+   ]
+  },
+  "61": {
+   "name": "Antichambre des Gloursons",
+   "route": [
+    "/zaap -78 -41",
+    "/travel -68 -34 | ou {skis} Paire de skis rustiques jetables ([Star ski et Dutch](https://www.dofuspourlesnoobs.com/star-ski-et-dutch.html))",
+    "Prendre le Transporteur frigostien vers **Mont Torrideau**",
+    "/travel -63 -75"
+   ],
+   "routeEn": [
+    "/zaap -78 -41",
+    "/travel -68 -34 | or {skis} Pair of Disposable Rustic Skis ([Star Ski and Dutch](https://www.dofuspourlesnoobs.com/star-ski-et-dutch.html))",
+    "Take the Frigostian Carrier to **Mount Scauldron**",
+    "/travel -63 -75"
+   ]
+  },
+  "67": {
+   "name": "Transporteur de Sylargh",
+   "route": [
+    "/zaap -67 -77 ; /travel -73 -84",
+    "Prendre le transporteur vers **Remparts à vent**",
+    "/travel -52 -87"
+   ],
+   "routeEn": [
+    "/zaap -67 -77 ; /travel -73 -84",
+    "Take the carrier to **Windblast Barricade**",
+    "/travel -52 -87"
+   ]
+  },
+  "68": {
+   "name": "Salons privés de Klime",
+   "route": [
+    "/zaap -67 -77 ; /travel -73 -84",
+    "Prendre le transporteur vers **Tannerie Écarlate**",
+    "/travel -63 -93"
+   ],
+   "routeEn": [
+    "/zaap -67 -77 ; /travel -73 -84",
+    "Take the carrier to **Scarlet Tannery**",
+    "/travel -63 -93"
+   ]
+  },
+  "69": {
+   "name": "Forgefroide de Missiz Frizz",
+   "route": [
+    "/zaap -67 -77 ; /travel -73 -84",
+    "Prendre le transporteur vers **Bastion des froides légions**",
+    "/travel -71 -88"
+   ],
+   "routeEn": [
+    "/zaap -67 -77 ; /travel -73 -84",
+    "Take the carrier to **Bleak Legion Bastion**",
+    "/travel -71 -88"
+   ]
+  },
+  "70": {
+   "name": "Laboratoire de Nileza",
+   "route": [
+    "/zaap -67 -77 ; /travel -73 -84",
+    "Prendre le transporteur vers **Jardins d'Hiver**",
+    "/travel -59 -74"
+   ],
+   "routeEn": [
+    "/zaap -67 -77 ; /travel -73 -84",
+    "Take the carrier to **Winter Gardens**",
+    "/travel -59 -74"
+   ]
+  },
+  "107": {
+   "name": "Belvédère d'Ilyzaelle",
+   "route": [
+    "/zaap -67 -77 ; /travel -74 -83",
+    "Cliquer sur la porte",
+    "Traverser la salle, appuyer sur l'interrupteur à côté du tableau, passer derrière le tableau, puis 1 carte à gauche"
+   ],
+   "routeEn": [
+    "/zaap -67 -77 ; /travel -74 -83",
+    "Click the door",
+    "Cross the room, press the switch next to the painting, go behind the painting, then 1 map to the left"
+   ]
+  },
+  "121": {
+   "name": "Tempête de l'Eliocalypse",
+   "route": [
+    "/zaap 15 -20 | Arche de Vili",
+    "Cliquer sur le zaap et choisir « Voyager dans le temps »",
+    "Aller 2 cartes à droite",
+    "Aller 1 carte à gauche, puis cliquer sur la console"
+   ],
+   "routeEn": [
+    "/zaap 15 -20 | Arch of Vili",
+    "Click the zaap and pick \"Travel through time\"",
+    "Go 2 maps right",
+    "Go 1 map left, then click the console"
+   ]
+  },
+  "30": {
+   "name": "Caverne du Koulosse",
+   "route": [
+    "/zaap -16 1 ; /travel -16 8 | Village des Éleveurs",
+    "Aller 1 carte à gauche"
+   ],
+   "routeEn": [
+    "/zaap -16 1 ; /travel -16 8 | Breeder Village",
+    "Go 1 map to the left"
+   ]
+  },
+  "3": {
+   "name": "Bibliothèque du Maître Corbac",
+   "route": [
+    "/zaap 5 -18 ; /travel -15 -62 | avec la diligence (quête [Shushu et Lulu](https://www.dofuspourlesnoobs.com/shushu-et-lulu.html))",
+    "/zaap -17 -47 ; /travel -15 -62 | sinon, par les **Plaines Rocheuses**"
+   ],
+   "routeEn": [
+    "/zaap 5 -18 ; /travel -15 -62 | with the stagecoach (quest [Shushu Shack](https://www.dofuspourlesnoobs.com/shushu-et-lulu.html))",
+    "/zaap -17 -47 ; /travel -15 -62 | otherwise, through the **Rocky Plains**"
+   ]
+  },
+  "76": {
+   "name": "Palais du roi Nidas",
+   "route": [
+    "/zaap -20 -20 ; /travel -22 -24",
+    "Entrer dans la Tour des Voyageurs, puis aller à la salle du portail dimensionnel",
+    "Ouvrir le portail vers **Enutrosor** avec la console de portail",
+    "/travel -5 -5"
+   ],
+   "routeEn": [
+    "/zaap -20 -20 ; /travel -22 -24",
+    "Go into the Voyagers' Tower, then to the dimensional portal room",
+    "Open the portal to **Enurado** with the portal console",
+    "/travel -5 -5"
+   ]
+  },
+  "77": {
+   "name": "Fabrique de Malléfisk",
+   "route": [
+    "/zaap -20 -20 ; /travel -22 -24",
+    "Entrer dans la Tour des Voyageurs, puis aller à la salle du portail dimensionnel",
+    "Ouvrir le portail vers **Enutrosor** avec la console de portail",
+    "/travel -6 -2"
+   ],
+   "routeEn": [
+    "/zaap -20 -20 ; /travel -22 -24",
+    "Go into the Voyagers' Tower, then to the dimensional portal room",
+    "Open the portal to **Enurado** with the portal console",
+    "/travel -6 -2"
+   ]
+  },
+  "79": {
+   "name": "Galerie du Phossile",
+   "route": [
+    "/zaap -20 -20 ; /travel -22 -24",
+    "Entrer dans la Tour des Voyageurs, puis aller à la salle du portail dimensionnel",
+    "Ouvrir le portail vers **Enutrosor** avec la console de portail",
+    "/travel -2 -3"
+   ],
+   "routeEn": [
+    "/zaap -20 -20 ; /travel -22 -24",
+    "Go into the Voyagers' Tower, then to the dimensional portal room",
+    "Open the portal to **Enurado** with the portal console",
+    "/travel -2 -3"
+   ]
+  },
+  "81": {
+   "name": "Ring du Capitaine Ekarlatte",
+   "route": [
+    "/zaap -20 -20 ; /travel -22 -24",
+    "Entrer dans la Tour des Voyageurs, puis aller à la salle du portail dimensionnel",
+    "Ouvrir le portail vers **Srambad** avec la console de portail",
+    "/travel 6 3"
+   ],
+   "routeEn": [
+    "/zaap -20 -20 ; /travel -22 -24",
+    "Go into the Voyagers' Tower, then to the dimensional portal room",
+    "Open the portal to **Srambad** with the portal console",
+    "/travel 6 3"
+   ]
+  },
+  "82": {
+   "name": "Cave du Toxoliath",
+   "route": [
+    "/zaap -20 -20 ; /travel -22 -24",
+    "Entrer dans la Tour des Voyageurs, puis aller à la salle du portail dimensionnel",
+    "Ouvrir le portail vers **Srambad** avec la console de portail",
+    "/travel 8 8"
+   ],
+   "routeEn": [
+    "/zaap -20 -20 ; /travel -22 -24",
+    "Go into the Voyagers' Tower, then to the dimensional portal room",
+    "Open the portal to **Srambad** with the portal console",
+    "/travel 8 8"
+   ]
+  },
+  "83": {
+   "name": "Trône de la Cour Sombre",
+   "route": [
+    "/zaap -20 -20 ; /travel -22 -24",
+    "Entrer dans la Tour des Voyageurs, puis aller à la salle du portail dimensionnel",
+    "Ouvrir le portail vers **Srambad** avec la console de portail",
+    "/travel 8 -4"
+   ],
+   "routeEn": [
+    "/zaap -20 -20 ; /travel -22 -24",
+    "Go into the Voyagers' Tower, then to the dimensional portal room",
+    "Open the portal to **Srambad** with the portal console",
+    "/travel 8 -4"
+   ]
+  },
+  "85": {
+   "name": "Mégalithe de Fraktale",
+   "route": [
+    "/zaap -20 -20 ; /travel -22 -24",
+    "Entrer dans la Tour des Voyageurs, puis aller à la salle du portail dimensionnel",
+    "Ouvrir le portail vers **Xélorium** avec la console de portail",
+    "/travel 7 3"
+   ],
+   "routeEn": [
+    "/zaap -20 -20 ; /travel -22 -24",
+    "Go into the Voyagers' Tower, then to the dimensional portal room",
+    "Open the portal to **Xelorium** with the portal console",
+    "/travel 7 3"
+   ]
+  },
+  "86": {
+   "name": "Horologium de XLII",
+   "route": [
+    "/zaap -20 -20 ; /travel -22 -24",
+    "Entrer dans la Tour des Voyageurs, puis aller à la salle du portail dimensionnel",
+    "Ouvrir le portail vers **Xélorium** avec la console de portail",
+    "/travel 7 -2"
+   ],
+   "routeEn": [
+    "/zaap -20 -20 ; /travel -22 -24",
+    "Go into the Voyagers' Tower, then to the dimensional portal room",
+    "Open the portal to **Xelorium** with the portal console",
+    "/travel 7 -2"
+   ]
+  },
+  "87": {
+   "name": "Œil de Vortex",
+   "route": [
+    "/zaap -20 -20 ; /travel -22 -24",
+    "Entrer dans la Tour des Voyageurs, puis aller à la salle du portail dimensionnel",
+    "Ouvrir le portail vers **Xélorium** avec la console de portail",
+    "/travel 7 -7"
+   ],
+   "routeEn": [
+    "/zaap -20 -20 ; /travel -22 -24",
+    "Go into the Voyagers' Tower, then to the dimensional portal room",
+    "Open the portal to **Xelorium** with the portal console",
+    "/travel 7 -7"
+   ]
+  },
+  "93": {
+   "name": "Miausolée du Pounicheur",
+   "route": [
+    "/zaap -20 -20 ; /travel -22 -24",
+    "Entrer dans la Tour des Voyageurs, puis aller à la salle du portail dimensionnel",
+    "Ouvrir le portail vers **Ecaflipus** avec la console de portail",
+    "/travel 3 -9"
+   ],
+   "routeEn": [
+    "/zaap -20 -20 ; /travel -22 -24",
+    "Go into the Voyagers' Tower, then to the dimensional portal room",
+    "Open the portal to **Ecaflipus** with the portal console",
+    "/travel 3 -9"
+   ]
+  },
+  "94": {
+   "name": "Plateau de Ush",
+   "route": [
+    "/zaap -20 -20 ; /travel -22 -24",
+    "Entrer dans la Tour des Voyageurs, puis aller à la salle du portail dimensionnel",
+    "Ouvrir le portail vers **Ecaflipus** avec la console de portail",
+    "/travel 7 -3"
+   ],
+   "routeEn": [
+    "/zaap -20 -20 ; /travel -22 -24",
+    "Go into the Voyagers' Tower, then to the dimensional portal room",
+    "Open the portal to **Ecaflipus** with the portal console",
+    "/travel 7 -3"
+   ]
+  },
+  "95": {
+   "name": "Défi du Chalœil",
+   "route": [
+    "/zaap -20 -20 ; /travel -22 -24",
+    "Entrer dans la Tour des Voyageurs, puis aller à la salle du portail dimensionnel",
+    "Ouvrir le portail vers **Ecaflipus** avec la console de portail",
+    "/travel -9 -22"
+   ],
+   "routeEn": [
+    "/zaap -20 -20 ; /travel -22 -24",
+    "Go into the Voyagers' Tower, then to the dimensional portal room",
+    "Open the portal to **Ecaflipus** with the portal console",
+    "/travel -9 -22"
+   ]
+  },
+  "163": {
+   "name": "Poste de contrôle du Supervizœuf",
+   "route": [
+    "/zaap -20 -20 ; /travel -22 -24",
+    "Entrer dans la Tour des Voyageurs, puis aller à la salle du portail dimensionnel",
+    "Ouvrir le portail vers **Osavora** avec la console de portail",
+    "/travel 24 23"
+   ],
+   "routeEn": [
+    "/zaap -20 -20 ; /travel -22 -24",
+    "Go into the Voyagers' Tower, then to the dimensional portal room",
+    "Open the portal to **Osavora** with the portal console",
+    "/travel 24 23"
+   ]
+  },
+  "164": {
+   "name": "Breuil du Vénérable",
+   "route": [
+    "/zaap -20 -20 ; /travel -22 -24",
+    "Entrer dans la Tour des Voyageurs, puis aller à la salle du portail dimensionnel",
+    "Ouvrir le portail vers **Osavora** avec la console de portail",
+    "/travel 6 9"
+   ],
+   "routeEn": [
+    "/zaap -20 -20 ; /travel -22 -24",
+    "Go into the Voyagers' Tower, then to the dimensional portal room",
+    "Open the portal to **Osavora** with the portal console",
+    "/travel 6 9"
+   ]
+  },
+  "165": {
+   "name": "Autel de la Déchireuse",
+   "route": [
+    "/zaap -20 -20 ; /travel -22 -24",
+    "Entrer dans la Tour des Voyageurs, puis aller à la salle du portail dimensionnel",
+    "Ouvrir le portail vers **Osavora** avec la console de portail",
+    "/travel 12 2"
+   ],
+   "routeEn": [
+    "/zaap -20 -20 ; /travel -22 -24",
+    "Go into the Voyagers' Tower, then to the dimensional portal room",
+    "Open the portal to **Osavora** with the portal console",
+    "/travel 12 2"
+   ]
+  },
+  "111": {
+   "name": "Temple du dieu Kao",
+   "route": [
+    "/zaap -2 0 ; /travel 1 -4 | cloche de Pwâk ([Île de Pwâk](https://www.dofuspourlesnoobs.com/ile-de-pwak.html))",
+    "/travel -1 -10"
+   ],
+   "routeEn": [
+    "/zaap -2 0 ; /travel 1 -4 | the Fleaster Island bell ([Fleaster Island](https://www.dofuspourlesnoobs.com/ile-de-pwak.html))",
+    "/travel -1 -10"
+   ]
+  },
+  "112": {
+   "name": "Croquanterie",
+   "route": [
+    "/zaap -2 0 ; /travel 1 -4 | cloche de Pwâk ([Île de Pwâk](https://www.dofuspourlesnoobs.com/ile-de-pwak.html))",
+    "/travel -1 -7"
+   ],
+   "routeEn": [
+    "/zaap -2 0 ; /travel 1 -4 | the Fleaster Island bell ([Fleaster Island](https://www.dofuspourlesnoobs.com/ile-de-pwak.html))",
+    "/travel -1 -7"
+   ]
+  },
+  "113": {
+   "name": "Fonderie des Waddicts",
+   "route": [
+    "/zaap -2 0 ; /travel 1 -4 | cloche de Pwâk ([Île de Pwâk](https://www.dofuspourlesnoobs.com/ile-de-pwak.html))",
+    "/travel -3 -4"
+   ],
+   "routeEn": [
+    "/zaap -2 0 ; /travel 1 -4 | the Fleaster Island bell ([Fleaster Island](https://www.dofuspourlesnoobs.com/ile-de-pwak.html))",
+    "/travel -3 -4"
+   ]
+  },
+  "36": {
+   "name": "Donjon de Nowel",
+   "route": [
+    "/zaap 7 -4 ; /travel -32 -89 | Port de Madrestam"
+   ],
+   "routeEn": [
+    "/zaap 7 -4 ; /travel -32 -89 | Madrestam Harbour"
+   ]
+  },
+  "37": {
+   "name": "Caverne de Nowel",
+   "route": [
+    "/zaap 7 -4 ; /travel -36 -89 | Port de Madrestam"
+   ],
+   "routeEn": [
+    "/zaap 7 -4 ; /travel -36 -89 | Madrestam Harbour"
+   ]
+  },
+  "38": {
+   "name": "Maison du Papa Nowel",
+   "route": [
+    "/zaap 7 -4 ; /travel -34 -89 | Port de Madrestam"
+   ],
+   "routeEn": [
+    "/zaap 7 -4 ; /travel -34 -89 | Madrestam Harbour"
+   ]
+  },
+  "4": {
+   "name": "Centre du Labyrinthe du Minotoror",
+   "route": [
+    "/zaap -34 -8 ; /travel -42 -17 | Village des Dopeuls"
+   ],
+   "routeEn": [
+    "/zaap -34 -8 ; /travel -42 -17 | Dopple Village"
+   ]
+  },
+  "53": {
+   "name": "Salle du Minotot",
+   "route": [
+    "/zaap -34 -8 ; /travel -42 -17 | Village des Dopeuls"
+   ],
+   "routeEn": [
+    "/zaap -34 -8 ; /travel -42 -17 | Dopple Village"
+   ]
+  },
+  "19": {
+   "name": "Château Ensablé",
+   "route": [
+    "/zaap 5 -18 ; /travel 13 -28 | Cité d'Astrub"
+   ],
+   "routeEn": [
+    "/zaap 5 -18 ; /travel 13 -28 | Astrub City"
+   ]
+  },
+  "22": {
+   "name": "Temple du Grand Ougah",
+   "route": [
+    "Avec la diligence (quête [Shushu et Lulu](https://www.dofuspourlesnoobs.com/shushu-et-lulu.html)) : {/zaap 5 -18 ; /travel -9 31}",
+    "Sinon : {/zaap -26 37}, puis le zaapi **Atelier des alchimistes** et [-9,31]",
+    "Aller en bas pour descendre dans la caverne",
+    "/travel -9 29"
+   ],
+   "routeEn": [
+    "With the stagecoach (quest [Shushu Shack](https://www.dofuspourlesnoobs.com/shushu-et-lulu.html)): {/zaap 5 -18 ; /travel -9 31}",
+    "Otherwise: {/zaap -26 37}, then the **Alchemists' Workshop** zaapi and [-9,31]",
+    "Go down to get into the cave",
+    "/travel -9 29"
+   ]
+  },
+  "24": {
+   "name": "Gelaxième Dimension",
+   "route": [
+    "Double-cliquer sur un Multygely : il te téléporte"
+   ],
+   "routeEn": [
+    "Double-click a Multijely: it teleports you"
+   ]
+  },
+  "28": {
+   "name": "Canopée du Kimbo",
+   "route": [
+    "/zaap -54 16 ; /travel -52 17 | Village de la Canopée",
+    "Prendre l'escalier à gauche",
+    "/travel -54 16"
+   ],
+   "routeEn": [
+    "/zaap -54 16 ; /travel -52 17 | Canopy Village",
+    "Take the stairs on the left",
+    "/travel -54 16"
+   ]
+  },
+  "33": {
+   "name": "Donjon des Larves",
+   "route": [
+    "/zaap -2 0 ; /travel -2 -5 | Village d'Amakna",
+    "Entrer dans la grotte, puis à l'intersection prendre le chemin de gauche jusqu'au fond"
+   ],
+   "routeEn": [
+    "/zaap -2 0 ; /travel -2 -5 | Amakna Village",
+    "Go into the cave, then at the fork take the left path to the far end"
+   ]
+  },
+  "39": {
+   "name": "Cale de l'Arche d'Otomaï",
+   "route": [
+    "/zaap -46 18 ; /travel -55 -4 | Village côtier"
+   ],
+   "routeEn": [
+    "/zaap -46 18 ; /travel -55 -4 | Coastal Village"
+   ]
+  },
+  "55": {
+   "name": "Excavation du Mansot Royal",
+   "route": [
+    "/zaap -78 -41",
+    "/travel -64 -55 | ou {skis_sombres} Paire de skis sombres jetables",
+    "Parler à Waldos pour descendre dans les cavernes, puis aller tout au fond"
+   ],
+   "routeEn": [
+    "/zaap -78 -41",
+    "/travel -64 -55 | or {skis_sombres} Pair of Disposable Dark Skis",
+    "Talk to Waldos to go down into the caverns, then go to the far end"
+   ]
+  },
+  "71": {
+   "name": "Donjon du Comte Harebourg",
+   "route": [
+    "/zaap -67 -77 ; /travel -59 -89",
+    "Monter tout en haut de la tour"
+   ],
+   "routeEn": [
+    "/zaap -67 -77 ; /travel -59 -89",
+    "Climb to the very top of the tower"
+   ]
+  },
+  "72": {
+   "name": "Théâtre de Dramak",
+   "route": [
+    "/zaap 10 22 ; /travel 21 7 | Rivage sufokien"
+   ],
+   "routeEn": [
+    "/zaap 10 22 ; /travel 21 7 | Sufokian Shoreline"
+   ]
+  },
+  "84": {
+   "name": "Ventre de la Baleine",
+   "route": [
+    "/zaap -78 -41 ; /travel -85 -59 | La Bourgade"
+   ],
+   "routeEn": [
+    "/zaap -78 -41 ; /travel -85 -59 | Frigost Village"
+   ]
+  },
+  "96": {
+   "name": "Temple Maudit d'Araknas",
+   "route": [
+    "/zaap -12 19 | Cimetière primitif",
+    "1 carte à gauche, entrer dans la grotte à gauche et sauter en bas",
+    "/travel -10 22"
+   ],
+   "routeEn": [
+    "/zaap -12 19 | Primitive Cemetery",
+    "1 map to the left, go into the cave on the left and jump down",
+    "/travel -10 22"
+   ]
+  },
+  "103": {
+   "name": "Chambre de Tal Kasha",
+   "route": [
+    "/zaap 15 -58 ; /travel 9 -72 | Saharach",
+    "Entrer dans la pyramide"
+   ],
+   "routeEn": [
+    "/zaap 15 -58 ; /travel 9 -72 | Saharach",
+    "Go into the pyramid"
+   ]
+  },
+  "108": {
+   "name": "Tour de Bethel",
+   "route": [
+    "/zaap -78 -41",
+    "/travel -68 -34 | ou {skis} Paire de skis rustiques jetables ([Star ski et Dutch](https://www.dofuspourlesnoobs.com/star-ski-et-dutch.html))",
+    "Prendre le Transporteur frigostien vers **Berceau d'Alma**",
+    "/travel -48 -78",
+    "Parler au Marin frigostien du haut pour s'installer dans la cloche",
+    "/travel -48 -82"
+   ],
+   "routeEn": [
+    "/zaap -78 -41",
+    "/travel -68 -34 | or {skis} Pair of Disposable Rustic Skis ([Star Ski and Dutch](https://www.dofuspourlesnoobs.com/star-ski-et-dutch.html))",
+    "Take the Frigostian Carrier to **Alma's Cradle**",
+    "/travel -48 -78",
+    "Talk to the upper Frigostian Sailor to get into the bell",
+    "/travel -48 -82"
+   ]
+  },
+  "136": {
+   "name": "Bataille de l'Aurore Pourpre",
+   "route": [
+    "/zaap 40 -44 ; /travel 43 -59 | Mont des Tombeaux",
+    "Cliquer sur la statue du Ch'tyx",
+    "/travel 1 0"
+   ],
+   "routeEn": [
+    "/zaap 40 -44 ; /travel 43 -59 | Mount Tombs",
+    "Click the Ch'tyx statue",
+    "/travel 1 0"
+   ]
+  },
+  "138": {
+   "name": "Akadémie des Gobs",
+   "route": [
+    "/zaap -1 13 ; /travel -5 3 | Bord de la forêt maléfique"
+   ],
+   "routeEn": [
+    "/zaap -1 13 ; /travel -5 3 | Edge of the Evil Forest"
+   ]
+  },
+  "139": {
+   "name": "Tertre du long sommeil",
+   "route": [
+    "/zaap -1 13 ; /travel -5 13 | Bord de la forêt maléfique",
+    "Aller à pied jusqu'en -3,19 : l'autopilote ne marche pas dans le Dédale du Dark Vlad"
+   ],
+   "routeEn": [
+    "/zaap -1 13 ; /travel -5 13 | Edge of the Evil Forest",
+    "Walk to -3,19: the autopilot does not work in Dark Vlad's Labyrinth"
+   ]
+  },
+  "17": {
+   "name": "Terrier du Wa Wabbit",
+   "route": [
+    "/zaap 27 -14 ; /travel 28 -12 | Laboratoires abandonnés",
+    "L'entrée est dans les **Souterrains des Wabbits**"
+   ],
+   "routeEn": [
+    "/zaap 27 -14 ; /travel 28 -12 | Abandoned Labowatowies",
+    "The entrance is in the **Wabbit Tunnels**"
+   ]
+  },
+  "42": {
+   "name": "Garde-manger du Rat Blanc",
+   "route": [
+    "/zaap -31 -56 ; /travel -32 -58",
+    "Entrer dans les égouts",
+    "/travel -34 -59"
+   ],
+   "routeEn": [
+    "/zaap -31 -56 ; /travel -32 -58",
+    "Go into the sewers",
+    "/travel -34 -59"
+   ]
+  },
+  "43": {
+   "name": "Sousouricière du Rat Noir",
+   "route": [
+    "/zaap -26 37 ; /travel -25 39",
+    "Entrer dans les égouts",
+    "/travel -28 37"
+   ],
+   "routeEn": [
+    "/zaap -26 37 ; /travel -25 39",
+    "Go into the sewers",
+    "/travel -28 37"
+   ]
+  },
+  "7": {
+   "name": "Antre de Crocabulia",
+   "route": [
+    "/zaap -1 24 ; /travel -4 24 | Plaine des Scarafeuilles",
+    "Entrer dans le Kanojedo, puis cliquer sur l'échelle",
+    "/travel -2 25"
+   ],
+   "routeEn": [
+    "/zaap -1 24 ; /travel -4 24 | Scaraleaf Plain",
+    "Go into the Kanojedo, then click the ladder",
+    "/travel -2 25"
+   ]
+  },
+  "46": {
+   "name": "Repaire de Skeunk",
+   "route": [
+    "/zaap -16 1 ; /travel -20 10 | Village des Éleveurs"
+   ],
+   "routeEn": [
+    "/zaap -16 1 ; /travel -20 10 | Breeder Village"
+   ]
+  },
+  "50": {
+   "name": "Tofulailler Royal",
+   "route": [
+    "/zaap 5 7 ; /travel 5 6 | Coin des Bouftous",
+    "Entrer dans l'atelier et cliquer sur l'échelle pour descendre"
+   ],
+   "routeEn": [
+    "/zaap 5 7 ; /travel 5 6 | Gobball Corner",
+    "Go into the workshop and click the ladder to go down"
+   ]
+  },
+  "48": {
+   "name": "Donjon des Tofus",
+   "route": [
+    "/zaap 5 7 ; /travel 5 6 | Coin des Bouftous",
+    "Entrer dans l'atelier et cliquer sur l'échelle pour descendre"
+   ],
+   "routeEn": [
+    "/zaap 5 7 ; /travel 5 6 | Gobball Corner",
+    "Go into the workshop and click the ladder to go down"
+   ]
+  },
+  "80": {
+   "name": "Volière de la Haute Truche",
+   "route": [
+    "/zaap -11 -36 ; /travel -10 -43 | Foire du Trool",
+    "Cliquer sur l'escalier, puis suivre le chemin jusqu'au donjon"
+   ],
+   "routeEn": [
+    "/zaap -11 -36 ; /travel -10 -43 | Trool Fair",
+    "Click the stairs, then follow the path to the dungeon"
+   ]
+  },
+  "44": {
+   "name": "Repaire de Sphincter Cell",
+   "route": [
+    "/zaap 7 -4 | Port de Madrestam",
+    "Entrer dans la grotte",
+    "/travel 3 -6"
+   ],
+   "routeEn": [
+    "/zaap 7 -4 | Madrestam Harbour",
+    "Go into the cave",
+    "/travel 3 -6"
+   ]
+  },
+  "14": {
+   "name": "Grotte du Bworker",
+   "route": [
+    "/zaap -12 19 | Cimetière primitif",
+    "1 carte à gauche, entrer dans la grotte à gauche et sauter en bas",
+    "/travel -15 14"
+   ],
+   "routeEn": [
+    "/zaap -12 19 | Primitive Cemetery",
+    "1 map to the left, go into the cave on the left and jump down",
+    "/travel -15 14"
+   ]
+  },
+  "141": {
+   "name": "Bastion des Marteaux-Aigris",
+   "route": [
+    "/zaap 39 -82 ; /travel 33 -70 | Futaie enneigée",
+    "Entrer dans la grotte",
+    "/travel 32 -64"
+   ],
+   "routeEn": [
+    "/zaap 39 -82 ; /travel 33 -70 | Snowbound Timberland",
+    "Go into the cave",
+    "/travel 32 -64"
+   ]
+  },
+  "62": {
+   "name": "Donjon de la mine de Sakaï",
+   "route": [
+    "/zaap 7 -4 ; /travel -52 -45 | Port de Madrestam"
+   ],
+   "routeEn": [
+    "/zaap 7 -4 ; /travel -52 -45 | Madrestam Harbour"
+   ]
+  },
+  "135": {
+   "name": "Rituel de Kabahal",
+   "route": [
+    "/zaap 40 -44 ; /travel 41 -56",
+    "Monter les escaliers avec le **Signe des Possédés**",
+    "/travel 43 -57"
+   ],
+   "routeEn": [
+    "/zaap 40 -44 ; /travel 41 -56",
+    "Climb the stairs with the **Sign of the Possessed**",
+    "/travel 43 -57"
+   ]
+  },
+  "117": {
+   "name": "Arbre de Mort",
+   "route": [
+    "/zaap 15 -20 | Arche de Vili",
+    "Cliquer sur le zaap et choisir « Voyager dans le temps »",
+    "Aller 2 cartes à droite",
+    "Aller 1 carte en haut, puis prendre le portail vers **Royaume Corrompu**",
+    "/travel 4 0"
+   ],
+   "routeEn": [
+    "/zaap 15 -20 | Arch of Vili",
+    "Click the zaap and pick \"Travel through time\"",
+    "Go 2 maps right",
+    "Go 1 map up, then take the portal to **Corruption's Kingdom**",
+    "/travel 4 0"
+   ]
+  },
+  "118": {
+   "name": "Fers de la Tyrannie",
+   "route": [
+    "/zaap 15 -20 | Arche de Vili",
+    "Cliquer sur le zaap et choisir « Voyager dans le temps »",
+    "Aller 2 cartes à droite",
+    "Aller 1 carte en haut, puis prendre le portail vers **Galère de Servitude**",
+    "/travel 4 -3"
+   ],
+   "routeEn": [
+    "/zaap 15 -20 | Arch of Vili",
+    "Click the zaap and pick \"Travel through time\"",
+    "Go 2 maps right",
+    "Go 1 map up, then take the portal to **Servitude's Galley**",
+    "/travel 4 -3"
+   ]
+  },
+  "119": {
+   "name": "Sentence de la Balance",
+   "route": [
+    "/zaap 15 -20 | Arche de Vili",
+    "Cliquer sur le zaap et choisir « Voyager dans le temps »",
+    "Aller 2 cartes à droite",
+    "Aller 1 carte en haut, puis prendre le portail vers **Désert de Misère**",
+    "/travel 1 0"
+   ],
+   "routeEn": [
+    "/zaap 15 -20 | Arch of Vili",
+    "Click the zaap and pick \"Travel through time\"",
+    "Go 2 maps right",
+    "Go 1 map up, then take the portal to **Misery's Desert**",
+    "/travel 1 0"
+   ]
+  },
+  "120": {
+   "name": "Trône de Sang",
+   "route": [
+    "/zaap 15 -20 | Arche de Vili",
+    "Cliquer sur le zaap et choisir « Voyager dans le temps »",
+    "Aller 2 cartes à droite",
+    "Aller 1 carte en haut, puis prendre le portail vers **Blessures de Guerre**",
+    "/travel 4 -3"
+   ],
+   "routeEn": [
+    "/zaap 15 -20 | Arch of Vili",
+    "Click the zaap and pick \"Travel through time\"",
+    "Go 2 maps right",
+    "Go 1 map up, then take the portal to **War's Wounds**",
+    "/travel 4 -3"
+   ]
+  },
+  "74": {
+   "name": "Pyramide d'Ombre",
+   "route": [
+    "/zaap -1 13 ; /travel 6 13 | Bord de la forêt maléfique",
+    "Cliquer sur la faille, puis sur le portail",
+    "Gauche ×3, droite, portail en bas à droite, bas, portail, droite ×2, bas ×2, droite"
+   ],
+   "routeEn": [
+    "/zaap -1 13 ; /travel 6 13 | Edge of the Evil Forest",
+    "Click the rift, then the portal",
+    "Left ×3, right, bottom-right portal, down, portal, right ×2, down ×2, right"
+   ]
+  },
+  "140": {
+   "name": "Chambre des maléfices",
+   "route": [
+    "/zaap 39 -82 ; /travel 38 -76",
+    "Prendre le bateau vers **Ephedrya**",
+    "/travel 29 -88"
+   ],
+   "routeEn": [
+    "/zaap 39 -82 ; /travel 38 -76",
+    "Take the boat to **Ephedrya**",
+    "/travel 29 -88"
+   ]
+  },
+  "73": {
+   "name": "Aquadôme de Merkator",
+   "route": [
+    "/zaap 13 26",
+    "Prendre le zaapi **Quai de la voie du temple**",
+    "Aller 1 carte en haut et cliquer sur la porte",
+    "/travel 23 18",
+    "Ascenseurs débloqués (quête [Relevez les niveaux](https://www.dofuspourlesnoobs.com/relevez-les-niveaux.html)) : 1 carte à gauche, puis cliquer sur la console",
+    "Sinon : suivre [le chemin vers l'Aquadôme](https://www.dofuspourlesnoobs.com/chemin-vers-le-donjon-aquadome-de-merkator.html)"
+   ],
+   "routeEn": [
+    "/zaap 13 26",
+    "Take the **Temple Way Quay** zaapi",
+    "Go 1 map up and click the door",
+    "/travel 23 18",
+    "Lifts unlocked (quest [Raising the Grade](https://www.dofuspourlesnoobs.com/relevez-les-niveaux.html)): 1 map left, then click the console",
+    "Otherwise: follow [the way to the Aquadome](https://www.dofuspourlesnoobs.com/chemin-vers-le-donjon-aquadome-de-merkator.html)"
+   ]
+  },
+  "97": {
+   "name": "Vaisseau du Capitaine Meno",
+   "route": [
+    "/zaap 13 26",
+    "Prendre le zaapi **Quai de la voie du temple**",
+    "/travel 23 24",
+    "Entrer dans le palais, prendre la porte à gauche, puis cliquer sur le bassin",
+    "/travel 24 27"
+   ],
+   "routeEn": [
+    "/zaap 13 26",
+    "Take the **Temple Way Quay** zaapi",
+    "/travel 23 24",
+    "Go into the palace, through the door on the left, then click the basin",
+    "/travel 24 27"
+   ]
+  },
+  "98": {
+   "name": "Temple de Koutoulou",
+   "route": [
+    "/zaap 13 26",
+    "Prendre le zaapi **Quai de la voie du temple**",
+    "/travel 23 24",
+    "Entrer dans le palais, prendre la porte à gauche, puis cliquer sur le bassin",
+    "/travel 27 26"
+   ],
+   "routeEn": [
+    "/zaap 13 26",
+    "Take the **Temple Way Quay** zaapi",
+    "/travel 23 24",
+    "Go into the palace, through the door on the left, then click the basin",
+    "/travel 27 26"
+   ]
+  },
+  "99": {
+   "name": "Palais de Dantinéa",
+   "route": [
+    "/zaap 13 26",
+    "Prendre le zaapi **Quai de la voie du temple**",
+    "/travel 23 24",
+    "Entrer dans le palais, prendre la porte à gauche, puis cliquer sur le bassin",
+    "/travel 19 26"
+   ],
+   "routeEn": [
+    "/zaap 13 26",
+    "Take the **Temple Way Quay** zaapi",
+    "/travel 23 24",
+    "Go into the palace, through the door on the left, then click the basin",
+    "/travel 19 26"
+   ]
+  },
+  "133": {
+   "name": "Mémoire d'Orukam",
+   "route": [
+    "/zaap 20 -29 ; /travel 15 -31",
+    "Entrer dans le sanctuaire, prendre la porte à droite, entrer dans le temple, puis prendre la porte en bas à gauche",
+    "/travel -3 -1"
+   ],
+   "routeEn": [
+    "/zaap 20 -29 ; /travel 15 -31",
+    "Go into the sanctuary, take the door on the right, go into the temple, then take the door at the bottom left",
+    "/travel -3 -1"
+   ]
+  },
+  "134": {
+   "name": "Souvenir d'Imagiro",
+   "route": [
+    "/zaap 20 -29 ; /travel 15 -31",
+    "Entrer dans le sanctuaire, prendre la porte à droite, entrer dans le temple, puis prendre la porte en bas à gauche",
+    "/travel 2 0"
+   ],
+   "routeEn": [
+    "/zaap 20 -29 ; /travel 15 -31",
+    "Go into the sanctuary, take the door on the right, go into the temple, then take the door at the bottom left",
+    "/travel 2 0"
+   ]
+  },
+  "220": {
+   "name": "Échos Hiératiques",
+   "route": [
+    "/zaap 20 67 ; /travel 21 60",
+    "Entrer dans le **Temple des eaux primordiales**",
+    "Aller en [2,5] et parler à La Doyenne ([La mémoire de l'eau](https://www.dofuspourlesnoobs.com/la-memoire-de-l-eau.html))"
+   ],
+   "routeEn": [
+    "/zaap 20 67 ; /travel 21 60",
+    "Enter the **Temple of the Primordial Waters**",
+    "Go to [2,5] and talk to The Elder ([La mémoire de l'eau](https://www.dofuspourlesnoobs.com/la-memoire-de-l-eau.html))"
+   ]
+  }
+ },
+ "zones": {
+  "Expédition - Antre de Crocabulia": {
+   "x": null,
+   "y": null,
+   "route": [
+    "Se lance depuis le hall de ta guilde"
+   ],
+   "routeEn": [
+    "Started from your guild hall"
+   ]
+  },
+  "Expédition - Antre du Blop Multicolore Royal": {
+   "x": null,
+   "y": null,
+   "route": [
+    "Se lance depuis le hall de ta guilde"
+   ],
+   "routeEn": [
+    "Started from your guild hall"
+   ]
+  },
+  "Expédition - Antre du Dragon Cochon": {
+   "x": null,
+   "y": null,
+   "route": [
+    "Se lance depuis le hall de ta guilde"
+   ],
+   "routeEn": [
+    "Started from your guild hall"
+   ]
+  },
+  "Expédition - Arbre de Moon": {
+   "x": null,
+   "y": null,
+   "route": [
+    "Se lance depuis le hall de ta guilde"
+   ],
+   "routeEn": [
+    "Started from your guild hall"
+   ]
+  },
+  "Expédition - Bibliothèque du Maître Corbac": {
+   "x": null,
+   "y": null,
+   "route": [
+    "Se lance depuis le hall de ta guilde"
+   ],
+   "routeEn": [
+    "Started from your guild hall"
+   ]
+  },
+  "Expédition - Caverne du Koulosse": {
+   "x": null,
+   "y": null,
+   "route": [
+    "Se lance depuis le hall de ta guilde"
+   ],
+   "routeEn": [
+    "Started from your guild hall"
+   ]
+  },
+  "Expédition - Centre du Labyrinthe du Minotoror": {
+   "x": null,
+   "y": null,
+   "route": [
+    "Se lance depuis le hall de ta guilde"
+   ],
+   "routeEn": [
+    "Started from your guild hall"
+   ]
+  },
+  "Expédition - Château Ensablé": {
+   "x": null,
+   "y": null,
+   "route": [
+    "Se lance depuis le hall de ta guilde"
+   ],
+   "routeEn": [
+    "Started from your guild hall"
+   ]
+  },
+  "Expédition - Clairière du Chêne Mou": {
+   "x": null,
+   "y": null,
+   "route": [
+    "Se lance depuis le hall de ta guilde"
+   ],
+   "routeEn": [
+    "Started from your guild hall"
+   ]
+  },
+  "Expédition - Cour du Bouftou Royal": {
+   "x": null,
+   "y": null,
+   "route": [
+    "Se lance depuis le hall de ta guilde"
+   ],
+   "routeEn": [
+    "Started from your guild hall"
+   ]
+  },
+  "Expédition - Donjon des Bworks": {
+   "x": null,
+   "y": null,
+   "route": [
+    "Se lance depuis le hall de ta guilde"
+   ],
+   "routeEn": [
+    "Started from your guild hall"
+   ]
+  },
+  "Expédition - Donjon des Forgerons": {
+   "x": null,
+   "y": null,
+   "route": [
+    "Se lance depuis le hall de ta guilde"
+   ],
+   "routeEn": [
+    "Started from your guild hall"
+   ]
+  },
+  "Expédition - Donjon des Scarafeuilles": {
+   "x": null,
+   "y": null,
+   "route": [
+    "Se lance depuis le hall de ta guilde"
+   ],
+   "routeEn": [
+    "Started from your guild hall"
+   ]
+  },
+  "Expédition - Donjon des Squelettes": {
+   "x": null,
+   "y": null,
+   "route": [
+    "Se lance depuis le hall de ta guilde"
+   ],
+   "routeEn": [
+    "Started from your guild hall"
+   ]
+  },
+  "Expédition - Garde-manger du Rat Blanc": {
+   "x": null,
+   "y": null,
+   "route": [
+    "Se lance depuis le hall de ta guilde"
+   ],
+   "routeEn": [
+    "Started from your guild hall"
+   ]
+  },
+  "Expédition - Grange du Tournesol Affamé": {
+   "x": null,
+   "y": null,
+   "route": [
+    "Se lance depuis le hall de ta guilde"
+   ],
+   "routeEn": [
+    "Started from your guild hall"
+   ]
+  },
+  "Expédition - Pitons Rocheux des Craqueleurs": {
+   "x": null,
+   "y": null,
+   "route": [
+    "Se lance depuis le hall de ta guilde"
+   ],
+   "routeEn": [
+    "Started from your guild hall"
+   ]
+  },
+  "Expédition - Sousouricière du Rat Noir": {
+   "x": null,
+   "y": null,
+   "route": [
+    "Se lance depuis le hall de ta guilde"
+   ],
+   "routeEn": [
+    "Started from your guild hall"
+   ]
+  },
+  "Expédition - Tanière du Meulou": {
+   "x": null,
+   "y": null,
+   "route": [
+    "Se lance depuis le hall de ta guilde"
+   ],
+   "routeEn": [
+    "Started from your guild hall"
+   ]
+  },
+  "Expédition - Tofulailler Royal": {
+   "x": null,
+   "y": null,
+   "route": [
+    "Se lance depuis le hall de ta guilde"
+   ],
+   "routeEn": [
+    "Started from your guild hall"
+   ]
+  },
+  "Expédition de l'Audace - Aquadôme de Merkator": {
+   "x": null,
+   "y": null,
+   "route": [
+    "Se lance depuis le hall de ta guilde"
+   ],
+   "routeEn": [
+    "Started from your guild hall"
+   ]
+  },
+  "Expédition de l'Audace - Belvédère d'Ilyzaelle": {
+   "x": null,
+   "y": null,
+   "route": [
+    "Se lance depuis le hall de ta guilde"
+   ],
+   "routeEn": [
+    "Started from your guild hall"
+   ]
+  },
+  "Expédition de l'Audace - Brasserie du roi Dazak": {
+   "x": null,
+   "y": null,
+   "route": [
+    "Se lance depuis le hall de ta guilde"
+   ],
+   "routeEn": [
+    "Started from your guild hall"
+   ]
+  },
+  "Expédition de l'Audace - Cave du Toxoliath": {
+   "x": null,
+   "y": null,
+   "route": [
+    "Se lance depuis le hall de ta guilde"
+   ],
+   "routeEn": [
+    "Started from your guild hall"
+   ]
+  },
+  "Expédition de l'Audace - Donjon de la mine de Sakaï": {
+   "x": null,
+   "y": null,
+   "route": [
+    "Se lance depuis le hall de ta guilde"
+   ],
+   "routeEn": [
+    "Started from your guild hall"
+   ]
+  },
+  "Expédition de l'Audace - Donjon du Comte Harebourg": {
+   "x": null,
+   "y": null,
+   "route": [
+    "Se lance depuis le hall de ta guilde"
+   ],
+   "routeEn": [
+    "Started from your guild hall"
+   ]
+  },
+  "Expédition de l'Audace - Forgefroide de Missiz Frizz": {
+   "x": null,
+   "y": null,
+   "route": [
+    "Se lance depuis le hall de ta guilde"
+   ],
+   "routeEn": [
+    "Started from your guild hall"
+   ]
+  },
+  "Expédition de l'Audace - Galerie du Phossile": {
+   "x": null,
+   "y": null,
+   "route": [
+    "Se lance depuis le hall de ta guilde"
+   ],
+   "routeEn": [
+    "Started from your guild hall"
+   ]
+  },
+  "Expédition de l'Audace - Grotte de Kanigroula": {
+   "x": null,
+   "y": null,
+   "route": [
+    "Se lance depuis le hall de ta guilde"
+   ],
+   "routeEn": [
+    "Started from your guild hall"
+   ]
+  },
+  "Expédition de l'Audace - Grotte du Bworker": {
+   "x": null,
+   "y": null,
+   "route": [
+    "Se lance depuis le hall de ta guilde"
+   ],
+   "routeEn": [
+    "Started from your guild hall"
+   ]
+  },
+  "Expédition de l'Audace - Horologium de XLII": {
+   "x": null,
+   "y": null,
+   "route": [
+    "Se lance depuis le hall de ta guilde"
+   ],
+   "routeEn": [
+    "Started from your guild hall"
+   ]
+  },
+  "Expédition de l'Audace - Palais de Dantinéa": {
+   "x": null,
+   "y": null,
+   "route": [
+    "Se lance depuis le hall de ta guilde"
+   ],
+   "routeEn": [
+    "Started from your guild hall"
+   ]
+  },
+  "Expédition de l'Audace - Pyramide d'Ombre": {
+   "x": null,
+   "y": null,
+   "route": [
+    "Se lance depuis le hall de ta guilde"
+   ],
+   "routeEn": [
+    "Started from your guild hall"
+   ]
+  },
+  "Expédition de l'Audace - Salle du Minotot": {
+   "x": null,
+   "y": null,
+   "route": [
+    "Se lance depuis le hall de ta guilde"
+   ],
+   "routeEn": [
+    "Started from your guild hall"
+   ]
+  },
+  "Expédition de l'Audace - Salons privés de Klime": {
+   "x": null,
+   "y": null,
+   "route": [
+    "Se lance depuis le hall de ta guilde"
+   ],
+   "routeEn": [
+    "Started from your guild hall"
+   ]
+  },
+  "Expédition de l'Audace - Temple de Koutoulou": {
+   "x": null,
+   "y": null,
+   "route": [
+    "Se lance depuis le hall de ta guilde"
+   ],
+   "routeEn": [
+    "Started from your guild hall"
+   ]
+  },
+  "Expédition de l'Audace - Tour de Solar": {
+   "x": null,
+   "y": null,
+   "route": [
+    "Se lance depuis le hall de ta guilde"
+   ],
+   "routeEn": [
+    "Started from your guild hall"
+   ]
+  },
+  "Expédition de l'Audace - Trône de Sang": {
+   "x": null,
+   "y": null,
+   "route": [
+    "Se lance depuis le hall de ta guilde"
+   ],
+   "routeEn": [
+    "Started from your guild hall"
+   ]
+  },
+  "Expédition de l'Audace - Vaisseau du Capitaine Meno": {
+   "x": null,
+   "y": null,
+   "route": [
+    "Se lance depuis le hall de ta guilde"
+   ],
+   "routeEn": [
+    "Started from your guild hall"
+   ]
+  },
+  "Expédition de l'Audace - Ventre de la Baleine": {
+   "x": null,
+   "y": null,
+   "route": [
+    "Se lance depuis le hall de ta guilde"
+   ],
+   "routeEn": [
+    "Started from your guild hall"
+   ]
+  },
+  "Expédition de la Bravoure - Aquadôme de Merkator": {
+   "x": null,
+   "y": null,
+   "route": [
+    "Se lance depuis le hall de ta guilde"
+   ],
+   "routeEn": [
+    "Started from your guild hall"
+   ]
+  },
+  "Expédition de la Bravoure - Belvédère d'Ilyzaelle": {
+   "x": null,
+   "y": null,
+   "route": [
+    "Se lance depuis le hall de ta guilde"
+   ],
+   "routeEn": [
+    "Started from your guild hall"
+   ]
+  },
+  "Expédition de la Bravoure - Brasserie du roi Dazak": {
+   "x": null,
+   "y": null,
+   "route": [
+    "Se lance depuis le hall de ta guilde"
+   ],
+   "routeEn": [
+    "Started from your guild hall"
+   ]
+  },
+  "Expédition de la Bravoure - Cave du Toxoliath": {
+   "x": null,
+   "y": null,
+   "route": [
+    "Se lance depuis le hall de ta guilde"
+   ],
+   "routeEn": [
+    "Started from your guild hall"
+   ]
+  },
+  "Expédition de la Bravoure - Donjon de la mine de Sakaï": {
+   "x": null,
+   "y": null,
+   "route": [
+    "Se lance depuis le hall de ta guilde"
+   ],
+   "routeEn": [
+    "Started from your guild hall"
+   ]
+  },
+  "Expédition de la Bravoure - Donjon du Comte Harebourg": {
+   "x": null,
+   "y": null,
+   "route": [
+    "Se lance depuis le hall de ta guilde"
+   ],
+   "routeEn": [
+    "Started from your guild hall"
+   ]
+  },
+  "Expédition de la Bravoure - Forgefroide de Missiz Frizz": {
+   "x": null,
+   "y": null,
+   "route": [
+    "Se lance depuis le hall de ta guilde"
+   ],
+   "routeEn": [
+    "Started from your guild hall"
+   ]
+  },
+  "Expédition de la Bravoure - Galerie du Phossile": {
+   "x": null,
+   "y": null,
+   "route": [
+    "Se lance depuis le hall de ta guilde"
+   ],
+   "routeEn": [
+    "Started from your guild hall"
+   ]
+  },
+  "Expédition de la Bravoure - Grotte de Kanigroula": {
+   "x": null,
+   "y": null,
+   "route": [
+    "Se lance depuis le hall de ta guilde"
+   ],
+   "routeEn": [
+    "Started from your guild hall"
+   ]
+  },
+  "Expédition de la Bravoure - Grotte du Bworker": {
+   "x": null,
+   "y": null,
+   "route": [
+    "Se lance depuis le hall de ta guilde"
+   ],
+   "routeEn": [
+    "Started from your guild hall"
+   ]
+  },
+  "Expédition de la Bravoure - Horologium de XLII": {
+   "x": null,
+   "y": null,
+   "route": [
+    "Se lance depuis le hall de ta guilde"
+   ],
+   "routeEn": [
+    "Started from your guild hall"
+   ]
+  },
+  "Expédition de la Bravoure - Palais de Dantinéa": {
+   "x": null,
+   "y": null,
+   "route": [
+    "Se lance depuis le hall de ta guilde"
+   ],
+   "routeEn": [
+    "Started from your guild hall"
+   ]
+  },
+  "Expédition de la Bravoure - Pyramide d'Ombre": {
+   "x": null,
+   "y": null,
+   "route": [
+    "Se lance depuis le hall de ta guilde"
+   ],
+   "routeEn": [
+    "Started from your guild hall"
+   ]
+  },
+  "Expédition de la Bravoure - Salle du Minotot": {
+   "x": null,
+   "y": null,
+   "route": [
+    "Se lance depuis le hall de ta guilde"
+   ],
+   "routeEn": [
+    "Started from your guild hall"
+   ]
+  },
+  "Expédition de la Bravoure - Salons privés de Klime": {
+   "x": null,
+   "y": null,
+   "route": [
+    "Se lance depuis le hall de ta guilde"
+   ],
+   "routeEn": [
+    "Started from your guild hall"
+   ]
+  },
+  "Expédition de la Bravoure - Temple de Koutoulou": {
+   "x": null,
+   "y": null,
+   "route": [
+    "Se lance depuis le hall de ta guilde"
+   ],
+   "routeEn": [
+    "Started from your guild hall"
+   ]
+  },
+  "Expédition de la Bravoure - Tour de Solar": {
+   "x": null,
+   "y": null,
+   "route": [
+    "Se lance depuis le hall de ta guilde"
+   ],
+   "routeEn": [
+    "Started from your guild hall"
+   ]
+  },
+  "Expédition de la Bravoure - Trône de Sang": {
+   "x": null,
+   "y": null,
+   "route": [
+    "Se lance depuis le hall de ta guilde"
+   ],
+   "routeEn": [
+    "Started from your guild hall"
+   ]
+  },
+  "Expédition de la Bravoure - Vaisseau du Capitaine Meno": {
+   "x": null,
+   "y": null,
+   "route": [
+    "Se lance depuis le hall de ta guilde"
+   ],
+   "routeEn": [
+    "Started from your guild hall"
+   ]
+  },
+  "Expédition de la Bravoure - Ventre de la Baleine": {
+   "x": null,
+   "y": null,
+   "route": [
+    "Se lance depuis le hall de ta guilde"
+   ],
+   "routeEn": [
+    "Started from your guild hall"
+   ]
+  },
+  "Invasion de l'Éveil - Forêt d'Amakna": {
+   "x": null,
+   "y": null
+  },
+  "Invasion de l'Éveil - Forêt des Masques": {
+   "x": null,
+   "y": null
+  },
+  "Invasion de l'Éveil - Plage de Corail": {
+   "x": null,
+   "y": null
+  },
+  "Invasion de l'Éveil - Île des Wabbits": {
+   "x": null,
+   "y": null
+  },
+  "Territoire souterrain des Porcos": {
+   "x": null,
+   "y": null
+  },
+  "Berceau d'Alma": {
+   "route": [
+    "/zaap -78 -41",
+    "/travel -68 -34 | ou {skis} Paire de skis rustiques jetables ([Star ski et Dutch](https://www.dofuspourlesnoobs.com/star-ski-et-dutch.html))",
+    "Prendre le Transporteur frigostien vers **Berceau d'Alma**"
+   ],
+   "routeEn": [
+    "/zaap -78 -41",
+    "/travel -68 -34 | or {skis} Pair of Disposable Rustic Skis ([Star Ski and Dutch](https://www.dofuspourlesnoobs.com/star-ski-et-dutch.html))",
+    "Take the Frigostian Carrier to **Alma's Cradle**"
+   ]
+  },
+  "Larmes d'Ouronigride": {
+   "route": [
+    "/zaap -78 -41",
+    "/travel -68 -34 | ou {skis} Paire de skis rustiques jetables ([Star ski et Dutch](https://www.dofuspourlesnoobs.com/star-ski-et-dutch.html))",
+    "Prendre le Transporteur frigostien vers **Larmes d'Ouronigride**"
+   ],
+   "routeEn": [
+    "/zaap -78 -41",
+    "/travel -68 -34 | or {skis} Pair of Disposable Rustic Skis ([Star Ski and Dutch](https://www.dofuspourlesnoobs.com/star-ski-et-dutch.html))",
+    "Take the Frigostian Carrier to **Tears of Ouronigride**"
+   ]
+  },
+  "Crevasse Perge": {
+   "route": [
+    "/zaap -78 -41",
+    "/travel -68 -34 | ou {skis} Paire de skis rustiques jetables ([Star ski et Dutch](https://www.dofuspourlesnoobs.com/star-ski-et-dutch.html))",
+    "Prendre le Transporteur frigostien vers **Crevasse Perge**"
+   ],
+   "routeEn": [
+    "/zaap -78 -41",
+    "/travel -68 -34 | or {skis} Pair of Disposable Rustic Skis ([Star Ski and Dutch](https://www.dofuspourlesnoobs.com/star-ski-et-dutch.html))",
+    "Take the Frigostian Carrier to **Asparah Gorge**"
+   ]
+  },
+  "Forêt pétrifiée": {
+   "route": [
+    "/zaap -78 -41",
+    "/travel -68 -34 | ou {skis} Paire de skis rustiques jetables ([Star ski et Dutch](https://www.dofuspourlesnoobs.com/star-ski-et-dutch.html))",
+    "Prendre le Transporteur frigostien vers **Forêt pétrifiée**"
+   ],
+   "routeEn": [
+    "/zaap -78 -41",
+    "/travel -68 -34 | or {skis} Pair of Disposable Rustic Skis ([Star Ski and Dutch](https://www.dofuspourlesnoobs.com/star-ski-et-dutch.html))",
+    "Take the Frigostian Carrier to **Petrified Forest**"
+   ]
+  },
+  "Crocs de verre": {
+   "route": [
+    "/zaap -78 -41",
+    "/travel -68 -34 | ou {skis} Paire de skis rustiques jetables ([Star ski et Dutch](https://www.dofuspourlesnoobs.com/star-ski-et-dutch.html))",
+    "Prendre le Transporteur frigostien vers **Crocs de verre**"
+   ],
+   "routeEn": [
+    "/zaap -78 -41",
+    "/travel -68 -34 | or {skis} Pair of Disposable Rustic Skis ([Star Ski and Dutch](https://www.dofuspourlesnoobs.com/star-ski-et-dutch.html))",
+    "Take the Frigostian Carrier to **Fangs of Glass**"
+   ]
+  },
+  "Mont Torrideau": {
+   "route": [
+    "/zaap -78 -41",
+    "/travel -68 -34 | ou {skis} Paire de skis rustiques jetables ([Star ski et Dutch](https://www.dofuspourlesnoobs.com/star-ski-et-dutch.html))",
+    "Prendre le Transporteur frigostien vers **Mont Torrideau**"
+   ],
+   "routeEn": [
+    "/zaap -78 -41",
+    "/travel -68 -34 | or {skis} Pair of Disposable Rustic Skis ([Star Ski and Dutch](https://www.dofuspourlesnoobs.com/star-ski-et-dutch.html))",
+    "Take the Frigostian Carrier to **Mount Scauldron**"
+   ]
+  },
+  "Remparts à vent": {
+   "route": [
+    "/zaap -67 -77 ; /travel -73 -84",
+    "Prendre le transporteur vers **Remparts à vent**"
+   ],
+   "routeEn": [
+    "/zaap -67 -77 ; /travel -73 -84",
+    "Take the carrier to **Windblast Barricade**"
+   ]
+  },
+  "Tannerie Écarlate": {
+   "route": [
+    "/zaap -67 -77 ; /travel -73 -84",
+    "Prendre le transporteur vers **Tannerie Écarlate**"
+   ],
+   "routeEn": [
+    "/zaap -67 -77 ; /travel -73 -84",
+    "Take the carrier to **Scarlet Tannery**"
+   ]
+  },
+  "Bastion des froides légions": {
+   "route": [
+    "/zaap -67 -77 ; /travel -73 -84",
+    "Prendre le transporteur vers **Bastion des froides légions**"
+   ],
+   "routeEn": [
+    "/zaap -67 -77 ; /travel -73 -84",
+    "Take the carrier to **Bleak Legion Bastion**"
+   ]
+  },
+  "Jardins d'Hiver": {
+   "route": [
+    "/zaap -67 -77 ; /travel -73 -84",
+    "Prendre le transporteur vers **Jardins d'Hiver**"
+   ],
+   "routeEn": [
+    "/zaap -67 -77 ; /travel -73 -84",
+    "Take the carrier to **Winter Gardens**"
+   ]
+  },
+  "Royaume Corrompu": {
+   "route": [
+    "/zaap 15 -20 | Arche de Vili",
+    "Cliquer sur le zaap et choisir « Voyager dans le temps »",
+    "Aller 2 cartes à droite",
+    "Aller 1 carte en haut, puis prendre le portail vers **Royaume Corrompu**",
+    "/travel 2 1"
+   ],
+   "routeEn": [
+    "/zaap 15 -20 | Arch of Vili",
+    "Click the zaap and pick \"Travel through time\"",
+    "Go 2 maps right",
+    "Go 1 map up, then take the portal to **Corruption's Kingdom**",
+    "/travel 2 1"
+   ]
+  },
+  "Galère de Servitude": {
+   "route": [
+    "/zaap 15 -20 | Arche de Vili",
+    "Cliquer sur le zaap et choisir « Voyager dans le temps »",
+    "Aller 2 cartes à droite",
+    "Aller 1 carte en haut, puis prendre le portail vers **Galère de Servitude**",
+    "/travel 2 -2"
+   ],
+   "routeEn": [
+    "/zaap 15 -20 | Arch of Vili",
+    "Click the zaap and pick \"Travel through time\"",
+    "Go 2 maps right",
+    "Go 1 map up, then take the portal to **Servitude's Galley**",
+    "/travel 2 -2"
+   ]
+  },
+  "Désert de Misère": {
+   "route": [
+    "/zaap 15 -20 | Arche de Vili",
+    "Cliquer sur le zaap et choisir « Voyager dans le temps »",
+    "Aller 2 cartes à droite",
+    "Aller 1 carte en haut, puis prendre le portail vers **Désert de Misère**",
+    "/travel 2 1"
+   ],
+   "routeEn": [
+    "/zaap 15 -20 | Arch of Vili",
+    "Click the zaap and pick \"Travel through time\"",
+    "Go 2 maps right",
+    "Go 1 map up, then take the portal to **Misery's Desert**",
+    "/travel 2 1"
+   ]
+  },
+  "Blessures de Guerre": {
+   "route": [
+    "/zaap 15 -20 | Arche de Vili",
+    "Cliquer sur le zaap et choisir « Voyager dans le temps »",
+    "Aller 2 cartes à droite",
+    "Aller 1 carte en haut, puis prendre le portail vers **Blessures de Guerre**",
+    "/travel 3 -1"
+   ],
+   "routeEn": [
+    "/zaap 15 -20 | Arch of Vili",
+    "Click the zaap and pick \"Travel through time\"",
+    "Go 2 maps right",
+    "Go 1 map up, then take the portal to **War's Wounds**",
+    "/travel 3 -1"
+   ]
+  },
+  "Abîme de R'lyugluglu": {
+   "route": [
+    "/zaap 13 26",
+    "Prendre le zaapi **Quai de la voie du temple**",
+    "/travel 23 24",
+    "Entrer dans le palais, prendre la porte à gauche, puis cliquer sur le bassin",
+    "/travel 26 32"
+   ],
+   "routeEn": [
+    "/zaap 13 26",
+    "Take the **Temple Way Quay** zaapi",
+    "/travel 23 24",
+    "Go into the palace, through the door on the left, then click the basin",
+    "/travel 26 32"
+   ]
+  },
+  "Ancienne Sufokia": {
+   "route": [
+    "/zaap 13 26",
+    "Prendre le zaapi **Quai de la voie du temple**",
+    "/travel 23 24",
+    "Entrer dans le palais, prendre la porte à gauche, puis cliquer sur le bassin",
+    "/travel 23 30"
+   ],
+   "routeEn": [
+    "/zaap 13 26",
+    "Take the **Temple Way Quay** zaapi",
+    "/travel 23 24",
+    "Go into the palace, through the door on the left, then click the basin",
+    "/travel 23 30"
+   ]
+  },
+  "Domaine des Trithons": {
+   "route": [
+    "/zaap 13 26",
+    "Prendre le zaapi **Quai de la voie du temple**",
+    "/travel 23 24",
+    "Entrer dans le palais, prendre la porte à gauche, puis cliquer sur le bassin",
+    "/travel 20 27"
+   ],
+   "routeEn": [
+    "/zaap 13 26",
+    "Take the **Temple Way Quay** zaapi",
+    "/travel 23 24",
+    "Go into the palace, through the door on the left, then click the basin",
+    "/travel 20 27"
+   ]
+  },
+  "Faille des Trithons": {
+   "route": [
+    "/zaap 13 26",
+    "Prendre le zaapi **Quai de la voie du temple**",
+    "/travel 23 24",
+    "Entrer dans le palais, prendre la porte à gauche, puis cliquer sur le bassin",
+    "/travel 20 30"
+   ],
+   "routeEn": [
+    "/zaap 13 26",
+    "Take the **Temple Way Quay** zaapi",
+    "/travel 23 24",
+    "Go into the palace, through the door on the left, then click the basin",
+    "/travel 20 30"
+   ]
+  },
+  "Fosse de R'lyugluglu": {
+   "route": [
+    "/zaap 13 26",
+    "Prendre le zaapi **Quai de la voie du temple**",
+    "/travel 23 24",
+    "Entrer dans le palais, prendre la porte à gauche, puis cliquer sur le bassin",
+    "/travel 26 30"
+   ],
+   "routeEn": [
+    "/zaap 13 26",
+    "Take the **Temple Way Quay** zaapi",
+    "/travel 23 24",
+    "Go into the palace, through the door on the left, then click the basin",
+    "/travel 26 30"
+   ]
+  },
+  "Palais de Dantinéa": {
+   "route": [
+    "/zaap 13 26",
+    "Prendre le zaapi **Quai de la voie du temple**",
+    "/travel 23 24",
+    "Entrer dans le palais, prendre la porte à gauche, puis cliquer sur le bassin",
+    "/travel 19 26"
+   ],
+   "routeEn": [
+    "/zaap 13 26",
+    "Take the **Temple Way Quay** zaapi",
+    "/travel 23 24",
+    "Go into the palace, through the door on the left, then click the basin",
+    "/travel 19 26"
+   ]
+  },
+  "Plateau de R'lyugluglu": {
+   "route": [
+    "/zaap 13 26",
+    "Prendre le zaapi **Quai de la voie du temple**",
+    "/travel 23 24",
+    "Entrer dans le palais, prendre la porte à gauche, puis cliquer sur le bassin",
+    "/travel 26 27"
+   ],
+   "routeEn": [
+    "/zaap 13 26",
+    "Take the **Temple Way Quay** zaapi",
+    "/travel 23 24",
+    "Go into the palace, through the door on the left, then click the basin",
+    "/travel 26 27"
+   ]
+  },
+  "Temple de Koutoulou": {
+   "route": [
+    "/zaap 13 26",
+    "Prendre le zaapi **Quai de la voie du temple**",
+    "/travel 23 24",
+    "Entrer dans le palais, prendre la porte à gauche, puis cliquer sur le bassin",
+    "/travel 27 26"
+   ],
+   "routeEn": [
+    "/zaap 13 26",
+    "Take the **Temple Way Quay** zaapi",
+    "/travel 23 24",
+    "Go into the palace, through the door on the left, then click the basin",
+    "/travel 27 26"
+   ]
+  },
+  "Tréfonds des Trithons": {
+   "route": [
+    "/zaap 13 26",
+    "Prendre le zaapi **Quai de la voie du temple**",
+    "/travel 23 24",
+    "Entrer dans le palais, prendre la porte à gauche, puis cliquer sur le bassin",
+    "/travel 20 33"
+   ],
+   "routeEn": [
+    "/zaap 13 26",
+    "Take the **Temple Way Quay** zaapi",
+    "/travel 23 24",
+    "Go into the palace, through the door on the left, then click the basin",
+    "/travel 20 33"
+   ]
+  },
+  "Vaisseau du Capitaine Meno": {
+   "route": [
+    "/zaap 13 26",
+    "Prendre le zaapi **Quai de la voie du temple**",
+    "/travel 23 24",
+    "Entrer dans le palais, prendre la porte à gauche, puis cliquer sur le bassin",
+    "/travel 24 27"
+   ],
+   "routeEn": [
+    "/zaap 13 26",
+    "Take the **Temple Way Quay** zaapi",
+    "/travel 23 24",
+    "Go into the palace, through the door on the left, then click the basin",
+    "/travel 24 27"
+   ]
+  },
+  "Vestiges engloutis": {
+   "route": [
+    "/zaap 13 26",
+    "Prendre le zaapi **Quai de la voie du temple**",
+    "/travel 23 24",
+    "Entrer dans le palais, prendre la porte à gauche, puis cliquer sur le bassin",
+    "/travel 23 33"
+   ],
+   "routeEn": [
+    "/zaap 13 26",
+    "Take the **Temple Way Quay** zaapi",
+    "/travel 23 24",
+    "Go into the palace, through the door on the left, then click the basin",
+    "/travel 23 33"
+   ]
+  },
+  "Ville submergée": {
+   "route": [
+    "/zaap 13 26",
+    "Prendre le zaapi **Quai de la voie du temple**",
+    "/travel 23 24",
+    "Entrer dans le palais, prendre la porte à gauche, puis cliquer sur le bassin",
+    "/travel 23 27"
+   ],
+   "routeEn": [
+    "/zaap 13 26",
+    "Take the **Temple Way Quay** zaapi",
+    "/travel 23 24",
+    "Go into the palace, through the door on the left, then click the basin",
+    "/travel 23 27"
+   ]
+  },
+  "Royaume d'encre": {
+   "route": [
+    "/zaap 20 -29 ; /travel 15 -31",
+    "Entrer dans le sanctuaire, prendre la porte à droite, entrer dans le temple, puis prendre la porte en bas à gauche",
+    "/travel -3 2"
+   ],
+   "routeEn": [
+    "/zaap 20 -29 ; /travel 15 -31",
+    "Go into the sanctuary, take the door on the right, go into the temple, then take the door at the bottom left",
+    "/travel -3 2"
+   ]
+  },
+  "Royaume de papier": {
+   "route": [
+    "/zaap 20 -29 ; /travel 15 -31",
+    "Entrer dans le sanctuaire, prendre la porte à droite, entrer dans le temple, puis prendre la porte en bas à gauche"
+   ],
+   "routeEn": [
+    "/zaap 20 -29 ; /travel 15 -31",
+    "Go into the sanctuary, take the door on the right, go into the temple, then take the door at the bottom left"
+   ]
+  }
+ }
+}

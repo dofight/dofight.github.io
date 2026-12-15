@@ -1,0 +1,98 @@
+{
+ "dungeonId": 88,
+ "dungeon": "Cache de Kankreblath",
+ "guide": "https://www.dofuspourlesnoobs.com/cache-de-kankreblath.html",
+ "guideUpdated": "04/11/2024",
+ "status": "draft",
+ "strategy": "Le Céglumen attire en ligne ; son glyphe retire 2 PM à qui y commence son tour. Le Mirgrillon repousse. Le Pyrasite donne 2 PM et 50 Puissance à lui et à ses alliés, sur toute la carte (désenvoûtable).",
+ "monsters": {
+  "3940": {
+   "tags": []
+  },
+  "3941": {
+   "tags": [
+    {
+     "id": "buffs_allies",
+     "param": "PM et Puissance, toute la carte"
+    }
+   ],
+   "detail": "Cri de l'insecte ardent donne 2 PM et 50 Puissance pour 1 tour à lui et à ses alliés (désenvoûtable). Souffle brûlant inflige encore des dégâts Feu à ceux qu'il touche, au début de leur tour, pendant 2 tours. Il se cumule 2 fois."
+  },
+  "3942": {
+   "tags": [
+    {
+     "id": "moves",
+     "param": "repousse d'une case"
+    }
+   ],
+   "detail": "Coup de boutonclier repousse d'une case et retire 2 PA pour 1 tour."
+  },
+  "3943": {
+   "tags": [
+    {
+     "id": "summons",
+     "param": "Poupoussière"
+    },
+    {
+     "id": "no_summon",
+     "param": "leur fait plus de dégâts"
+    }
+   ],
+   "detail": "Frappe circulaire touche autour de lui et fait plus de dégâts aux invocations des joueurs. Il invoque une Poupoussière dès le tour 2, au plus une fois tous les 3 tours."
+  },
+  "3939": {
+   "tags": [
+    {
+     "id": "removes",
+     "param": "PO autour de soi"
+    }
+   ],
+   "detail": "Nuage de Poupoussière retire 1 PO pour 1 tour à ses ennemis autour d'elle."
+  },
+  "3944": {
+   "tags": [
+    {
+     "id": "glyphs",
+     "param": "-2 PM et -10 Fuite, dégâts Terre"
+    },
+    {
+     "id": "moves",
+     "param": "attire de 3 cases, en ligne"
+    }
+   ],
+   "detail": "Son glyphe (2 tours) retire 2 PM et 10 Fuite à qui y commence son tour, et inflige des dégâts Terre. Attrape coton-tige attire de 3 cases et retire 10 Esquive PM (1 tour, cumulable). Il peut t'attirer dans son glyphe, posé à 2 PO de lui.",
+   "deductions": [
+    {
+     "text": "Il peut t'attirer dans son glyphe, posé à 2 PO de lui.",
+     "status": "à vérifier"
+    }
+   ]
+  },
+  "3945": {
+   "tags": [
+    {
+     "id": "summons",
+     "param": "un monstre du donjon au hasard"
+    },
+    {
+     "id": "invisible",
+     "param": "1 tour, au hasard"
+    },
+    {
+     "id": "moves_self",
+     "param": "se téléporte, au hasard"
+    },
+    {
+     "id": "heals",
+     "param": "soi et ses alliés autour"
+    }
+   ],
+   "detail": "Dès le tour 2, au plus une fois tous les 3 tours, Sfvc%$*$R ? fait une chose au hasard : il se téléporte (33 %), devient invisible 1 tour (33 %) ou invoque un Cafarcher, un Pyrasite, un Mirgrillon, un Sakarien ou un Céglumen (6,7 % chacun)."
+  }
+ },
+ "bossSummons": {
+  "3943": [
+   3939
+  ]
+ }
+}

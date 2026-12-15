@@ -1,0 +1,139 @@
+{
+ "dungeonId": 27,
+ "dungeon": "Village Kanniboul",
+ "guide": "https://www.dofuspourlesnoobs.com/village-kanniboul.html",
+ "guideUpdated": "21/06/2026",
+ "status": "draft",
+ "strategy": "Les Kanniboul se boostent entre eux, à 2 cases ou moins de celui qui lance : Puissance, Bouclier, Portée, PM… Ces boosts sont désenvoûtables. Le Kanniboul Ark repousse de 5 cases.",
+ "monsters": {
+  "2960": {
+   "tags": [
+    {
+     "id": "reflect",
+     "param": "de la Poupée, vers les Maudits"
+    },
+    {
+     "id": "heals",
+     "param": "les voisins d'un monstre frappé"
+    },
+    {
+     "id": "summons",
+     "param": "Poupée Aycetroy"
+    },
+    {
+     "id": "inflicts",
+     "param": "Maudit"
+    },
+    {
+     "id": "moves",
+     "param": "attire en croix"
+    }
+   ],
+   "detail": "Bouboule met sa cible en état Maudit. Pendant 1 tour, les personnages en état Maudit subissent aussi 100 % des dommages que subit la Poupée Aycetroy. À la mort de la Poupée, il peut en invoquer une autre.",
+   "mechanics": [
+    "gen-27-2960"
+   ],
+   "deductions": [
+    {
+     "text": "Ne pas frapper la Poupée tant qu'un personnage est en état Maudit : il encaisserait les mêmes dommages.",
+     "status": "validé"
+    },
+    {
+     "text": "Frapper un monstre isolé : frappé, il soigne de la moitié des dommages ses alliés à 1 ou 2 cases de lui.",
+     "status": "validé"
+    }
+   ]
+  },
+  "2961": {
+   "tags": [
+    {
+     "id": "reflect",
+     "param": "vers les Maudits, après Bouboule"
+    },
+    {
+     "id": "moves",
+     "param": "téléporte ou échange de place"
+    },
+    {
+     "id": "removes",
+     "param": "Portée"
+    }
+   ],
+   "detail": "Invoquée par le Kanniboul Ebil. À la fin de chacun de ses tours, elle gagne encore 50 Puissance pour tout le combat et frappe les personnages à 2 cases ou moins d'elle, elle comprise. À sa mort, le Kanniboul Ebil peut en invoquer une autre."
+  },
+  "211": {
+   "tags": [
+    {
+     "id": "moves",
+     "param": "repousse de 5 cases"
+    },
+    {
+     "id": "removes",
+     "param": "5 % de résistances"
+    }
+   ]
+  },
+  "212": {
+   "tags": [
+    {
+     "id": "reflect",
+     "param": "vers le personnage touché"
+    },
+    {
+     "id": "buffs_allies",
+     "param": "Puissance"
+    },
+    {
+     "id": "steals",
+     "param": "50 Agilité"
+    }
+   ],
+   "detail": "Après Éternuement Collatéral, pendant 1 tour, le personnage touché encaisse à sa place les dommages que le Kanniboul Eth subit. Effet désenvoûtable : désenvoûter le Kanniboul Eth avant de le frapper, sinon tes coups blessent ce personnage.",
+   "deductions": [
+    {
+     "text": "désenvoûter le Kanniboul Eth avant de le frapper, sinon tes coups blessent ce personnage",
+     "status": "validé"
+    }
+   ]
+  },
+  "213": {
+   "tags": [
+    {
+     "id": "buffs_allies",
+     "param": "Bouclier"
+    },
+    {
+     "id": "moves",
+     "param": "repousse de 1 case"
+    }
+   ]
+  },
+  "214": {
+   "tags": [
+    {
+     "id": "poison_ap",
+     "param": "Terre"
+    },
+    {
+     "id": "buffs_allies",
+     "param": "Portée"
+    }
+   ],
+   "detail": "Sarbakanniboul : à la fin de son prochain tour, le personnage touché subit des dommages Terre pour chaque PA qu'il a utilisé."
+  },
+  "4151": {
+   "tags": [
+    {
+     "id": "buffs_allies",
+     "param": "un au hasard (PM, Puissance…)"
+    }
+   ],
+   "detail": "Tambour Motivant donne un seul bonus au hasard (PM, Fuite, Puissance, Tacle ou Portée, 1 tour) à lui et ses alliés à 2 cases ou moins."
+  }
+ },
+ "bossSummons": {
+  "2960": [
+   2961
+  ]
+ }
+}

@@ -1,0 +1,63 @@
+{
+ "dungeonId": 8,
+ "dungeon": "Grange du Tournesol Affamé",
+ "guide": "https://www.dofuspourlesnoobs.com/grange-du-tournesol-affame.html",
+ "guideUpdated": "?",
+ "status": "draft",
+ "strategy": "",
+ "monsters": {
+  "799": {
+   "tags": [
+    {
+     "id": "summons",
+     "param": "un monstre du donjon au hasard"
+    }
+   ],
+   "detail": "Dès son 2e tour, puis au plus tous les 3 tours, il invoque au hasard une Gardienne Champêtre, un Pissenlit Diabolique, une Rose Démoniaque ou un Épouvanteur. Goinfrage, au CaC, lui donne des Dommages pour 2 tours."
+  },
+  "48": {
+   "tags": [
+    {
+     "id": "poison_ap",
+     "param": "Feu"
+    }
+   ],
+   "detail": "Poison Sauvage : pendant 3 tours, à la fin de chaque tour de sa cible, celle-ci subit des dommages Feu pour chaque PA qu'elle a utilisé."
+  },
+  "4820": {
+   "tags": [
+    {
+     "id": "moves",
+     "param": "attire de 3 cases en ligne"
+    }
+   ],
+   "detail": "Fuyez ! Pauvres fous ! retire 40 Puissance pour 1 tour à tes personnages en croix autour de lui."
+  },
+  "4821": {
+   "tags": [
+    {
+     "id": "buffs_allies",
+     "param": "Puissance autour de soi"
+    }
+   ],
+   "detail": "Engrais donne de la Puissance (désenvoûtable) à la Gardienne Champêtre et à ses alliés à 3 cases autour d'elle, et les soigne."
+  },
+  "78": {
+   "tags": [
+    {
+     "id": "removes",
+     "param": "PA et PM au CaC"
+    }
+   ],
+   "detail": "Rose Épineuse retire 1 PA et 1 PM à sa cible, jusqu'à 2 fois par tour, sur des cibles différentes. Pétale Empoisonné empoisonne sa cible : 10 dommages Terre au début de chacun de ses tours, pendant 3 tours."
+  },
+  "79": {
+   "tags": [
+    {
+     "id": "removes",
+     "param": "PM"
+    }
+   ]
+  }
+ }
+}

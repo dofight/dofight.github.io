@@ -1,0 +1,97 @@
+{
+ "dungeonId": 105,
+ "dungeon": "Chapiteau des Magik Riktus",
+ "guide": "https://www.dofuspourlesnoobs.com/chapiteau-des-magik-riktus.html",
+ "status": "draft",
+ "strategy": "Le Bozoteur échange de place avec tes personnages ; le Tivelo les repousse. Le Graboule pose des pièges qui retirent des PA ou des PM ; ceux de Jonglerie mettent en état Pesanteur.",
+ "monsters": {
+  "4860": {
+   "tags": [
+    {
+     "id": "poison_mp",
+     "param": "Terre, 2 tours"
+    },
+    {
+     "id": "moves",
+     "param": "échange de place, repousse de 3"
+    },
+    {
+     "id": "removes",
+     "param": "Tacle"
+    },
+    {
+     "id": "flees"
+    }
+   ],
+   "detail": "En début de tour, il échange de place avec le personnage non Enraciné le plus proche au contact, sauf s'il l'est ; il y frappe en Feu si l'un est Enraciné ou Pesanteur. Vinriktus : sa cible échange avec un de tes personnages, où qu'il soit."
+  },
+  "4861": {
+   "tags": [
+    {
+     "id": "buffs_allies",
+     "param": "bouclier puis Puissance"
+    },
+    {
+     "id": "moves",
+     "param": "échange de place"
+    },
+    {
+     "id": "steals",
+     "param": "4 PO"
+    }
+   ],
+   "detail": "Baudruche donne à un autre monstre un bouclier de 20 % des PV max du Bozoteur pour 1 tour, puis 100 Puissance au tour suivant. Les deux sont désenvoûtables."
+  },
+  "4862": {
+   "tags": [
+    {
+     "id": "moves",
+     "param": "repousse de 1 case"
+    },
+    {
+     "id": "buffs_allies",
+     "param": "Fuite autour de soi"
+    }
+   ]
+  },
+  "4863": {
+   "tags": [
+    {
+     "id": "buffs_allies",
+     "param": "Puissance, en diagonale"
+    },
+    {
+     "id": "erodes",
+     "param": "20 à 30 % autour de soi"
+    },
+    {
+     "id": "removes",
+     "param": "PO autour de soi"
+    }
+   ],
+   "detail": "Haleine Ardente donne 200 Puissance pour 2 tours à la Pirolienne et aux autres monstres sur ses diagonales, jusqu'à 3 cases. Cette Puissance est désenvoûtable et se cumule sans limite."
+  },
+  "4864": {
+   "tags": [
+    {
+     "id": "removes",
+     "param": "Puissance"
+    }
+   ],
+   "detail": "Chapeau de Roue refrappe sa cible à la fin de ses 2 tours suivants, Ériktion au début. Après Peintures, chaque dommage qu'il subit en début ou en fin de tour lui donne 100 Puissance pour 2 tours, désenvoûtable, sans limite de cumul."
+  },
+  "4865": {
+   "tags": [
+    {
+     "id": "inflicts",
+     "param": "Pesanteur (Jonglerie)"
+    },
+    {
+     "id": "removes",
+     "param": "PA et PM (pièges)"
+    }
+   ],
+   "detail": "Il pose des pièges. Balle Piégée retire 2 PA. Poirier frappe en Terre et retire 2 PM. Jonglerie, une case sur deux jusqu'à 4 cases, retire de l'Esquive PA et PM et met en état Pesanteur."
+  }
+ }
+}

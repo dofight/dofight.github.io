@@ -1,0 +1,108 @@
+{
+ "dungeonId": 138,
+ "dungeon": "Akadémie des Gobs",
+ "guide": "https://www.dofuspourlesnoobs.com/akademie-des-gobs.html",
+ "guideUpdated": "03/07/2023",
+ "roomTags": [
+  {
+   "id": "buffs_allies",
+   "param": "plus forts si gobelins groupés"
+  }
+ ],
+ "status": "draft",
+ "strategy": "Travail d'équipe ! : tout monstre sauf Dagobert utilisant ses PM donne 5 % de dommages finaux (3 tours, 3 cumuls au plus) aux monstres à 1 ou 2 cases de lui. Un monstre taclé n'utilise pas ses PM, donc ne le donne pas.",
+ "monsters": {
+  "6903": {
+   "tags": [
+    {
+     "id": "summons",
+     "param": "Dagobert"
+    },
+    {
+     "id": "no_ap_mp_removal",
+     "param": "esquive PM tant que Dagobert vit"
+    },
+    {
+     "id": "buffs_allies",
+     "param": "2 PM en croix"
+    },
+    {
+     "id": "moves",
+     "param": "attire ses alliés vers sa cible"
+    }
+   ],
+   "detail": "Il invoque Dagobert. Tant que Dagobert est en vie, le Directeur Grunob a un bonus d'esquive PM. Sermon Éducatif donne 2 PM à ses alliés. Ses alliés déclenchent Travail d'équipe ! en utilisant ces PM.",
+   "deductions": [
+    {
+     "text": "Ses alliés déclenchent Travail d'équipe ! en utilisant ces PM.",
+     "status": "à vérifier"
+    },
+    {
+     "text": "Un monstre taclé n'utilise pas ses PM, donc ne le donne pas.",
+     "status": "validé"
+    }
+   ]
+  },
+  "6904": {
+   "tags": [
+    {
+     "id": "steals",
+     "param": "1 PA autour de soi"
+    }
+   ],
+   "detail": "Tant qu'il est en vie, le Directeur Grunob a un bonus d'esquive PM."
+  },
+  "178": {
+   "tags": [
+    {
+     "id": "moves",
+     "param": "pousse de 2 cases, 3 en critique"
+    }
+   ],
+   "detail": "Ses deux sorts peuvent aussi toucher ses alliés. Impact Maladroit les pousse aussi."
+  },
+  "62": {
+   "tags": [
+    {
+     "id": "moves_self",
+     "param": "se téléporte"
+    }
+   ],
+   "detail": "Chaque Gobrochette lui donne 6 % de coups critiques pendant 2 tours, cumulable sans limite."
+  },
+  "6900": {
+   "tags": [
+    {
+     "id": "moves_self",
+     "param": "avance vers sa cible"
+    }
+   ]
+  },
+  "6901": {
+   "tags": [
+    {
+     "id": "buffs_allies",
+     "param": "tacle autour de sa cible"
+    },
+    {
+     "id": "removes",
+     "param": "PO"
+    }
+   ],
+   "detail": "Flatuosité donne du tacle, cumulable, à ses alliés au contact du personnage visé. Tir de Gobaliste touche tout ce qui est sur 3 cases en ligne, la case visée et 2 derrière, ses alliés compris."
+  },
+  "6902": {
+   "tags": [
+    {
+     "id": "buffs_allies",
+     "param": "bouclier autour de soi"
+    }
+   ]
+  }
+ },
+ "bossSummons": {
+  "6903": [
+   6904
+  ]
+ }
+}

@@ -1,0 +1,141 @@
+{
+ "dungeonId": 6,
+ "dungeon": "Antre du Dragon Cochon",
+ "guide": "https://www.dofuspourlesnoobs.com/antre-du-dragon-cochon.html",
+ "guideWarning": "Cette page nécessite une révision qui sera faite dès que possible.",
+ "status": "draft",
+ "strategy": "Étourderie Mortelle du Dragon Cochon : 2 tours où chaque PA utilisé coûte 200 dommages Neutre. Les monstres retirent des PA, le Don Dorgan l'Esquive PA. Le Cochon de Farle empoisonne les PA, le Don Duss Ang soigne.",
+ "monsters": {
+  "113": {
+   "tags": [
+    {
+     "id": "poison_ap",
+     "param": "Neutre, toute l'équipe"
+    },
+    {
+     "id": "one_shot",
+     "param": "PA utilisés, Étourderie Mortelle"
+    },
+    {
+     "id": "removes",
+     "param": "PA au CaC, 14 PM"
+    },
+    {
+     "id": "moves",
+     "param": "repousse de 6 cases au CaC"
+    }
+   ],
+   "detail": "Étourderie Mortelle touche tes personnages sur toute la carte. Pendant 2 tours, chaque personnage subit à la fin de son propre tour des dommages Neutre pour chaque PA qu'il a utilisé. Utiliser le moins de PA possible : chacun coûte des PV.",
+   "deductions": [
+    {
+     "text": "PA utilisés, Étourderie Mortelle",
+     "status": "validé"
+    },
+    {
+     "text": "Utiliser le moins de PA possible : chacun coûte des PV.",
+     "status": "validé"
+    }
+   ]
+  },
+  "3137": {
+   "tags": [
+    {
+     "id": "glyphs",
+     "param": "-4 PA à 4 cases ou plus de lui"
+    },
+    {
+     "id": "moves",
+     "param": "échange de place, repousse"
+    },
+    {
+     "id": "removes",
+     "param": "PA, portée, Résistance Poussée"
+    }
+   ],
+   "detail": "Son aura couvre la carte à partir de 4 cases de lui : un personnage qui y commence son tour perd 4 PA. Avec l'état Gorgouillis, Lourde Coopération, à toute portée, échange sa place avec sa cible et repousse loin de la case visée.",
+   "mechanics": [
+    "gen-6-3137"
+   ],
+   "deductions": [
+    {
+     "text": "Être à 3 cases ou moins de lui au début de ton tour : l'aura ne retire pas de PA à moins de 4 cases.",
+     "status": "à vérifier"
+    }
+   ]
+  },
+  "3304": {
+   "tags": [
+    {
+     "id": "inflicts",
+     "param": "Affaibli"
+    },
+    {
+     "id": "buffs_allies",
+     "param": "PM et portée, désenvoûtable"
+    },
+    {
+     "id": "removes",
+     "param": "2 PM, 2 tours après"
+    }
+   ],
+   "detail": "Flèche Douloureuse vise un personnage ou un autre monstre : 2 tours en état Affaibli, et 2 tours où chaque dommage subi en ajoute du même élément. Exhalation Porcine donne des PM et de la portée aux monstres en cercle de 2 cases."
+  },
+  "600": {
+   "tags": [
+    {
+     "id": "heals",
+     "param": "ses alliés"
+    },
+    {
+     "id": "moves",
+     "param": "attire de 3 cases"
+    },
+    {
+     "id": "steals",
+     "param": "PV au CaC"
+    },
+    {
+     "id": "removes",
+     "param": "Critique au CaC"
+    }
+   ],
+   "detail": "Perfusion soigne les autres monstres en cercle de 3 cases autour de lui, et lui inflige des dommages Neutre. Tire-Bouffon attire de 3 cases (5 en coup critique), en ligne, un personnage ou un autre monstre."
+  },
+  "601": {
+   "tags": [
+    {
+     "id": "removes",
+     "param": "Force, Agi, Int, Cha au CaC"
+    },
+    {
+     "id": "removes",
+     "param": "Esquive PA, en zone"
+    },
+    {
+     "id": "summons",
+     "param": "Cochon de Farle"
+    }
+   ],
+   "detail": "Menotage retire de l'Esquive PA à tes personnages en cercle de 2 cases, pour 4 tours, et se cumule sans limite : les retraits de PA des autres monstres passent mieux. Charge Sanguinaire, au CaC, se cumule aussi sans limite.",
+   "deductions": [
+    {
+     "text": "les retraits de PA des autres monstres passent mieux",
+     "status": "validé"
+    }
+   ]
+  },
+  "603": {
+   "tags": [
+    {
+     "id": "poison_ap",
+     "param": "Feu, 4 tours"
+    },
+    {
+     "id": "removes",
+     "param": "PA"
+    }
+   ],
+   "detail": "Suçotement Porcin retire 3 à 4 PA à un personnage. Pendant 4 tours, à la fin de chacun de ses tours, ce personnage subit des dommages Feu pour chaque PA utilisé. Il se cumule sans limite."
+  }
+ }
+}

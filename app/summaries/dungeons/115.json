@@ -1,0 +1,152 @@
+{
+ "dungeonId": 115,
+ "dungeon": "Repaire du Kharnozor",
+ "guide": "https://www.dofuspourlesnoobs.com/repaire-du-kharnozor.html",
+ "guideUpdated": "17/05/2025",
+ "roomTags": [
+  {
+   "id": "buffs_allies",
+   "param": "en mourant : Résistances"
+  }
+ ],
+ "status": "draft",
+ "strategy": "Quand un Dragoss meurt, le Kharnozor gagne 10 % de dommages finaux et de vitalité, cumulés, et les autres monstres de la résistance dans l'élément du Dragoss. Leurs Offrandes soignent le Kharnozor par personnage touché.",
+ "monsters": {
+  "5819": {
+   "tags": [
+    {
+     "id": "inflicts",
+     "param": "Insoignable et Pesanteur"
+    },
+    {
+     "id": "inflicts",
+     "param": "Assourdi autour de soi"
+    },
+    {
+     "id": "removes",
+     "param": "PA autour de soi"
+    },
+    {
+     "id": "removes",
+     "param": "Puissance"
+    },
+    {
+     "id": "moves",
+     "param": "attire qui le frappe de près"
+    },
+    {
+     "id": "moves",
+     "param": "repousse sa cible de 6 cases"
+    },
+    {
+     "id": "moves_self",
+     "param": "fonce sur sa cible en ligne"
+    },
+    {
+     "id": "no_summon",
+     "param": "plus de dommages et repoussées"
+    }
+   ],
+   "detail": "Frappé par un personnage à 2 cases ou moins de lui, il lui lance Mort sûre : dommages Terre, et ce personnage est attiré de 2 cases vers lui ; Insoignable et Pesanteur (2 tours) s'il a l'état Assourdi. Le frapper de plus loin l'évite.",
+   "mechanics": [
+    "gen-115-5819"
+   ],
+   "deductions": [
+    {
+     "text": "Le frapper de plus loin l'évite.",
+     "status": "validé"
+    },
+    {
+     "text": "Être à plus de 3 cases de lui quand il lance Cri déchirant évite l'état Assourdi, donc l'Insoignable et la Pesanteur de Mort sûre.",
+     "status": "validé"
+    }
+   ]
+  },
+  "5820": {
+   "tags": [
+    {
+     "id": "buffs_allies",
+     "param": "selon l'état copié"
+    },
+    {
+     "id": "state",
+     "param": "copie un autre monstre"
+    },
+    {
+     "id": "moves",
+     "param": "attire, téléporte"
+    }
+   ],
+   "mechanics": [
+    "gen-115-5820"
+   ]
+  },
+  "858": {
+   "tags": [
+    {
+     "id": "glyphs",
+     "param": "anneau à 2 cases, dommages Feu"
+    },
+    {
+     "id": "heals",
+     "param": "Kharnozor, par personnage touché"
+    }
+   ],
+   "detail": "À la fin de son tour, il pose autour de lui un glyphe en anneau à exactement 2 cases, qui inflige des dommages Feu à tes personnages ; le glyphe disparaît au début de son tour suivant."
+  },
+  "878": {
+   "tags": [
+    {
+     "id": "moves",
+     "param": "repousse en zone"
+    },
+    {
+     "id": "steals",
+     "param": "PM"
+    },
+    {
+     "id": "heals",
+     "param": "Kharnozor, par personnage touché"
+    }
+   ]
+  },
+  "879": {
+   "tags": [
+    {
+     "id": "moves",
+     "param": "téléporte par symétrie"
+    },
+    {
+     "id": "buffs_allies",
+     "param": "PM, désenvoûtable"
+    },
+    {
+     "id": "removes",
+     "param": "PO"
+    },
+    {
+     "id": "heals",
+     "param": "Kharnozor, par personnage touché"
+    }
+   ],
+   "detail": "Dragoss Tidkaliss téléporte sa cible par symétrie par rapport à lui et donne 2 PM (1 tour) aux monstres à 2 cases de sa cible ; ce bonus est désenvoûtable."
+  },
+  "905": {
+   "tags": [
+    {
+     "id": "buffs_allies",
+     "param": "PA par personnage touché"
+    },
+    {
+     "id": "moves",
+     "param": "attire"
+    },
+    {
+     "id": "heals",
+     "param": "Kharnozor, par personnage touché"
+    }
+   ],
+   "detail": "Fumerolle : pour chaque personnage touché, lui et les autres monstres à 3 cases ou moins de lui gagnent 1 PA (2 tours), cumulés sans limite. Eauzone attire de 2 cases chaque personnage touché."
+  }
+ }
+}

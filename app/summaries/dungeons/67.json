@@ -1,0 +1,151 @@
+{
+ "dungeonId": 67,
+ "dungeon": "Transporteur de Sylargh",
+ "guide": "https://www.dofuspourlesnoobs.com/transporteur-de-sylargh.html",
+ "guideUpdated": "05/10/2026",
+ "status": "draft",
+ "strategy": "Mérulor et Mécanofoux gagnent des Dommages Poussée, et Mérulor retire des Résistances Poussée à sa cible : ne pas rester contre un obstacle près d'eux. Tous les monstres ont -200 Résistance Poussée.",
+ "monsters": {
+  "3409": {
+   "tags": [
+    {
+     "id": "invulnerable",
+     "param": "sauf si un Zombi meurt à 5-10 PO"
+    },
+    {
+     "id": "revives",
+     "param": "en Zombi, avec 10 % de leurs PV"
+    },
+    {
+     "id": "inflicts",
+     "param": "Pacifiste à 90 % PV ou plus"
+    },
+    {
+     "id": "dispels_you",
+     "param": "en ligne de 3 cases au CaC"
+    },
+    {
+     "id": "buffs_allies",
+     "param": "Dommages et Tacle, le repousse"
+    }
+   ],
+   "detail": "Il est en état Invulnérable tout le combat. Un monstre tué revient en Zombi ; quand ce Zombi meurt à 5 à 10 cases de Sylargh, l'état Invulnérable de Sylargh est retiré 1 tour. Poinçon désenvoûte et retire 100 Fuite (2 tours).",
+   "mechanics": [
+    "gen-67-3409"
+   ],
+   "deductions": [
+    {
+     "text": "Garder sous 90 % de ses PV le personnage qui frappera Sylargh : sinon la mort du Zombi le met en Pacifiste pendant le tour où Sylargh peut être frappé.",
+     "status": "validé"
+    },
+    {
+     "text": "ne pas rester contre un obstacle près d'eux",
+     "status": "à vérifier"
+    }
+   ]
+  },
+  "3404": {
+   "tags": [
+    {
+     "id": "moves_you",
+     "param": "si frappé, téléfrag qui blesse"
+    },
+    {
+     "id": "moves",
+     "param": "te ramène où ton tour a débuté"
+    },
+    {
+     "id": "removes",
+     "param": "PO, se cumule"
+    }
+   ],
+   "detail": "Machine Ception ramène sa cible à la case où elle a commencé son tour, pas avant la fin de son premier tour. Après Arc éclectique, qui le frappe est renvoyé à sa case précédente ; si quelqu'un l'occupe, les deux subissent des dommages Eau.",
+   "deductions": [
+    {
+     "text": "si frappé, téléfrag qui blesse",
+     "status": "validé"
+    }
+   ]
+  },
+  "3405": {
+   "tags": [
+    {
+     "id": "buffs_allies",
+     "param": "500 Dommages si frappé au CaC"
+    },
+    {
+     "id": "moves",
+     "param": "attire de 2 cases"
+    }
+   ],
+   "detail": "Clef en glaise ajoute des dommages Eau égaux à 40 % de ses PV manquants. Clef nergumène : 50 Tacle et Indéplaçable (1 tour) ; frappé au CaC pendant ce tour, il donne 500 Dommages désenvoûtables aux monstres en croix de 2 à 6 cases.",
+   "deductions": [
+    {
+     "text": "500 Dommages si frappé au CaC",
+     "status": "validé"
+    }
+   ]
+  },
+  "3406": {
+   "tags": [
+    {
+     "id": "team_damage",
+     "param": "en ligne, si frappé à distance"
+    },
+    {
+     "id": "erodes",
+     "param": "30 % autour de soi, se cumule"
+    },
+    {
+     "id": "heals",
+     "param": "soi et ses alliés"
+    },
+    {
+     "id": "moves",
+     "param": "repousse de 2 cases"
+    }
+   ],
+   "detail": "Rotaplumes : 200 Soins 2 tours ; frappé à distance dans ce délai, il répercute 100 % des dommages subis sur tous ceux en ligne avec lui et soigne les monstres. Envol de mort soigne un monstre et repousse tes personnages autour de celui-ci.",
+   "deductions": [
+    {
+     "text": "en ligne, si frappé à distance",
+     "status": "validé"
+    }
+   ]
+  },
+  "3407": {
+   "tags": [
+    {
+     "id": "removes",
+     "param": "PA au CaC, se cumule"
+    },
+    {
+     "id": "moves",
+     "param": "repousse tout autour si frappé"
+    }
+   ],
+   "detail": "Dé grippant retire 4 PA (6 en coup critique) au CaC, se cumule. Pétarade (3 à 12 PO) repousse de 1 case. Rotapousse : 200 Dommages Poussée (2 tours) ; frappé pendant ces 2 tours, il repousse de 4 cases tous ceux en croix et en diagonale."
+  },
+  "3408": {
+   "tags": [
+    {
+     "id": "moves",
+     "param": "repousse de 3 cases au CaC"
+    },
+    {
+     "id": "removes",
+     "param": "Résistances Poussée, se cumule"
+    },
+    {
+     "id": "redirects",
+     "param": "à 1 à 2 cases de soi"
+    },
+    {
+     "id": "buffs_allies",
+     "param": "200 Dommages à 1 à 2 cases"
+    }
+   ],
+   "detail": "Dégage limite lui donne 500 Dommages Poussée (3 tours, se cumule, désenvoûtable) et repousse sa cible de 3 cases. Brûlage bête retire 200 Résistances Poussée à sa cible (se cumule). Il prend les dommages des autres monstres à 1 à 2 cases."
+  }
+ }
+}

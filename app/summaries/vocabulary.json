@@ -1,0 +1,313 @@
+{
+  "version": 1,
+  "categories": {
+    "danger": {
+      "label": "Danger",
+      "order": 1
+    },
+    "mechanic": {
+      "label": "Mécanique",
+      "order": 2
+    }
+  },
+  "tags": {
+    "one_shot": {
+      "category": "danger",
+      "label": "One-shot",
+      "labelEn": "One-shot",
+      "param": "condition",
+      "icon": "badges/one_shot.webp"
+    },
+    "invulnerable": {
+      "category": "danger",
+      "label": "Invulnérable",
+      "labelEn": "Invulnerable",
+      "param": "how_to_remove",
+      "icon": "hud/invulnerable.webp"
+    },
+    "big_damage": {
+      "category": "danger",
+      "label": "Gros dégâts",
+      "labelEn": "Heavy damage",
+      "param": "where",
+      "icon": "badges/big_damage.webp"
+    },
+    "area_damage": {
+      "category": "danger",
+      "label": "Tape en zone",
+      "labelEn": "Area damage",
+      "param": "optional",
+      "icon": "badges/area_damage.webp"
+    },
+    "team_damage": {
+      "category": "danger",
+      "label": "Tape toute l'équipe",
+      "labelEn": "Hits the whole team",
+      "param": "optional",
+      "icon": "badges/team_damage.webp"
+    },
+    "reflect": {
+      "category": "danger",
+      "label": "Renvoie les dégâts",
+      "labelEn": "Reflects damage",
+      "param": "optional",
+      "icon": "badges/reflect.webp"
+    },
+    "revives": {
+      "category": "mechanic",
+      "label": "Ressuscite ses alliés",
+      "labelEn": "Revives its allies",
+      "param": "optional",
+      "icon": "badges/revives.webp"
+    },
+    "inflicts": {
+      "category": "mechanic",
+      "label": "Met en état",
+      "labelEn": "Inflicts a state",
+      "param": "what",
+      "icon": "badges/inflicts.webp"
+    },
+    "poison_ap": {
+      "category": "danger",
+      "label": "Poison PA",
+      "labelEn": "AP poison",
+      "param": "element",
+      "icon": "badges/poison_ap.webp"
+    },
+    "poison_mp": {
+      "category": "danger",
+      "label": "Poison PM",
+      "labelEn": "MP poison",
+      "param": "element",
+      "icon": "badges/poison_mp.webp"
+    },
+    "heals": {
+      "category": "mechanic",
+      "label": "Soigne",
+      "labelEn": "Heals",
+      "param": "who",
+      "icon": "badges/heals.webp"
+    },
+    "removes": {
+      "category": "mechanic",
+      "label": "Retire",
+      "labelEn": "Removes",
+      "param": "what",
+      "icon": "badges/removes.webp"
+    },
+    "steals": {
+      "category": "mechanic",
+      "label": "Vole",
+      "labelEn": "Steals",
+      "param": "what",
+      "icon": "badges/steals.webp"
+    },
+    "phase": {
+      "category": "mechanic",
+      "label": "Change de phase",
+      "labelEn": "Changes phase",
+      "param": "when",
+      "icon": "badges/phase.webp"
+    },
+    "summons": {
+      "category": "mechanic",
+      "label": "Invoque",
+      "labelEn": "Summons",
+      "param": "what",
+      "icon": "badges/summons.webp"
+    },
+    "buffs_allies": {
+      "category": "mechanic",
+      "label": "Booste ses alliés",
+      "labelEn": "Buffs its allies",
+      "param": "optional",
+      "icon": "badges/buffs_allies.webp"
+    },
+    "moves": {
+      "category": "mechanic",
+      "label": "Déplace",
+      "labelEn": "Displaces",
+      "param": "how",
+      "icon": "badges/moves.webp"
+    },
+    "moves_self": {
+      "category": "mechanic",
+      "label": "Se déplace",
+      "labelEn": "Moves",
+      "param": "how",
+      "icon": "badges/moves.webp"
+    },
+    "glyphs": {
+      "category": "mechanic",
+      "label": "Pose des glyphes",
+      "labelEn": "Places glyphs",
+      "param": "effect",
+      "icon": "badges/glyphs.webp"
+    },
+    "flees": {
+      "category": "mechanic",
+      "label": "Fuyard",
+      "labelEn": "Flees",
+      "param": "none",
+      "icon": "badges/flees.webp"
+    },
+    "state": {
+      "category": "mechanic",
+      "label": "État",
+      "labelEn": "State",
+      "param": "what",
+      "icon": "badges/state.webp"
+    },
+    "erodes": {
+      "category": "mechanic",
+      "label": "Érode",
+      "labelEn": "Erodes",
+      "param": "optional",
+      "icon": "badges/erodes.webp"
+    },
+    "swaps_on_hit": {
+      "category": "danger",
+      "label": "Échange de place si frappé",
+      "labelEn": "Swaps places when hit",
+      "param": "optional",
+      "icon": "badges/swaps_on_hit.webp"
+    },
+    "moves_you": {
+      "category": "danger",
+      "label": "Te déplace",
+      "labelEn": "Moves you",
+      "param": "how",
+      "icon": "badges/moves.webp"
+    },
+    "no_summon": {
+      "category": "mechanic",
+      "label": "Invocations",
+      "labelEn": "Summons",
+      "param": "optional",
+      "icon": "badges/no_summon.webp"
+    },
+    "ranged_resist": {
+      "category": "mechanic",
+      "label": "Résiste à distance",
+      "labelEn": "Resists ranged damage",
+      "param": "percent",
+      "icon": "badges/ranged_resist.webp"
+    },
+    "melee_resist": {
+      "category": "mechanic",
+      "label": "Résiste au CaC",
+      "labelEn": "Resists melee damage",
+      "param": "optional",
+      "icon": "badges/melee_resist.webp"
+    },
+    "dodges_melee": {
+      "category": "mechanic",
+      "label": "Esquive au CaC",
+      "labelEn": "Dodges melee hits",
+      "param": "optional",
+      "icon": "badges/dodges_melee.webp"
+    },
+    "weapon_immune": {
+      "category": "mechanic",
+      "label": "Immunisé aux armes",
+      "labelEn": "Immune to weapons",
+      "param": "optional",
+      "icon": "badges/weapon_immune.webp"
+    },
+    "no_ap_mp_removal": {
+      "category": "mechanic",
+      "label": "Retrait PA/PM",
+      "labelEn": "AP/MP removal",
+      "param": "optional",
+      "icon": "badges/no_ap_mp_removal.webp"
+    },
+    "hit_to_heal": {
+      "category": "mechanic",
+      "label": "Soigne qui le frappe",
+      "labelEn": "Heals whoever hits it",
+      "param": "optional",
+      "icon": "badges/hit_to_heal.webp"
+    },
+    "invisible": {
+      "category": "mechanic",
+      "label": "Se rend invisible",
+      "labelEn": "Turns invisible",
+      "param": "optional",
+      "icon": "badges/invisible.webp"
+    },
+    "redirects": {
+      "category": "mechanic",
+      "label": "Prend les dégâts de ses alliés",
+      "labelEn": "Takes its allies' damage",
+      "param": "optional",
+      "icon": "badges/redirects.webp"
+    },
+    "dispels_you": {
+      "category": "mechanic",
+      "label": "Désenvoûte",
+      "labelEn": "Dispels you",
+      "param": "optional",
+      "icon": "badges/dispels_you.webp"
+    },
+    "kill_condition": {
+      "category": "mechanic",
+      "label": "Pour le tuer",
+      "labelEn": "To kill it",
+      "param": "what",
+      "icon": "badges/kill_condition.webp"
+    }
+  },
+  "params": {
+    "none": "no parameter",
+    "optional": "free short precision, may be empty",
+    "condition": "when it happens, e.g. « au CaC », « sous 50 % PV », « en critique »",
+    "how_to_remove": "how to remove it, e.g. « tant que Voracle vit »",
+    "where": "« CaC », « distance » or « zone », plus a short precision",
+    "who": "« lui-même », « ses alliés » or both",
+    "what": "a short noun group, e.g. « PA », « PM et PO », « Tiwabbit »",
+    "element": "one or two elements, e.g. « Eau ou Air »",
+    "when": "trigger, e.g. « à 50 % PV », « à 1 PV »",
+    "how": "e.g. « pousse », « attire », « se téléporte », « échange de place »",
+    "effect": "what the glyph does, e.g. « Insoignable 2 tours »"
+  },
+  "limits": {
+    "paramMaxChars": 32,
+    "detailMaxChars": 240,
+    "strategyMaxChars": 220
+  },
+  "stateIcons": {
+    "_note": "a state badge (inflicts, state) whose parameter starts with one of these names (French or official English) shows that state's icon (from the game client)",
+    "Pesanteur": "states/stateImmobilization.webp",
+    "Gravity": "states/stateImmobilization.webp",
+    "Insoignable": "states/stateInsoignable.webp",
+    "Unhealable": "states/stateInsoignable.webp",
+    "Affaibli": "states/stateWeakened.webp",
+    "Weakened": "states/stateWeakened.webp",
+    "Pacifiste": "states/statePacifist.webp",
+    "Pacifist": "states/statePacifist.webp",
+    "Enraciné": "states/stateRooted.webp",
+    "Rooted": "states/stateRooted.webp",
+    "Indéplaçable": "states/stateUnshift.webp",
+    "Unmovable": "states/stateUnshift.webp",
+    "Infecté": "states/stateInfected.webp",
+    "Infected": "states/stateInfected.webp",
+    "Intacleur": "states/stateIntacleur.webp",
+    "Unable to Lock": "states/stateIntacleur.webp",
+    "Cible lunaire": "states/stateNadir.webp",
+    "Lunar Target": "states/stateNadir.webp",
+    "Brave": "states/stateBrave.webp",
+    "Fearless": "states/stateBrave.webp",
+    "Lourd": "states/stateImmovable.webp",
+    "Heavy": "states/stateImmovable.webp",
+    "Inébranlable": "states/stateUnshakeable.webp",
+    "Unshakable": "states/stateUnshakeable.webp",
+    "Invulnérable": "states/stateInvulnerable.webp",
+    "Invulnerable": "states/stateInvulnerable.webp",
+    "Intaclable": "states/stateIntaclable.webp",
+    "Unlockable": "states/stateIntaclable.webp",
+    "Piégé": "states/stateSkull.webp",
+    "Trapped": "states/stateSkull.webp",
+    "Rappel de la mort": "states/stateSkull.webp",
+    "Memento Mori": "states/stateSkull.webp"
+  }
+}

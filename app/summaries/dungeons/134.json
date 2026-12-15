@@ -1,0 +1,175 @@
+{
+ "dungeonId": 134,
+ "dungeon": "Souvenir d'Imagiro",
+ "guide": "https://www.dofuspourlesnoobs.com/souvenir-d-imagiro.html",
+ "guideUpdated": "26/03/2024",
+ "roomTags": [
+  {
+   "id": "state",
+   "param": "Lotus à 10 % PV, tuer son double"
+  }
+ ],
+ "mechanics": [
+  "dimension-waves"
+ ],
+ "status": "draft",
+ "strategy": "Sous 10 % de ses PV, chaque monstre autre que Reine Amirukam prend l'état Invulnérable 4 tours, perd PA et PM et se soigne de 25 % puis 50 % de ses PV max.",
+ "monsters": {
+  "6478": {
+   "tags": [
+    {
+     "id": "invulnerable",
+     "param": "5 tours, à 75, 50 et 25 % PV"
+    },
+    {
+     "id": "phase",
+     "param": "à 75, 50 et 25 % PV"
+    },
+    {
+     "id": "summons",
+     "param": "Roi Imagami, dans ton camp"
+    },
+    {
+     "id": "heals",
+     "param": "soi-même pendant ses paliers"
+    },
+    {
+     "id": "glyphs",
+     "param": "runes sous tous les combattants"
+    },
+    {
+     "id": "inflicts",
+     "param": "Pesanteur/Insoignable/Intacleur"
+    },
+    {
+     "id": "moves",
+     "param": "repousse"
+    }
+   ],
+   "detail": "Brouillard d'encre pose une rune sous chaque combattant. À son tour suivant, les runes éclatent : dommages Terre à tes personnages et soin de 20 % des PV max aux monstres restés dessus ; chaque rune inoccupée invoque une Rupture d'encre.",
+   "mechanics": [
+    "gen-134-6478"
+   ]
+  },
+  "6490": {
+   "tags": [
+    {
+     "id": "buffs_allies",
+     "param": "PA, dommages, bouclier, soin"
+    }
+   ],
+   "detail": "Invoqué dans ton camp à chaque palier de Reine Amirukam : tu le joues à ton tour. Ses dommages Neutre fixes et son érosion touchent la Reine et les Imushin, Imetsu, Imafugo, Imiyama et Imorok. Il meurt à la fin du palier ou avec elle."
+  },
+  "6513": {
+   "tags": [
+    {
+     "id": "buffs_allies",
+     "param": "Puissance à Reine Amirukam"
+    }
+   ],
+   "detail": "Statique. À son invocation, il donne +100 Puissance à Reine Amirukam pendant 2 tours, puis meurt."
+  },
+  "6473": {
+   "tags": [
+    {
+     "id": "erodes",
+     "param": "se cumule 4 fois"
+    },
+    {
+     "id": "moves_self",
+     "param": "recule de 3 cases"
+    }
+   ],
+   "detail": "Encrépulsion inflige des dommages Air au personnage visé à la fin de chaque tour de ce personnage, pendant 3 tours, et Shinlam recule de 3 cases. Ses dommages finaux montent à chaque tour, jusqu'à +60 % pour tout le combat."
+  },
+  "6474": {
+   "tags": [
+    {
+     "id": "buffs_allies",
+     "param": "bouclier et Fuite"
+    },
+    {
+     "id": "glyphs",
+     "param": "dommages Terre"
+    },
+    {
+     "id": "moves",
+     "param": "repousse"
+    },
+    {
+     "id": "removes",
+     "param": "Dommages"
+    }
+   ],
+   "detail": "Gakuya donne un bouclier et de la Fuite à un autre monstre pendant 2 tours ; ces effets sont désenvoûtables. Rokoram se donne un bouclier à chaque tour : 5 % de ses PV max, jusqu'à 20 %."
+  },
+  "6475": {
+   "tags": [
+    {
+     "id": "heals",
+     "param": "ceux qui frappent sa cible"
+    },
+    {
+     "id": "heals",
+     "param": "soi et ses alliés"
+    },
+    {
+     "id": "moves",
+     "param": "repousse"
+    },
+    {
+     "id": "moves_self",
+     "param": "avance vers sa cible"
+    },
+    {
+     "id": "buffs_allies",
+     "param": "soins reçus ×1,2 à ×3"
+    },
+    {
+     "id": "summons",
+     "param": "Kinkutsubram, qui explose"
+    }
+   ],
+   "detail": "Entracte aux papillons : pendant 1 tour, qui frappe le personnage touché se soigne de 20 % des dommages faits. Chant du Grand Cerf : les monstres à 2 cases du personnage touché se soignent de 100 % des dommages qu'il subit."
+  },
+  "6476": {
+   "tags": [
+    {
+     "id": "moves",
+     "param": "repousse, échange de place"
+    },
+    {
+     "id": "glyphs",
+     "param": "piège : Intacleur et dommages"
+    },
+    {
+     "id": "removes",
+     "param": "PO, se cumule sans limite"
+    }
+   ],
+   "detail": "Déclenché, le piège Chôjû Giga pose une aura de 2 cases pendant 2 tours : tes personnages qui y passent subissent des dommages Eau, et l'état Intacleur tant qu'ils y restent."
+  },
+  "6477": {
+   "tags": [
+    {
+     "id": "buffs_allies",
+     "param": "PM, Portée, dommages distance"
+    },
+    {
+     "id": "moves",
+     "param": "repousse"
+    },
+    {
+     "id": "removes",
+     "param": "PM non esquivables"
+    }
+   ]
+  }
+ },
+ "bossSummons": {
+  "6478": [
+   6490,
+   6513
+  ]
+ }
+}
