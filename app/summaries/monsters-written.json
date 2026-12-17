@@ -21,7 +21,7 @@
    "tags": [
     {
      "id": "invulnerable",
-     "param": "repris à chacun de ses tours"
+     "param": "jusqu'à être le dernier en vie"
     },
     {
      "id": "one_shot",
@@ -32,14 +32,14 @@
      "param": "une figure, 1 combat sur 3"
     }
    ],
-   "detail": "Au début de son tour, il prend l'état Invulnérable pour 1 tour. Dès son tour 2, Expulsion tue au contact un personnage ou un autre monstre. Au début du combat, 1 fois sur 3, il invoque une créature parmi cinq. Tes personnages ont +12 PA.",
+   "detail": "Il est Invulnérable jusqu'à être le dernier monstre en vie. Dès son tour 2, Expulsion tue au contact un personnage ou un autre monstre. Au début du combat, 1 fois sur 3, il invoque une créature parmi cinq. Tes personnages ont +12 PA.",
    "guide": "https://www.dofuspourlesnoobs.com/ecaflipus.html"
   },
   "4363": {
    "tags": [
     {
      "id": "invulnerable",
-     "param": "repris à chacun de ses tours"
+     "param": "jusqu'à être le dernier en vie"
     },
     {
      "id": "one_shot",
@@ -50,25 +50,25 @@
      "param": "un chat, 1 combat sur 3"
     }
    ],
-   "detail": "Au début de son tour, il prend l'état Invulnérable pour 1 tour. Dès son tour 2, Expulsion tue au contact un personnage ou un autre monstre. Au début du combat, 1 fois sur 3, il invoque une créature parmi cinq. Tes personnages ont +12 PA.",
+   "detail": "Il est Invulnérable jusqu'à être le dernier monstre en vie. Dès son tour 2, Expulsion tue au contact un personnage ou un autre monstre. Au début du combat, 1 fois sur 3, il invoque une créature parmi cinq. Tes personnages ont +12 PA.",
    "guide": "https://www.dofuspourlesnoobs.com/ecaflipus.html"
   },
   "4364": {
    "tags": [
     {
+     "id": "invulnerable",
+     "param": "jusqu'à être le dernier en vie"
+    },
+    {
      "id": "one_shot",
      "param": "au CaC, dès son tour 2"
     },
     {
-     "id": "invulnerable",
-     "param": "remis à chacun de ses tours"
-    },
-    {
      "id": "summons",
-     "param": "Pupuce, Grath, Gériatique…"
+     "param": "un parasite, 1 combat sur 3"
     }
    ],
-   "detail": "Au début du combat, 1 fois sur 3, il invoque un Pupuce, un Grath, un Gériatique, un Morcac ou un Pikbul, qui ne joue pas au début et est invulnérable. Tes personnages gagnent 12 PA pour tout le combat.",
+   "detail": "Il est Invulnérable jusqu'à être le dernier monstre en vie. Dès son tour 2, Expulsion tue au contact un personnage ou un autre monstre. Au début du combat, 1 fois sur 3, il invoque une créature parmi cinq. Tes personnages ont +12 PA.",
    "guide": "https://www.dofuspourlesnoobs.com/ecaflipus.html"
   },
   "5228": {
@@ -259,15 +259,19 @@
     {
      "id": "removes",
      "param": "PA et PM, toute la carte"
+    },
+    {
+     "id": "kill_condition",
+     "param": "explosion des Esprits de boulet"
     }
    ],
-   "detail": "Il ne se déplace jamais (états Enraciné et Lourd) et n'inflige aucun dommage. De n'importe où, sans ligne de vue, il retire des PA et des PM à sa cible au début du tour suivant de celle-ci."
+   "detail": "Il n'a pas de PM, ne peut être ni déplacé ni porté (états Enraciné et Lourd) et n'inflige aucun dommage. De n'importe où, sans ligne de vue, il retire des PA et des PM à sa cible au début du tour suivant de celle-ci."
   },
   "3370": {
    "tags": [
     {
      "id": "invulnerable",
-     "param": "tout le combat"
+     "param": "sauf 1 tour après Craquelure"
     },
     {
      "id": "poison_mp",
@@ -290,7 +294,10 @@
      "param": "Pesanteur"
     }
    ],
-   "detail": "Celui qui frappe un de tes personnages est soigné de 50 % des dommages infligés, tout le combat. Brume Glaciale, Enchevêtrement Glacial et Érosion Glaciale épargnent un personnage en état Thermolacté."
+   "detail": "Le sort de quête Craquelure lui retire l'état Invulnérable 1 tour : le lancer au contact à chaque tour avec un personnage différent, et le frapper ce tour-là. Celui qui frappe un de tes personnages est soigné de 50 % des dommages.",
+   "mechanics": [
+    "gen-z-01-3370"
+   ]
   },
   "3465": {
    "tags": [
@@ -310,7 +317,17 @@
    "detail": "Bond Appétissant : il se téléporte et attire de 3 cases vers lui tes personnages en croix de 4 cases. Ne pas cwoquew : pendant 2 tours, chaque coup qu'il reçoit au corps à corps inflige des dommages Feu à l'attaquant au tour suivant."
   },
   "3469": {
-   "tags": []
+   "tags": [
+    {
+     "id": "moves",
+     "param": "repousse de 1 case"
+    },
+    {
+     "id": "removes",
+     "param": "Tacle"
+    }
+   ],
+   "detail": "Au corps à corps, Coup à la Wizou retire 20 Tacle au personnage visé pendant 2 tours ; se cumule sans limite."
   },
   "3578": {
    "tags": [
@@ -319,14 +336,14 @@
      "param": "sauf en état Courageux"
     }
    ],
-   "detail": "Ses deux sorts à 1800 dommages Feu se relaient selon Cyclairvoyance. Dès son tour 2, Pression Montante touche n'importe qui sur la carte, sans ligne de vue.",
+   "detail": "Ses deux sorts à 1800 dommages Feu se relaient dans un ordre imprévisible (Cyclairvoyance). Dès son tour 2, Pression Montante touche n'importe qui sur la carte, sans ligne de vue. Ton sort Courage t'en protège : il te met en état Courageux.",
    "mechanics": [
     "gen-z-01-3578"
    ],
    "deductions": [
     {
      "text": "sauf en état Courageux",
-     "status": "à vérifier"
+     "status": "validé"
     }
    ]
   },
@@ -441,7 +458,13 @@
    "detail": "Avec l'état Motivation Sylvestre, donné par une Abrakne, il peut lancer Sève Paralysante : 4 tours de dommages Neutre à la fin du tour de sa cible, selon les PA utilisés. En coup critique, Abraknassion désenvoûte sa cible."
   },
   "4107": {
-   "tags": []
+   "tags": [
+    {
+     "id": "removes",
+     "param": "PA"
+    }
+   ],
+   "detail": "Au corps à corps, Coup de Piléus retire 1 PA à qui il frappe ; se cumule sans limite. Chaque lancer donne aussi à l'Aminite 2 Dommages pendant 5 tours, cumulables."
   },
   "4198": {
    "tags": [
@@ -659,7 +682,7 @@
      "param": "Eau selon les PA utilisés"
     }
    ],
-   "detail": "Elle pond une Krokille fragile par tour. Quand une Krokille est poussée contre une autre, l'état Invulnérable de Draguisla Bonita est désactivé 2 tours ; elle gagne alors 4 PM et 30 % de Dommages finaux.",
+   "detail": "Elle pond deux Krokilles fragiles dès son premier tour, puis une par tour. Quand une Krokille est poussée contre une autre, l'état Invulnérable de Draguisla Bonita est désactivé 2 tours ; elle gagne alors 4 PM et 30 % de Dommages finaux.",
    "mechanics": [
     "gen-z-01-7175"
    ]
@@ -729,7 +752,7 @@
    "deductions": [
     {
      "text": "Rester à moins de 5 cases de lui ou hors de sa ligne de vue : sinon il se téléporte à côté de toi au début de son tour.",
-     "status": "à vérifier"
+     "status": "validé"
     }
    ]
   },
@@ -740,7 +763,10 @@
      "param": "bouclier"
     }
    ],
-   "detail": "Idées noires, au début du combat : il gagne de la Vitalité, de la Puissance et des PM pour tout le combat. Armucus donne un bouclier à un autre monstre, à 2 monstres différents par tour au plus ; désenvoûtable."
+   "detail": "Idées noires lui donne un bonus selon la luminosité de l'étage. Armucus donne un bouclier à un autre monstre, à 2 monstres différents par tour au plus ; désenvoûtable.",
+   "mechanics": [
+    "gen-z-01-8326"
+   ]
   },
   "982": {
    "tags": [
@@ -885,7 +911,10 @@
      "param": "soi et ses alliés"
     }
    ],
-   "detail": "À sa mort, elle tue tous tes personnages sans l'état Sérum ; aucun monstre de ce combat ne le donne. Au début de son propre tour, le personnage visé par Nombre de La Bête inflige 666 dommages à lui-même et aux personnages collés à lui."
+   "detail": "À sa mort, elle tue tous tes personnages sans l'état Sérum : lancer le Sortilège d'Albert Paisse juste avant de la tuer. Au début de son tour, le personnage visé par Nombre de La Bête subit 666 dommages, avec les personnages collés à lui.",
+   "mechanics": [
+    "gen-z-02-2911"
+   ]
   },
   "3144": {
    "tags": [
@@ -1074,7 +1103,7 @@
     },
     {
      "id": "one_shot",
-     "param": "début de tour collé à lui"
+     "param": "sur les cases collées à lui"
     },
     {
      "id": "glyphs",
@@ -1085,11 +1114,14 @@
      "param": "Fioléum"
     }
    ],
-   "detail": "À la fin de son tour, il pose autour de lui, en croix de 1 case, le glyphe Piétinement (1 tour) : il tue qui commence son tour dessus, sauf un personnage invulnérable. Ne pas finir ton tour collé à lui : le glyphe t'y tuerait.",
+   "detail": "À la fin de son tour, il pose en croix de 1 case autour de lui le glyphe Piétinement (1 tour) : il tue qui y entre ou y commence son tour, sauf un personnage invulnérable. Ne pas passer ni rester collé à lui : le glyphe t'y tuerait.",
+   "mechanics": [
+    "gen-z-02-4399"
+   ],
    "deductions": [
     {
-     "text": "Ne pas finir ton tour collé à lui : le glyphe t'y tuerait.",
-     "status": "à vérifier"
+     "text": "Ne pas passer ni rester collé à lui : le glyphe t'y tuerait.",
+     "status": "validé"
     }
    ]
   },
@@ -1272,11 +1304,17 @@
      "param": "PM"
     }
    ],
-   "detail": "Au début du combat, Idées noires lui donne pour tout le combat de la Vitalité, de la Puissance et des PM. Férosignal retire 1 PM non esquivable à tous tes personnages et donne 1 PM à un monstre par personnage."
+   "detail": "Idées noires lui donne un bonus selon la luminosité de l'étage. Férosignal retire 1 PM non esquivable à tous tes personnages et donne 1 PM au monstre le plus proche de chacun d'eux.",
+   "mechanics": [
+    "gen-z-02-8328"
+   ]
   },
   "8365": {
    "tags": [],
-   "detail": "Au début du combat, Idées noires lui donne pour tout le combat de la Vitalité, de la Puissance et des PM."
+   "detail": "Idées noires lui donne un bonus selon la luminosité de l'étage.",
+   "mechanics": [
+    "gen-z-02-8365"
+   ]
   },
   "8332": {
    "tags": [
@@ -1297,15 +1335,9 @@
      "param": "PO"
     }
    ],
-   "detail": "À 80, 60, 40 et 20 % de ses PV, il change de phase (Oursin, Coquillage, Perle ou Poulpe), et Bisque d'élément et de zone. En Oursin, ne pas le frapper : il renvoie 20 % des dommages finaux à qui le frappe. Encornage repousse de 7 cases.",
+   "detail": "Idées noires lui donne un bonus selon la luminosité de l'étage. À 80, 60, 40 et 20 % PV, il change au hasard de phase. En Oursin, il renvoie 20 % des dommages finaux à qui le frappe. Encornage repousse de 7 cases.",
    "mechanics": [
     "gen-z-02-8332"
-   ],
-   "deductions": [
-    {
-     "text": "ne pas le frapper : il renvoie 20 % des dommages finaux à qui le frappe",
-     "status": "à vérifier"
-    }
    ]
   },
   "7889": {
@@ -1331,14 +1363,14 @@
      "param": "attire"
     }
    ],
-   "detail": "Sous 1 % de ses PV, il est soigné de tous ses PV, devient invisible et recule. Au début de son tour, il meurt s'il ne reste aucun autre monstre. Coup de Pression donne un effet au hasard à un autre monstre : un bonus, ou Tour annulé.",
+   "detail": "Les autres monstres ne descendent pas sous 1 % de leurs PV tant qu'il n'est pas passé sous 1 % des siens (au CaC) ; il leur retire alors ce seuil, se soigne de tous ses PV et devient invisible. Il meurt s'il ne reste aucun autre monstre.",
    "mechanics": [
     "gen-z-02-7889"
    ],
    "deductions": [
     {
      "text": "tuer les autres monstres",
-     "status": "à vérifier"
+     "status": "validé"
     }
    ]
   },
@@ -1365,14 +1397,14 @@
      "param": "attire"
     }
    ],
-   "detail": "Sous 1 % de ses PV, il est soigné de tous ses PV, devient invisible et recule. Au début de son tour, il meurt s'il ne reste aucun autre monstre. Coup de Pression donne un effet au hasard à un autre monstre : un bonus, ou Tour annulé.",
+   "detail": "Les autres monstres ne descendent pas sous 1 % de leurs PV tant qu'il n'est pas passé sous 1 % des siens (au CaC) ; il leur retire alors ce seuil, se soigne de tous ses PV et devient invisible. Il meurt s'il ne reste aucun autre monstre.",
    "mechanics": [
     "gen-z-02-7890"
    ],
    "deductions": [
     {
      "text": "tuer les autres monstres",
-     "status": "à vérifier"
+     "status": "validé"
     }
    ]
   },
@@ -1399,14 +1431,14 @@
      "param": "attire"
     }
    ],
-   "detail": "Sous 1 % de ses PV, il est soigné de tous ses PV, devient invisible et recule. Au début de son tour, il meurt s'il ne reste aucun autre monstre. Coup de Pression donne un effet au hasard à un autre monstre : un bonus, ou Tour annulé.",
+   "detail": "Les autres monstres ne descendent pas sous 1 % de leurs PV tant qu'il n'est pas passé sous 1 % des siens (au CaC) ; il leur retire alors ce seuil, se soigne de tous ses PV et devient invisible. Il meurt s'il ne reste aucun autre monstre.",
    "mechanics": [
     "gen-z-02-7891"
    ],
    "deductions": [
     {
      "text": "tuer les autres monstres",
-     "status": "à vérifier"
+     "status": "validé"
     }
    ]
   },
@@ -1433,14 +1465,14 @@
      "param": "attire"
     }
    ],
-   "detail": "Sous 1 % de ses PV, il est soigné de tous ses PV, devient invisible et recule. Au début de son tour, il meurt s'il ne reste aucun autre monstre. Coup de Pression donne un effet au hasard à un autre monstre : un bonus, ou Tour annulé.",
+   "detail": "Les autres monstres ne descendent pas sous 1 % de leurs PV tant qu'il n'est pas passé sous 1 % des siens (au CaC) ; il leur retire alors ce seuil, se soigne de tous ses PV et devient invisible. Il meurt s'il ne reste aucun autre monstre.",
    "mechanics": [
     "gen-z-02-7892"
    ],
    "deductions": [
     {
      "text": "tuer les autres monstres",
-     "status": "à vérifier"
+     "status": "validé"
     }
    ]
   },
@@ -1467,14 +1499,14 @@
      "param": "attire"
     }
    ],
-   "detail": "Sous 1 % de ses PV, il est soigné de tous ses PV, devient invisible et recule. Au début de son tour, il meurt s'il ne reste aucun autre monstre. Coup de Pression donne un effet au hasard à un autre monstre : un bonus, ou Tour annulé.",
+   "detail": "Les autres monstres ne descendent pas sous 1 % de leurs PV tant qu'il n'est pas passé sous 1 % des siens (au CaC) ; il leur retire alors ce seuil, se soigne de tous ses PV et devient invisible. Il meurt s'il ne reste aucun autre monstre.",
    "mechanics": [
     "gen-z-02-7893"
    ],
    "deductions": [
     {
      "text": "tuer les autres monstres",
-     "status": "à vérifier"
+     "status": "validé"
     }
    ]
   },
@@ -1501,14 +1533,14 @@
      "param": "attire"
     }
    ],
-   "detail": "Sous 1 % de ses PV, il est soigné de tous ses PV, devient invisible et recule. Au début de son tour, il meurt s'il ne reste aucun autre monstre. Coup de Pression donne un effet au hasard à un autre monstre : un bonus, ou Tour annulé.",
+   "detail": "Les autres monstres ne descendent pas sous 1 % de leurs PV tant qu'il n'est pas passé sous 1 % des siens (au CaC) ; il leur retire alors ce seuil, se soigne de tous ses PV et devient invisible. Il meurt s'il ne reste aucun autre monstre.",
    "mechanics": [
     "gen-z-02-7894"
    ],
    "deductions": [
     {
      "text": "tuer les autres monstres",
-     "status": "à vérifier"
+     "status": "validé"
     }
    ]
   },
@@ -1527,14 +1559,14 @@
      "param": "Férocité des Protecteurs"
     }
    ],
-   "detail": "Rester à moins de 5 cases de lui ou hors de sa ligne de vue : sinon il se téléporte sur un de tes personnages au début de son tour, le frappe et le met en Pesanteur ; il prend alors l'état Férocité des Protecteurs pour ce tour.",
+   "detail": "Rester à moins de 5 cases de lui ou hors de sa ligne de vue : sinon il se téléporte sur le plus proche de tes personnages. Dans l'énigme du Clos des Protecteurs, attaquer le mauvais protecteur fait perdre le combat et coûte 1 PV au raid.",
    "mechanics": [
     "gen-z-02-8259"
    ],
    "deductions": [
     {
-     "text": "Rester à moins de 5 cases de lui ou hors de sa ligne de vue : sinon il se téléporte sur un de tes personnages.",
-     "status": "à vérifier"
+     "text": "Rester à moins de 5 cases de lui ou hors de sa ligne de vue : sinon il se téléporte sur le plus proche de tes personnages.",
+     "status": "validé"
     }
    ]
   },
@@ -1553,14 +1585,14 @@
      "param": "Férocité des Protecteurs"
     }
    ],
-   "detail": "Rester à moins de 5 cases de lui ou hors de sa ligne de vue : sinon il se téléporte sur un de tes personnages au début de son tour, le frappe et le met en Pesanteur ; il prend alors l'état Férocité des Protecteurs pour ce tour.",
+   "detail": "Rester à moins de 5 cases de lui ou hors de sa ligne de vue : sinon il se téléporte sur le plus proche de tes personnages. Dans l'énigme du Clos des Protecteurs, attaquer le mauvais protecteur fait perdre le combat et coûte 1 PV au raid.",
    "mechanics": [
     "gen-z-02-8260"
    ],
    "deductions": [
     {
-     "text": "Rester à moins de 5 cases de lui ou hors de sa ligne de vue : sinon il se téléporte sur un de tes personnages.",
-     "status": "à vérifier"
+     "text": "Rester à moins de 5 cases de lui ou hors de sa ligne de vue : sinon il se téléporte sur le plus proche de tes personnages.",
+     "status": "validé"
     }
    ]
   },
@@ -1579,14 +1611,14 @@
      "param": "Férocité des Protecteurs"
     }
    ],
-   "detail": "Rester à moins de 5 cases de lui ou hors de sa ligne de vue : sinon il se téléporte sur un de tes personnages au début de son tour, le frappe et le met en Pesanteur ; il prend alors l'état Férocité des Protecteurs pour ce tour.",
+   "detail": "Rester à moins de 5 cases de lui ou hors de sa ligne de vue : sinon il se téléporte sur le plus proche de tes personnages. Dans l'énigme du Clos des Protecteurs, attaquer le mauvais protecteur fait perdre le combat et coûte 1 PV au raid.",
    "mechanics": [
     "gen-z-02-8261"
    ],
    "deductions": [
     {
-     "text": "Rester à moins de 5 cases de lui ou hors de sa ligne de vue : sinon il se téléporte sur un de tes personnages.",
-     "status": "à vérifier"
+     "text": "Rester à moins de 5 cases de lui ou hors de sa ligne de vue : sinon il se téléporte sur le plus proche de tes personnages.",
+     "status": "validé"
     }
    ]
   },
@@ -1605,14 +1637,14 @@
      "param": "Férocité des Protecteurs"
     }
    ],
-   "detail": "Rester à moins de 5 cases de lui ou hors de sa ligne de vue : sinon il se téléporte sur un de tes personnages au début de son tour, le frappe et le met en Pesanteur ; il prend alors l'état Férocité des Protecteurs pour ce tour.",
+   "detail": "Rester à moins de 5 cases de lui ou hors de sa ligne de vue : sinon il se téléporte sur le plus proche de tes personnages. Dans l'énigme du Clos des Protecteurs, attaquer le mauvais protecteur fait perdre le combat et coûte 1 PV au raid.",
    "mechanics": [
     "gen-z-02-8262"
    ],
    "deductions": [
     {
-     "text": "Rester à moins de 5 cases de lui ou hors de sa ligne de vue : sinon il se téléporte sur un de tes personnages.",
-     "status": "à vérifier"
+     "text": "Rester à moins de 5 cases de lui ou hors de sa ligne de vue : sinon il se téléporte sur le plus proche de tes personnages.",
+     "status": "validé"
     }
    ]
   },
@@ -1631,14 +1663,14 @@
      "param": "Férocité des Protecteurs"
     }
    ],
-   "detail": "Rester à moins de 5 cases de lui ou hors de sa ligne de vue : sinon il se téléporte sur un de tes personnages au début de son tour, le frappe et le met en Pesanteur ; il prend alors l'état Férocité des Protecteurs pour ce tour.",
+   "detail": "Rester à moins de 5 cases de lui ou hors de sa ligne de vue : sinon il se téléporte sur le plus proche de tes personnages. Un tour sur deux au plus, il le frappe, le met en Pesanteur et prend l'état Férocité des Protecteurs.",
    "mechanics": [
     "gen-z-02-8286"
    ],
    "deductions": [
     {
-     "text": "Rester à moins de 5 cases de lui ou hors de sa ligne de vue : sinon il se téléporte sur un de tes personnages.",
-     "status": "à vérifier"
+     "text": "Rester à moins de 5 cases de lui ou hors de sa ligne de vue : sinon il se téléporte sur le plus proche de tes personnages.",
+     "status": "validé"
     }
    ]
   },
@@ -1893,7 +1925,7 @@
    "deductions": [
     {
      "text": "Ne jamais lui donner de PA.",
-     "status": "à vérifier"
+     "status": "validé"
     }
    ]
   },
@@ -1908,7 +1940,7 @@
    "deductions": [
     {
      "text": "Ne jamais lui donner de PA.",
-     "status": "à vérifier"
+     "status": "validé"
     }
    ]
   },
@@ -1923,7 +1955,7 @@
    "deductions": [
     {
      "text": "Ne jamais lui donner de PA.",
-     "status": "à vérifier"
+     "status": "validé"
     }
    ]
   },
@@ -1938,7 +1970,7 @@
    "deductions": [
     {
      "text": "Ne jamais lui donner de PA.",
-     "status": "à vérifier"
+     "status": "validé"
     }
    ]
   },
@@ -1953,7 +1985,7 @@
    "deductions": [
     {
      "text": "Ne jamais lui donner de PA.",
-     "status": "à vérifier"
+     "status": "validé"
     }
    ]
   },
@@ -1968,7 +2000,7 @@
    "deductions": [
     {
      "text": "Ne jamais lui donner de PA.",
-     "status": "à vérifier"
+     "status": "validé"
     }
    ]
   },
@@ -2021,7 +2053,7 @@
    "deductions": [
     {
      "text": "Rester hors de sa ligne à 3 cases : sinon il vole 10 PA.",
-     "status": "à vérifier"
+     "status": "validé"
     }
    ]
   },
@@ -2061,7 +2093,7 @@
      "param": "repousse de 4 cases"
     }
    ],
-   "detail": "Controoll : à la fin du tour de sa cible, elle revient à sa case de début de tour ; elle prend l'état Inébranlable, et déplacée elle perd 3 PA, 3 PM et subit des dommages Air. Frappé en Air ou Eau, il se soigne (Absorption, 2 tours)."
+   "detail": "Controoll : sa cible devient Inébranlable et revient à sa case de départ à la fin de son tour ; déplacée de force (pas en marchant), elle perd 3 PA, 3 PM et subit des dommages Air. Frappé en Air ou Eau, il se soigne (Absorption, 2 tours)."
   },
   "2637": {
    "tags": [
@@ -2150,7 +2182,7 @@
    "deductions": [
     {
      "text": "Le tuer avant son 6e tour.",
-     "status": "à vérifier"
+     "status": "validé"
     }
    ]
   },
@@ -2179,18 +2211,21 @@
     },
     {
      "id": "one_shot",
-     "param": "au contact, fin de son tour"
+     "param": "sur les cases collées à lui"
     },
     {
      "id": "summons",
      "param": "Fioléum"
     }
    ],
-   "detail": "Il est en état Invulnérable tout le combat. À la fin de son tour, il pose en croix de 1 case autour de lui un glyphe qui tue tes personnages qui s'y trouvent, puis ceux qui y commencent leur tour. Ne pas rester à côté de lui.",
+   "detail": "Il est en état Invulnérable tout le combat. À la fin de son tour, il pose en croix de 1 case autour de lui un glyphe (1 tour) qui tue tes personnages qui y entrent, le traversent ou y commencent leur tour. Ne pas rester à côté de lui.",
+   "mechanics": [
+    "gen-z-03-4398"
+   ],
    "deductions": [
     {
      "text": "Ne pas rester à côté de lui.",
-     "status": "à vérifier"
+     "status": "validé"
     }
    ]
   },
@@ -2270,7 +2305,7 @@
    "deductions": [
     {
      "text": "coups d'arme",
-     "status": "à vérifier"
+     "status": "validé"
     }
    ]
   },
@@ -2292,7 +2327,7 @@
    "deductions": [
     {
      "text": "coups d'arme",
-     "status": "à vérifier"
+     "status": "validé"
     }
    ]
   },
@@ -2300,28 +2335,34 @@
    "tags": [
     {
      "id": "invulnerable",
-     "param": "à distance, tout le combat"
+     "param": "à distance"
     },
     {
-     "id": "phase",
-     "param": "à 1 % PV"
-    },
-    {
-     "id": "moves",
-     "param": "attire de 4 cases"
-    },
-    {
-     "id": "buffs_allies",
-     "param": "Coup de Pression"
+     "id": "kill_condition",
+     "param": "tuer les autres monstres"
     },
     {
      "id": "heals",
-     "param": "ses alliés"
+     "param": "soi et ses alliés"
+    },
+    {
+     "id": "buffs_allies",
+     "param": "un bonus au hasard"
+    },
+    {
+     "id": "moves",
+     "param": "attire"
     }
    ],
-   "detail": "Coup de Pression donne au hasard à un autre monstre : 40 % de résistances, ou 6 PA, 6 PM et l'état Intaclable, ou 100 % de dommages finaux, ou lui fait passer son tour. Chauffe qui peut attire sa cible de 4 cases.",
+   "detail": "Les autres monstres ne descendent pas sous 1 % de leurs PV tant qu'il n'est pas passé sous 1 % des siens (au CaC) ; il leur retire alors ce seuil, se soigne de tous ses PV et devient invisible. Il meurt s'il ne reste aucun autre monstre.",
    "mechanics": [
     "gen-z-03-7895"
+   ],
+   "deductions": [
+    {
+     "text": "tuer les autres monstres",
+     "status": "à vérifier"
+    }
    ]
   },
   "8255": {
@@ -2336,10 +2377,10 @@
     },
     {
      "id": "moves",
-     "param": "échange de place"
+     "param": "échange, forcé en Férocité"
     }
    ],
-   "detail": "Germination (2 tours) : il gagne 350 Puissance et 30 % de Vitalité, puis subit 30 % de dommages en plus pendant 1 tour. Pistilance échange sa place avec sa cible ; sa portée augmente de 1 à chaque lancer, tout le combat.",
+   "detail": "Germination (2 tours) : il gagne 350 Puissance et 30 % de Vitalité, puis subit 30 % de dommages en plus pendant 1 tour. Dans l'énigme du Clos des Protecteurs, attaquer le mauvais protecteur fait perdre le combat et coûte 1 PV au raid.",
    "mechanics": [
     "gen-z-03-8255"
    ]
@@ -2356,10 +2397,10 @@
     },
     {
      "id": "moves",
-     "param": "échange de place"
+     "param": "échange, forcé en Férocité"
     }
    ],
-   "detail": "Germination (2 tours) : il gagne 350 Puissance et 30 % de Vitalité, puis subit 30 % de dommages en plus pendant 1 tour. Pistilance échange sa place avec sa cible ; sa portée augmente de 1 à chaque lancer, tout le combat.",
+   "detail": "Germination (2 tours) : il gagne 350 Puissance et 30 % de Vitalité, puis subit 30 % de dommages en plus pendant 1 tour. Dans l'énigme du Clos des Protecteurs, attaquer le mauvais protecteur fait perdre le combat et coûte 1 PV au raid.",
    "mechanics": [
     "gen-z-03-8256"
    ]
@@ -2376,10 +2417,10 @@
     },
     {
      "id": "moves",
-     "param": "échange de place"
+     "param": "échange, forcé en Férocité"
     }
    ],
-   "detail": "Germination (2 tours) : il gagne 350 Puissance et 30 % de Vitalité, puis subit 30 % de dommages en plus pendant 1 tour. Pistilance échange sa place avec sa cible ; sa portée augmente de 1 à chaque lancer, tout le combat.",
+   "detail": "Germination (2 tours) : il gagne 350 Puissance et 30 % de Vitalité, puis subit 30 % de dommages en plus pendant 1 tour. Dans l'énigme du Clos des Protecteurs, attaquer le mauvais protecteur fait perdre le combat et coûte 1 PV au raid.",
    "mechanics": [
     "gen-z-03-8257"
    ]
@@ -2396,10 +2437,10 @@
     },
     {
      "id": "moves",
-     "param": "échange de place"
+     "param": "échange, forcé en Férocité"
     }
    ],
-   "detail": "Germination (2 tours) : il gagne 350 Puissance et 30 % de Vitalité, puis subit 30 % de dommages en plus pendant 1 tour. Pistilance échange sa place avec sa cible ; sa portée augmente de 1 à chaque lancer, tout le combat.",
+   "detail": "Germination (2 tours) : il gagne 350 Puissance et 30 % de Vitalité, puis subit 30 % de dommages en plus pendant 1 tour. Dans l'énigme du Clos des Protecteurs, attaquer le mauvais protecteur fait perdre le combat et coûte 1 PV au raid.",
    "mechanics": [
     "gen-z-03-8258"
    ]
@@ -2419,7 +2460,7 @@
      "param": "échange de place"
     }
    ],
-   "detail": "Germination (2 tours) : il gagne 350 Puissance et 30 % de Vitalité, puis subit 30 % de dommages en plus pendant 1 tour. Pistilance échange sa place avec sa cible ; sa portée augmente de 1 à chaque lancer, tout le combat.",
+   "detail": "Germination (2 tours) : il gagne 350 Puissance et 30 % de Vitalité, puis subit 30 % de dommages en plus pendant 1 tour. En Férocité des Protecteurs, l'échange de Pistilance est forcé : Indéplaçable et Pesanteur ne l'empêchent pas.",
    "mechanics": [
     "gen-z-03-8285"
    ]
@@ -2447,7 +2488,7 @@
      "param": "Tacle"
     }
    ],
-   "detail": "Boutonithe attire sa cible de 5 cases et l'érode. Troncage retire du Tacle à tes personnages touchés et lui en donne. Massiflore : 2 tours, un autre monstre gagne 3 % de résistances chaque fois qu'il subit des dommages (10 fois au plus).",
+   "detail": "Massiflore : 2 tours, lui et un monstre gagnent 10 % de Vitalité, et 3 % de résistances à chaque coup subi (10 fois au plus). Dans l'énigme du Clos des Protecteurs, attaquer le mauvais protecteur fait perdre le combat et coûte 1 PV au raid.",
    "mechanics": [
     "gen-z-03-8268"
    ]
@@ -2475,7 +2516,7 @@
      "param": "Tacle"
     }
    ],
-   "detail": "Boutonithe attire sa cible de 5 cases et l'érode. Troncage retire du Tacle à tes personnages touchés et lui en donne. Massiflore : 2 tours, un autre monstre gagne 3 % de résistances chaque fois qu'il subit des dommages (10 fois au plus).",
+   "detail": "Massiflore : 2 tours, lui et un monstre gagnent 10 % de Vitalité, et 3 % de résistances à chaque coup subi (10 fois au plus). Dans l'énigme du Clos des Protecteurs, attaquer le mauvais protecteur fait perdre le combat et coûte 1 PV au raid.",
    "mechanics": [
     "gen-z-03-8269"
    ]
@@ -2503,7 +2544,7 @@
      "param": "Tacle"
     }
    ],
-   "detail": "Boutonithe attire sa cible de 5 cases et l'érode. Troncage retire du Tacle à tes personnages touchés et lui en donne. Massiflore : 2 tours, un autre monstre gagne 3 % de résistances chaque fois qu'il subit des dommages (10 fois au plus).",
+   "detail": "Massiflore : 2 tours, lui et un monstre gagnent 10 % de Vitalité, et 3 % de résistances à chaque coup subi (10 fois au plus). Dans l'énigme du Clos des Protecteurs, attaquer le mauvais protecteur fait perdre le combat et coûte 1 PV au raid.",
    "mechanics": [
     "gen-z-03-8270"
    ]
@@ -2531,7 +2572,7 @@
      "param": "Tacle"
     }
    ],
-   "detail": "Boutonithe attire sa cible de 5 cases et l'érode. Troncage retire du Tacle à tes personnages touchés et lui en donne. Massiflore : 2 tours, un autre monstre gagne 3 % de résistances chaque fois qu'il subit des dommages (10 fois au plus).",
+   "detail": "Massiflore : 2 tours, lui et un monstre gagnent 10 % de Vitalité, et 3 % de résistances à chaque coup subi (10 fois au plus). Dans l'énigme du Clos des Protecteurs, attaquer le mauvais protecteur fait perdre le combat et coûte 1 PV au raid.",
    "mechanics": [
     "gen-z-03-8271"
    ]
@@ -2559,7 +2600,7 @@
      "param": "Tacle"
     }
    ],
-   "detail": "Boutonithe attire sa cible de 5 cases et l'érode. Troncage retire du Tacle à tes personnages touchés et lui en donne. Massiflore : 2 tours, un autre monstre gagne 3 % de résistances chaque fois qu'il subit des dommages (10 fois au plus).",
+   "detail": "Boutonithe attire sa cible de 5 cases et l'érode. Troncage vole du Tacle à tes personnages touchés. Massiflore : 2 tours, lui et un monstre gagnent 10 % de Vitalité, et 3 % de résistances à chaque coup subi (10 fois au plus).",
    "mechanics": [
     "gen-z-03-8287"
    ]
@@ -2571,7 +2612,10 @@
      "param": "attire vers sa cible"
     }
    ],
-   "detail": "Idées noires, au début du combat : il gagne de la Vitalité, de la Puissance et des PM pour tout le combat. Récidif : tous ceux en croix de 4 cases autour de sa cible, tes personnages comme les monstres, sont attirés de 4 cases vers elle."
+   "detail": "Idées noires lui donne un bonus selon la luminosité de l'étage. Récidif : tous ceux en croix de 4 cases autour de sa cible, tes personnages comme les monstres, sont attirés de 4 cases vers elle.",
+   "mechanics": [
+    "gen-z-03-8324"
+   ]
   },
   "8325": {
    "tags": [
@@ -2584,16 +2628,26 @@
      "param": "avance de 5 cases"
     }
    ],
-   "detail": "Idées noires, au début du combat : il gagne de la Vitalité, de la Puissance et des PM pour tout le combat. Branchiche frappe en Feu en ligne droite depuis lui et laisse un glyphe sur la ligne, 2 tours. Absolutte le fait avancer de 5 cases."
+   "detail": "Idées noires lui donne un bonus selon la luminosité de l'étage. Branchiche frappe en Feu en ligne droite depuis lui et y laisse, 2 tours, un glyphe qui frappe en Feu qui y entre ou le traverse. Absolutte le fait avancer de 5 cases.",
+   "mechanics": [
+    "gen-z-03-8325"
+   ]
   },
   "8333": {
    "tags": [
     {
      "id": "summons",
      "param": "Murare"
+    },
+    {
+     "id": "buffs_allies",
+     "param": "bouclier aux Murares"
     }
    ],
-   "detail": "Au début de son tour, elle gagne 100 Puissance par Murare présent. Quand elle subit des dommages, ceux en état Corroside (posé par les Murares) subissent des dommages Feu en vol de vie. Cuirage donne un bouclier aux Murares."
+   "detail": "Idées noires lui donne un bonus selon la luminosité de l'étage. Elle gagne 100 Puissance par Murare à chaque tour. La cible du Corroside d'une Murare subit à chaque dommage des dommages Feu qui soignent la Mureine.",
+   "mechanics": [
+    "gen-z-03-8333"
+   ]
   },
   "182": {
    "tags": [
@@ -2636,7 +2690,7 @@
    "deductions": [
     {
      "text": "ne pas le pousser à ce moment-là, il disparaît",
-     "status": "à vérifier"
+     "status": "validé"
     }
    ]
   },
@@ -2683,7 +2737,7 @@
    "deductions": [
     {
      "text": "ne pas le frapper en Feu à ce moment-là, chaque coup le renforce",
-     "status": "à vérifier"
+     "status": "validé"
     }
    ]
   },
@@ -2702,7 +2756,7 @@
      "param": "30 % autour de soi"
     }
    ],
-   "detail": "Au début du combat, puis à la fin de chacun de ses tours, il gagne un bouclier de 50 % de ses PV max (1 tour), se téléporte deux fois au hasard et crée des illusions. Pettrooll révèle tes personnages invisibles autour de lui."
+   "detail": "Au début du combat et à la fin de ses tours : bouclier de 50 % de ses PV max (1 tour), deux téléportations au hasard et des illusions (des leurres qui ne frappent ni ne bloquent). Pettrooll révèle tes personnages invisibles autour de lui."
   },
   "4575": {
    "tags": [
@@ -2747,7 +2801,7 @@
    "tags": [
     {
      "id": "invisible",
-     "param": "si frappé, sauf en Neutre"
+     "param": "si frappé dans les 4 éléments"
     },
     {
      "id": "buffs_allies",
@@ -2758,13 +2812,13 @@
      "param": "soi-même"
     }
    ],
-   "detail": "Quand il subit des dommages Eau, Feu, Air ou Terre, il prend l'état de cet élément et l'état Invisible. Au début de son tour suivant, il perd l'état de l'élément et devient invisible 2 tours (désenvoûtable). Ovation se cumule sans limite."
+   "detail": "Chaque élément qui le frappe (Eau, Feu, Air, Terre) lui donne son état. Avec les quatre, il prend l'état Invisible et, au début de son tour, perd les quatre et devient invisible 2 tours (désenvoûtable). Ovation se cumule sans limite."
   },
   "5732": {
    "tags": [
     {
      "id": "invisible",
-     "param": "si frappé, sauf en Neutre"
+     "param": "si frappé dans les 4 éléments"
     },
     {
      "id": "buffs_allies",
@@ -2775,13 +2829,13 @@
      "param": "soi-même"
     }
    ],
-   "detail": "Quand il subit des dommages Eau, Feu, Air ou Terre, il prend l'état de cet élément et l'état Invisible. Au début de son tour suivant, il perd l'état de l'élément et devient invisible 2 tours (désenvoûtable). Ovation se cumule sans limite."
+   "detail": "Chaque élément qui le frappe (Eau, Feu, Air, Terre) lui donne son état. Avec les quatre, il prend l'état Invisible et, au début de son tour, perd les quatre et devient invisible 2 tours (désenvoûtable). Ovation se cumule sans limite."
   },
   "5733": {
    "tags": [
     {
      "id": "invisible",
-     "param": "si frappé, sauf en Neutre"
+     "param": "si frappé dans les 4 éléments"
     },
     {
      "id": "buffs_allies",
@@ -2792,13 +2846,13 @@
      "param": "soi-même"
     }
    ],
-   "detail": "Quand il subit des dommages Eau, Feu, Air ou Terre, il prend l'état de cet élément et l'état Invisible. Au début de son tour suivant, il perd l'état de l'élément et devient invisible 2 tours (désenvoûtable). Ovation se cumule sans limite."
+   "detail": "Chaque élément qui le frappe (Eau, Feu, Air, Terre) lui donne son état. Avec les quatre, il prend l'état Invisible et, au début de son tour, perd les quatre et devient invisible 2 tours (désenvoûtable). Ovation se cumule sans limite."
   },
   "5734": {
    "tags": [
     {
      "id": "invisible",
-     "param": "si frappé, sauf en Neutre"
+     "param": "si frappé dans les 4 éléments"
     },
     {
      "id": "buffs_allies",
@@ -2809,13 +2863,13 @@
      "param": "soi-même"
     }
    ],
-   "detail": "Quand il subit des dommages Eau, Feu, Air ou Terre, il prend l'état de cet élément et l'état Invisible. Au début de son tour suivant, il perd l'état de l'élément et devient invisible 2 tours (désenvoûtable). Ovation se cumule sans limite."
+   "detail": "Chaque élément qui le frappe (Eau, Feu, Air, Terre) lui donne son état. Avec les quatre, il prend l'état Invisible et, au début de son tour, perd les quatre et devient invisible 2 tours (désenvoûtable). Ovation se cumule sans limite."
   },
   "5735": {
    "tags": [
     {
      "id": "invisible",
-     "param": "si frappé, sauf en Neutre"
+     "param": "si frappé dans les 4 éléments"
     },
     {
      "id": "buffs_allies",
@@ -2826,13 +2880,13 @@
      "param": "soi-même"
     }
    ],
-   "detail": "Quand il subit des dommages Eau, Feu, Air ou Terre, il prend l'état de cet élément et l'état Invisible. Au début de son tour suivant, il perd l'état de l'élément et devient invisible 2 tours (désenvoûtable). Ovation se cumule sans limite."
+   "detail": "Chaque élément qui le frappe (Eau, Feu, Air, Terre) lui donne son état. Avec les quatre, il prend l'état Invisible et, au début de son tour, perd les quatre et devient invisible 2 tours (désenvoûtable). Ovation se cumule sans limite."
   },
   "5736": {
    "tags": [
     {
      "id": "invisible",
-     "param": "si frappé, sauf en Neutre"
+     "param": "si frappé dans les 4 éléments"
     },
     {
      "id": "buffs_allies",
@@ -2843,13 +2897,13 @@
      "param": "soi-même"
     }
    ],
-   "detail": "Quand il subit des dommages Eau, Feu, Air ou Terre, il prend l'état de cet élément et l'état Invisible. Au début de son tour suivant, il perd l'état de l'élément et devient invisible 2 tours (désenvoûtable). Ovation se cumule sans limite."
+   "detail": "Chaque élément qui le frappe (Eau, Feu, Air, Terre) lui donne son état. Avec les quatre, il prend l'état Invisible et, au début de son tour, perd les quatre et devient invisible 2 tours (désenvoûtable). Ovation se cumule sans limite."
   },
   "5737": {
    "tags": [
     {
      "id": "invisible",
-     "param": "si frappé, sauf en Neutre"
+     "param": "si frappé dans les 4 éléments"
     },
     {
      "id": "buffs_allies",
@@ -2860,13 +2914,13 @@
      "param": "soi-même"
     }
    ],
-   "detail": "Quand il subit des dommages Eau, Feu, Air ou Terre, il prend l'état de cet élément et l'état Invisible. Au début de son tour suivant, il perd l'état de l'élément et devient invisible 2 tours (désenvoûtable). Ovation se cumule sans limite."
+   "detail": "Chaque élément qui le frappe (Eau, Feu, Air, Terre) lui donne son état. Avec les quatre, il prend l'état Invisible et, au début de son tour, perd les quatre et devient invisible 2 tours (désenvoûtable). Ovation se cumule sans limite."
   },
   "5738": {
    "tags": [
     {
      "id": "invisible",
-     "param": "si frappé, sauf en Neutre"
+     "param": "si frappé dans les 4 éléments"
     },
     {
      "id": "buffs_allies",
@@ -2877,13 +2931,13 @@
      "param": "soi-même"
     }
    ],
-   "detail": "Quand il subit des dommages Eau, Feu, Air ou Terre, il prend l'état de cet élément et l'état Invisible. Au début de son tour suivant, il perd l'état de l'élément et devient invisible 2 tours (désenvoûtable). Ovation se cumule sans limite."
+   "detail": "Chaque élément qui le frappe (Eau, Feu, Air, Terre) lui donne son état. Avec les quatre, il prend l'état Invisible et, au début de son tour, perd les quatre et devient invisible 2 tours (désenvoûtable). Ovation se cumule sans limite."
   },
   "5739": {
    "tags": [
     {
      "id": "invisible",
-     "param": "si frappé, sauf en Neutre"
+     "param": "si frappé dans les 4 éléments"
     },
     {
      "id": "buffs_allies",
@@ -2894,13 +2948,13 @@
      "param": "soi-même"
     }
    ],
-   "detail": "Quand il subit des dommages Eau, Feu, Air ou Terre, il prend l'état de cet élément et l'état Invisible. Au début de son tour suivant, il perd l'état de l'élément et devient invisible 2 tours (désenvoûtable). Ovation se cumule sans limite."
+   "detail": "Chaque élément qui le frappe (Eau, Feu, Air, Terre) lui donne son état. Avec les quatre, il prend l'état Invisible et, au début de son tour, perd les quatre et devient invisible 2 tours (désenvoûtable). Ovation se cumule sans limite."
   },
   "5740": {
    "tags": [
     {
      "id": "invisible",
-     "param": "si frappé, sauf en Neutre"
+     "param": "si frappé dans les 4 éléments"
     },
     {
      "id": "buffs_allies",
@@ -2911,13 +2965,13 @@
      "param": "soi-même"
     }
    ],
-   "detail": "Quand il subit des dommages Eau, Feu, Air ou Terre, il prend l'état de cet élément et l'état Invisible. Au début de son tour suivant, il perd l'état de l'élément et devient invisible 2 tours (désenvoûtable). Ovation se cumule sans limite."
+   "detail": "Chaque élément qui le frappe (Eau, Feu, Air, Terre) lui donne son état. Avec les quatre, il prend l'état Invisible et, au début de son tour, perd les quatre et devient invisible 2 tours (désenvoûtable). Ovation se cumule sans limite."
   },
   "5741": {
    "tags": [
     {
      "id": "invisible",
-     "param": "si frappé, sauf en Neutre"
+     "param": "si frappé dans les 4 éléments"
     },
     {
      "id": "buffs_allies",
@@ -2928,13 +2982,13 @@
      "param": "soi-même"
     }
    ],
-   "detail": "Quand il subit des dommages Eau, Feu, Air ou Terre, il prend l'état de cet élément et l'état Invisible. Au début de son tour suivant, il perd l'état de l'élément et devient invisible 2 tours (désenvoûtable). Ovation se cumule sans limite."
+   "detail": "Chaque élément qui le frappe (Eau, Feu, Air, Terre) lui donne son état. Avec les quatre, il prend l'état Invisible et, au début de son tour, perd les quatre et devient invisible 2 tours (désenvoûtable). Ovation se cumule sans limite."
   },
   "5742": {
    "tags": [
     {
      "id": "invisible",
-     "param": "si frappé, sauf en Neutre"
+     "param": "si frappé dans les 4 éléments"
     },
     {
      "id": "buffs_allies",
@@ -2945,13 +2999,13 @@
      "param": "soi-même"
     }
    ],
-   "detail": "Quand il subit des dommages Eau, Feu, Air ou Terre, il prend l'état de cet élément et l'état Invisible. Au début de son tour suivant, il perd l'état de l'élément et devient invisible 2 tours (désenvoûtable). Ovation se cumule sans limite."
+   "detail": "Chaque élément qui le frappe (Eau, Feu, Air, Terre) lui donne son état. Avec les quatre, il prend l'état Invisible et, au début de son tour, perd les quatre et devient invisible 2 tours (désenvoûtable). Ovation se cumule sans limite."
   },
   "5743": {
    "tags": [
     {
      "id": "invisible",
-     "param": "si frappé, sauf en Neutre"
+     "param": "si frappé dans les 4 éléments"
     },
     {
      "id": "buffs_allies",
@@ -2962,13 +3016,13 @@
      "param": "soi-même"
     }
    ],
-   "detail": "Quand il subit des dommages Eau, Feu, Air ou Terre, il prend l'état de cet élément et l'état Invisible. Au début de son tour suivant, il perd l'état de l'élément et devient invisible 2 tours (désenvoûtable). Ovation se cumule sans limite."
+   "detail": "Chaque élément qui le frappe (Eau, Feu, Air, Terre) lui donne son état. Avec les quatre, il prend l'état Invisible et, au début de son tour, perd les quatre et devient invisible 2 tours (désenvoûtable). Ovation se cumule sans limite."
   },
   "5744": {
    "tags": [
     {
      "id": "invisible",
-     "param": "si frappé, sauf en Neutre"
+     "param": "si frappé dans les 4 éléments"
     },
     {
      "id": "buffs_allies",
@@ -2979,13 +3033,13 @@
      "param": "soi-même"
     }
    ],
-   "detail": "Quand il subit des dommages Eau, Feu, Air ou Terre, il prend l'état de cet élément et l'état Invisible. Au début de son tour suivant, il perd l'état de l'élément et devient invisible 2 tours (désenvoûtable). Ovation se cumule sans limite."
+   "detail": "Chaque élément qui le frappe (Eau, Feu, Air, Terre) lui donne son état. Avec les quatre, il prend l'état Invisible et, au début de son tour, perd les quatre et devient invisible 2 tours (désenvoûtable). Ovation se cumule sans limite."
   },
   "5745": {
    "tags": [
     {
      "id": "invisible",
-     "param": "si frappé, sauf en Neutre"
+     "param": "si frappé dans les 4 éléments"
     },
     {
      "id": "buffs_allies",
@@ -2996,13 +3050,13 @@
      "param": "soi-même"
     }
    ],
-   "detail": "Quand il subit des dommages Eau, Feu, Air ou Terre, il prend l'état de cet élément et l'état Invisible. Au début de son tour suivant, il perd l'état de l'élément et devient invisible 2 tours (désenvoûtable). Ovation se cumule sans limite."
+   "detail": "Chaque élément qui le frappe (Eau, Feu, Air, Terre) lui donne son état. Avec les quatre, il prend l'état Invisible et, au début de son tour, perd les quatre et devient invisible 2 tours (désenvoûtable). Ovation se cumule sans limite."
   },
   "5746": {
    "tags": [
     {
      "id": "invisible",
-     "param": "si frappé, sauf en Neutre"
+     "param": "si frappé dans les 4 éléments"
     },
     {
      "id": "buffs_allies",
@@ -3013,13 +3067,13 @@
      "param": "soi-même"
     }
    ],
-   "detail": "Quand il subit des dommages Eau, Feu, Air ou Terre, il prend l'état de cet élément et l'état Invisible. Au début de son tour suivant, il perd l'état de l'élément et devient invisible 2 tours (désenvoûtable). Ovation se cumule sans limite."
+   "detail": "Chaque élément qui le frappe (Eau, Feu, Air, Terre) lui donne son état. Avec les quatre, il prend l'état Invisible et, au début de son tour, perd les quatre et devient invisible 2 tours (désenvoûtable). Ovation se cumule sans limite."
   },
   "5747": {
    "tags": [
     {
      "id": "invisible",
-     "param": "si frappé, sauf en Neutre"
+     "param": "si frappé dans les 4 éléments"
     },
     {
      "id": "buffs_allies",
@@ -3030,13 +3084,13 @@
      "param": "soi-même"
     }
    ],
-   "detail": "Quand il subit des dommages Eau, Feu, Air ou Terre, il prend l'état de cet élément et l'état Invisible. Au début de son tour suivant, il perd l'état de l'élément et devient invisible 2 tours (désenvoûtable). Ovation se cumule sans limite."
+   "detail": "Chaque élément qui le frappe (Eau, Feu, Air, Terre) lui donne son état. Avec les quatre, il prend l'état Invisible et, au début de son tour, perd les quatre et devient invisible 2 tours (désenvoûtable). Ovation se cumule sans limite."
   },
   "5748": {
    "tags": [
     {
      "id": "invisible",
-     "param": "si frappé, sauf en Neutre"
+     "param": "si frappé dans les 4 éléments"
     },
     {
      "id": "buffs_allies",
@@ -3047,13 +3101,13 @@
      "param": "soi-même"
     }
    ],
-   "detail": "Quand il subit des dommages Eau, Feu, Air ou Terre, il prend l'état de cet élément et l'état Invisible. Au début de son tour suivant, il perd l'état de l'élément et devient invisible 2 tours (désenvoûtable). Ovation se cumule sans limite."
+   "detail": "Chaque élément qui le frappe (Eau, Feu, Air, Terre) lui donne son état. Avec les quatre, il prend l'état Invisible et, au début de son tour, perd les quatre et devient invisible 2 tours (désenvoûtable). Ovation se cumule sans limite."
   },
   "5756": {
    "tags": [
     {
      "id": "invisible",
-     "param": "si frappé, sauf en Neutre"
+     "param": "si frappé dans les 4 éléments"
     },
     {
      "id": "buffs_allies",
@@ -3064,13 +3118,13 @@
      "param": "soi-même"
     }
    ],
-   "detail": "Quand il subit des dommages Eau, Feu, Air ou Terre, il prend l'état de cet élément et l'état Invisible. Au début de son tour suivant, il perd l'état de l'élément et devient invisible 2 tours (désenvoûtable). Ovation se cumule sans limite."
+   "detail": "Chaque élément qui le frappe (Eau, Feu, Air, Terre) lui donne son état. Avec les quatre, il prend l'état Invisible et, au début de son tour, perd les quatre et devient invisible 2 tours (désenvoûtable). Ovation se cumule sans limite."
   },
   "5757": {
    "tags": [
     {
      "id": "invisible",
-     "param": "si frappé, sauf en Neutre"
+     "param": "si frappé dans les 4 éléments"
     },
     {
      "id": "buffs_allies",
@@ -3081,13 +3135,13 @@
      "param": "soi-même"
     }
    ],
-   "detail": "Quand il subit des dommages Eau, Feu, Air ou Terre, il prend l'état de cet élément et l'état Invisible. Au début de son tour suivant, il perd l'état de l'élément et devient invisible 2 tours (désenvoûtable). Ovation se cumule sans limite."
+   "detail": "Chaque élément qui le frappe (Eau, Feu, Air, Terre) lui donne son état. Avec les quatre, il prend l'état Invisible et, au début de son tour, perd les quatre et devient invisible 2 tours (désenvoûtable). Ovation se cumule sans limite."
   },
   "5758": {
    "tags": [
     {
      "id": "invisible",
-     "param": "si frappé, sauf en Neutre"
+     "param": "si frappé dans les 4 éléments"
     },
     {
      "id": "buffs_allies",
@@ -3098,13 +3152,13 @@
      "param": "soi-même"
     }
    ],
-   "detail": "Quand il subit des dommages Eau, Feu, Air ou Terre, il prend l'état de cet élément et l'état Invisible. Au début de son tour suivant, il perd l'état de l'élément et devient invisible 2 tours (désenvoûtable). Ovation se cumule sans limite."
+   "detail": "Chaque élément qui le frappe (Eau, Feu, Air, Terre) lui donne son état. Avec les quatre, il prend l'état Invisible et, au début de son tour, perd les quatre et devient invisible 2 tours (désenvoûtable). Ovation se cumule sans limite."
   },
   "5759": {
    "tags": [
     {
      "id": "invisible",
-     "param": "si frappé, sauf en Neutre"
+     "param": "si frappé dans les 4 éléments"
     },
     {
      "id": "buffs_allies",
@@ -3115,7 +3169,7 @@
      "param": "soi-même"
     }
    ],
-   "detail": "Quand il subit des dommages Eau, Feu, Air ou Terre, il prend l'état de cet élément et l'état Invisible. Au début de son tour suivant, il perd l'état de l'élément et devient invisible 2 tours (désenvoûtable). Ovation se cumule sans limite."
+   "detail": "Chaque élément qui le frappe (Eau, Feu, Air, Terre) lui donne son état. Avec les quatre, il prend l'état Invisible et, au début de son tour, perd les quatre et devient invisible 2 tours (désenvoûtable). Ovation se cumule sans limite."
   },
   "8327": {
    "tags": [
@@ -3124,12 +3178,9 @@
      "param": "repousse de 3, en ligne"
     }
    ],
-   "detail": "Au début du combat, Idées noires lui donne pour tout le combat 370 % de Vitalité, 1850 Puissance et 3 PM : ses coups font près de 20 fois leurs dommages de base. Enfourchage repousse de 3 cases tous ceux de la ligne, monstres compris.",
-   "deductions": [
-    {
-     "text": "ses coups font près de 20 fois leurs dommages de base",
-     "status": "à vérifier"
-    }
+   "detail": "Idées noires lui donne un bonus selon la luminosité de l'étage. Enfourchage repousse de 3 cases tous ceux de la ligne, monstres compris.",
+   "mechanics": [
+    "gen-z-04-8327"
    ]
   },
   "2452": {
@@ -3170,13 +3221,9 @@
     {
      "id": "summons",
      "param": "Invocations du rituel"
-    },
-    {
-     "id": "state",
-     "param": "Immunité jusqu'à son tour 31"
     }
    ],
-   "detail": "Exécution des Esprits tue un personnage au contact, 2 fois par tour. Ses glyphes, sur 6 cases fixes, tuent qui s'y trouve. Chaque joueur invoque cinq Globes au début : si le dernier meurt, toute l'équipe meurt.",
+   "detail": "Exécution des Esprits tue un personnage au contact, 2 fois par tour. Ses glyphes, sur 6 cases fixes, tuent qui s'y trouve. Ton personnage invoque cinq Globes au début ; s'ils meurent tous, ton personnage meurt.",
    "mechanics": [
     "gen-z-05-4074"
    ]
@@ -3399,7 +3446,7 @@
     },
     {
      "id": "moves",
-     "param": "téléporte tes personnages"
+     "param": "téléporte l'équipe au début"
     },
     {
      "id": "summons",
@@ -3407,12 +3454,22 @@
     },
     {
      "id": "glyphs",
-     "param": "état Etat Y en fin de tour"
+     "param": "fin de tour dessus : il avance"
     }
    ],
-   "detail": "Au CaC du Dofus Ébène, SO Gr Kill donne à celui-ci l'état Etat 0 stack, qui tue toute l'équipe. Si un Crocoburio lui donne l'état Etat 1-2-3-4 stack, c'est Grougalorasalar qui meurt.",
+   "detail": "Finir son tour sur le glyphe sous soi, ou couvrir un Pilier de sa forme noire, fait avancer Grougalorasalar ; sinon, le Crocoburio avance. Crocoburio au CaC du Dofus : Grougalorasalar meurt ; Grougalorasalar à son CaC : l'équipe meurt.",
    "mechanics": [
     "gen-z-06-5388"
+   ],
+   "deductions": [
+    {
+     "text": "fin de tour dessus : il avance",
+     "status": "validé"
+    },
+    {
+     "text": "Finir son tour sur le glyphe sous soi, ou couvrir un Pilier de sa forme noire, fait avancer Grougalorasalar ; sinon, le Crocoburio avance.",
+     "status": "validé"
+    }
    ]
   },
   "8252": {
@@ -4033,6 +4090,710 @@
     }
    ],
    "detail": "Oblativité : pendant 2 tours, les dommages que subissent les monstres à 2 cases d'elle lui sont redirigés ; c'est désenvoûtable. Reconstitution Cellulaire soigne 15 % des PV max d'elle ou d'un autre monstre."
+  },
+  "5397": {
+   "tags": [
+    {
+     "id": "invulnerable",
+     "param": "tout le combat"
+    },
+    {
+     "id": "kill_condition",
+     "param": "l'épée Crocobur au contact"
+    }
+   ],
+   "detail": "Tant qu'elle vit, Crocoburio est invulnérable. Collée à lui à la fin de son tour, elle le soigne de 25 % de ses PV max, lui rend l'état Force de Crocoburio et +200 Puissance (1 tour), puis meurt."
+  },
+  "5398": {
+   "tags": [
+    {
+     "id": "invulnerable",
+     "param": "tout le combat"
+    },
+    {
+     "id": "kill_condition",
+     "param": "l'épée Crocobur au contact"
+    }
+   ],
+   "detail": "Tant qu'elle vit, Crocoburio est invulnérable. Collée à lui à la fin de son tour, elle le soigne de 25 % de ses PV max, lui rend l'état Puissance de Crocoburio et +200 Puissance (1 tour), puis meurt."
+  },
+  "5399": {
+   "tags": [
+    {
+     "id": "invulnerable",
+     "param": "tout le combat"
+    },
+    {
+     "id": "kill_condition",
+     "param": "l'épée Crocobur au contact"
+    }
+   ],
+   "detail": "Tant que l'Esprit vit, Crocoburio est invulnérable. Collé à lui en fin de tour, l'Esprit lui rend 25 % de ses PV max, l'état Esprit de Crocoburio et +200 Puissance (1 tour), puis meurt. S'il meurt après son premier tour, Crocoburio meurt."
+  },
+  "8266": {
+   "tags": [],
+   "detail": "Il commence allumé (état Light ON). Quand il s'allume, il soigne de 20 % de leurs PV max les monstres à 3 cases ou moins ; s'il s'éteint, il retire 20 % de leurs PV actuels aux personnages à 3 cases ou moins. Il meurt avec Willorque."
+  },
+  "8267": {
+   "tags": [],
+   "detail": "Il commence éteint (état Light OFF). Quand il s'allume, il soigne de 20 % de leurs PV max les monstres à 3 cases ou moins ; s'il s'éteint, il retire 20 % de leurs PV actuels aux personnages à 3 cases ou moins. Il meurt avec Willorque."
+  },
+  "52": {
+   "tags": [
+    {
+     "id": "removes",
+     "param": "PA"
+    }
+   ],
+   "detail": "Petite Toile retire 2 PA à tes personnages en croix de 1 case autour de la case visée ; se cumule sans limite."
+  },
+  "3328": {
+   "tags": [
+    {
+     "id": "heals",
+     "param": "soi et ses alliés"
+    }
+   ],
+   "detail": "Lapino de vie soigne lui ou un autre monstre de 5 % de ses PV max, jusqu'à 2 fois par tour sur la même cible."
+  },
+  "5226": {
+   "tags": [
+    {
+     "id": "removes",
+     "param": "Fuite"
+    }
+   ],
+   "detail": "Au corps à corps, Mandibules Toxiques frappe en vol de vie et retire 5 Fuite au personnage visé pendant 1 tour ; se cumule sans limite."
+  },
+  "2638": {
+   "tags": [
+    {
+     "id": "one_shot",
+     "param": "en coup critique, au CaC"
+    }
+   ],
+   "detail": "Elle ne se déplace pas. Au contact, Décapitation frappe jusqu'à 3 fois par tour, une fois par cible, et tue sa cible sur un coup critique. Flip Flop touche tout le monde dans un carré de 1 case autour d'elle, monstres compris."
+  },
+  "4783": {
+   "tags": [
+    {
+     "id": "steals",
+     "param": "Agilité"
+    }
+   ],
+   "detail": "Béco du Tofu vole 75 Agilité au personnage visé pendant 3 tours ; cumulable 2 fois."
+  },
+  "4786": {
+   "tags": [
+    {
+     "id": "reflect",
+     "param": "sur soi ou un autre monstre"
+    },
+    {
+     "id": "removes",
+     "param": "PA"
+    }
+   ],
+   "detail": "Réplique fait renvoyer des dommages 2 tours à lui ou un autre monstre ; désenvoûtable. Moquerie retire 2 PA ; se cumule sans limite."
+  },
+  "4787": {
+   "tags": [
+    {
+     "id": "moves",
+     "param": "repousse de 5 cases"
+    }
+   ]
+  },
+  "4002": {
+   "tags": []
+  },
+  "653": {
+   "tags": [
+    {
+     "id": "heals",
+     "param": "ses alliés"
+    }
+   ],
+   "detail": "Champsoin soigne les autres monstres dans un cercle de 2 cases autour de la case visée, jusqu'à 3 fois par tour. Champ Hagne frappe au corps à corps en vol de vie."
+  },
+  "4549": {
+   "tags": [
+    {
+     "id": "buffs_allies",
+     "param": "Puissance, PM, soin"
+    }
+   ],
+   "detail": "Bizz donne à un autre monstre 30 Puissance, 1 PM et un soin au début de chacun de ses tours, pendant 2 tours ; désenvoûtable."
+  },
+  "7174": {
+   "tags": [
+    {
+     "id": "no_ap_mp_removal",
+     "param": "+2 PM si retrait de PA"
+    },
+    {
+     "id": "state",
+     "param": "Indéplaçable (Nid douillet)"
+    },
+    {
+     "id": "removes",
+     "param": "PA"
+    }
+   ],
+   "detail": "Nid douillet (6 PA) relance son état Indéplaçable (1 tour) : à 5 PA ou moins, elle devient déplaçable. Poussée contre une autre Krokille, l'état Invulnérable de Draguisla Bonita est désactivé 2 tours et les Krokilles touchées meurent.",
+   "deductions": [
+    {
+     "text": "à 5 PA ou moins, elle devient déplaçable",
+     "status": "validé"
+    }
+   ]
+  },
+  "208": {
+   "tags": [
+    {
+     "id": "removes",
+     "param": "2 PA au CaC"
+    }
+   ],
+   "detail": "Enfeuillage retire 2 PA pour 1 tour à sa cible, un personnage ou un autre monstre ; il peut le lancer 2 fois par tour."
+  },
+  "124": {
+   "tags": []
+  },
+  "379": {
+   "tags": [
+    {
+     "id": "reflect",
+     "param": "soi ou un autre monstre"
+    },
+    {
+     "id": "moves",
+     "param": "repousse de 1 case"
+    }
+   ],
+   "detail": "Renvoi Fantômatique donne 40 Dommages Renvoyés pour 1 tour à lui-même ou à un autre monstre ; c'est désenvoûtable."
+  },
+  "2794": {
+   "tags": [
+    {
+     "id": "reflect",
+     "param": "50 dommages"
+    },
+    {
+     "id": "steals",
+     "param": "Agilité autour de soi"
+    }
+   ],
+   "detail": "Tic Tac la passe en Compte à rebours - 2, puis - 1 au tour suivant ; au tour d'après, Badaboum inflige 250 % de ses PV actuels en Feu à 3 cases autour, puis elle meurt. La frapper avant : Badaboum en sera plus faible.",
+   "deductions": [
+    {
+     "text": "La frapper avant : Badaboum en sera plus faible.",
+     "status": "à vérifier"
+    }
+   ]
+  },
+  "4569": {
+   "tags": [
+    {
+     "id": "invisible",
+     "param": "2 tours"
+    },
+    {
+     "id": "removes",
+     "param": "Résistances"
+    }
+   ],
+   "detail": "Venin : pendant 3 tours, sa cible subit des dommages Air au début de chacun de ses propres tours. Surprise! retire 4 % de résistances pendant 2 tours, cumulable 10 fois."
+  },
+  "4396": {
+   "tags": [
+    {
+     "id": "glyphs",
+     "param": "dommages, croix de 1 case"
+    }
+   ],
+   "detail": "Statique, 2 PV. Il pose une aura qui inflige des dommages Neutre en croix de 1 case, puis meurt au début de son tour 2, 3 ou 4, au hasard."
+  },
+  "4554": {
+   "tags": [
+    {
+     "id": "moves",
+     "param": "repousse de 4 cases"
+    }
+   ],
+   "detail": "Il a 4100 à 4500 PV. En fin de tour, il échange sa place avec le Gliglitch qui l'a invoqué, puis ce Gliglitch meurt."
+  },
+  "4781": {
+   "tags": [
+    {
+     "id": "heals",
+     "param": "son invocateur"
+    }
+   ],
+   "detail": "Quand Découpage Rapide frappe, Idemas est soigné de 100 % des dommages infligés."
+  },
+  "3313": {
+   "tags": [
+    {
+     "id": "moves",
+     "param": "repousse de 1 case"
+    }
+   ]
+  },
+  "3314": {
+   "tags": []
+  },
+  "250": {
+   "tags": [],
+   "detail": "Elle a 40 PM : elle frappe en Eau au corps à corps, puis meurt."
+  },
+  "4778": {
+   "tags": [
+    {
+     "id": "redirects",
+     "param": "monstres à 2 cases, 4 tours"
+    }
+   ],
+   "detail": "Pendant 4 tours, les dommages subis par les autres monstres à 2 cases ou moins de lui à son arrivée lui sont redirigés (désenvoûtable). Il meurt au début de son 5e tour."
+  },
+  "4875": {
+   "tags": [
+    {
+     "id": "inflicts",
+     "param": "Affaibli"
+    }
+   ],
+   "detail": "Hypnose Brûlante : au tour suivant, sa cible subit des dommages Feu égaux à 14 % de ses PV actuels. Morsure Affaiblissante met sa cible dans l'état Affaibli (1 tour)."
+  },
+  "4813": {
+   "tags": [],
+   "detail": "Hypnose Brûlante, dès son 2e tour : sa cible subit des dommages Feu au tour suivant."
+  },
+  "3271": {
+   "tags": []
+  },
+  "5232": {
+   "tags": [],
+   "detail": "Statique, elle meurt au début de son 4e tour."
+  },
+  "8334": {
+   "tags": [
+    {
+     "id": "inflicts",
+     "param": "Corroside"
+    },
+    {
+     "id": "moves",
+     "param": "échange de place"
+    }
+   ],
+   "detail": "Idées noires lui donne un bonus selon la luminosité de l'étage. La cible de son Corroside subit à chaque dommage des dommages Feu qui soignent la Mureine. Sa mort retire les effets de Corroside jusqu'à 2 cases. Elle meurt avec la Mureine.",
+   "mechanics": [
+    "gen-z-03-8334"
+   ]
+  },
+  "3475": {
+   "tags": [],
+   "detail": "Statique : elle ne bouge ni n'agit. Elle arrive avec le glyphe de soin du Wabbit Gm."
+  },
+  "4780": {
+   "tags": [],
+   "detail": "Au début de ses tours 2, 3 et 4, elle gagne à chaque fois +100 % de dommages finaux et +50 % de Vitalité pour tout le combat. Résignation frappe au contact un personnage ou un autre monstre, puis elle meurt."
+  },
+  "115": {
+   "tags": [],
+   "detail": "À sa mort, elle redevient un arbre."
+  },
+  "4069": {
+   "tags": [
+    {
+     "id": "moves_you",
+     "param": "peut pousser dans un glyphe"
+    }
+   ],
+   "detail": "Poussée inflige des dommages Neutre au contact et repousse de 2 cases. Ne pas rester dos à un glyphe de Furye : sa poussée peut t'y envoyer, et ces glyphes tuent qui s'y trouve.",
+   "deductions": [
+    {
+     "text": "Ne pas rester dos à un glyphe de Furye : sa poussée peut t'y envoyer, et ces glyphes tuent qui s'y trouve.",
+     "status": "à vérifier"
+    },
+    {
+     "text": "peut pousser dans un glyphe",
+     "status": "à vérifier"
+    }
+   ]
+  },
+  "4070": {
+   "tags": []
+  },
+  "4071": {
+   "tags": [
+    {
+     "id": "one_shot",
+     "param": "au CaC"
+    }
+   ],
+   "detail": "Percée tue un personnage au contact, une fois par tour."
+  },
+  "4072": {
+   "tags": [
+    {
+     "id": "area_damage",
+     "param": "à 2 cases, à la fin de son tour"
+    }
+   ],
+   "detail": "En état Immunité : Frappe de Cyanog, Ralentissement de Goémus et les dommages d'Affaiblir et d'Explosion de Norie ne la touchent pas. À la fin de son tour, elle inflige des dommages Neutre à elle-même et à tes personnages jusqu'à 2 cases."
+  },
+  "4079": {
+   "tags": [
+    {
+     "id": "one_shot",
+     "param": "si le dernier Globe meurt"
+    }
+   ],
+   "detail": "Statique, dans le camp des joueurs. À sa mort, si un autre Globe vit, ton personnage survit ; si c'était le dernier, ton personnage et ses invocations meurent. Il meurt avec ton personnage, qui l'a invoqué."
+  },
+  "4083": {
+   "tags": [
+    {
+     "id": "one_shot",
+     "param": "si le dernier Globe meurt"
+    }
+   ],
+   "detail": "Statique, dans le camp des joueurs. À sa mort, si un autre Globe vit, ton personnage survit ; si c'était le dernier, ton personnage et ses invocations meurent. Il meurt avec ton personnage, qui l'a invoqué."
+  },
+  "4084": {
+   "tags": [
+    {
+     "id": "one_shot",
+     "param": "si le dernier Globe meurt"
+    }
+   ],
+   "detail": "Statique, dans le camp des joueurs. À sa mort, si un autre Globe vit, ton personnage survit ; si c'était le dernier, ton personnage et ses invocations meurent. Il meurt avec ton personnage, qui l'a invoqué."
+  },
+  "4085": {
+   "tags": [
+    {
+     "id": "one_shot",
+     "param": "si le dernier Globe meurt"
+    }
+   ],
+   "detail": "Statique, dans le camp des joueurs. À sa mort, si un autre Globe vit, ton personnage survit ; si c'était le dernier, ton personnage et ses invocations meurent. Il meurt avec ton personnage, qui l'a invoqué."
+  },
+  "4086": {
+   "tags": [
+    {
+     "id": "one_shot",
+     "param": "si le dernier Globe meurt"
+    }
+   ],
+   "detail": "Statique, dans le camp des joueurs. À sa mort, si un autre Globe vit, ton personnage survit ; si c'était le dernier, ton personnage et ses invocations meurent. Il meurt avec ton personnage, qui l'a invoqué."
+  },
+  "5395": {
+   "tags": [
+    {
+     "id": "steals",
+     "param": "PM"
+    }
+   ],
+   "detail": "3 tours après son arrivée, une autre Âme de Guerrier Crocodaille apparaît à 1 à 3 cases de Crocoburio, et chaque nouvelle Âme fait de même. Croconflit vole 1 PM.",
+   "deductions": [
+    {
+     "text": "et chaque nouvelle Âme fait de même",
+     "status": "à vérifier"
+    }
+   ]
+  },
+  "5472": {
+   "tags": [
+    {
+     "id": "removes",
+     "param": "Résistance Feu en croix de 1"
+    },
+    {
+     "id": "removes",
+     "param": "2 PO à 6 cases ou plus"
+    },
+    {
+     "id": "erodes",
+     "param": "20 %"
+    }
+   ],
+   "detail": "Résiste à 100 % sauf en Feu. Au début de son tour, -40 % de résistance Feu, en cumul, à tout ce qui l'entoure en croix de 1 case, Gronchon et tes personnages compris. Mort, Gronchon peut le réinvoquer."
+  },
+  "5473": {
+   "tags": [
+    {
+     "id": "removes",
+     "param": "Résistance Eau en croix de 1"
+    },
+    {
+     "id": "removes",
+     "param": "2 PM à 6 cases ou moins"
+    }
+   ],
+   "detail": "Résiste à 100 % sauf en Eau. Au début de son tour, -40 % de résistance Eau, en cumul, à tout ce qui l'entoure en croix de 1 case, Gronchon et tes personnages compris. Mort, Gronchon peut le réinvoquer."
+  },
+  "5474": {
+   "tags": [
+    {
+     "id": "removes",
+     "param": "Résistance Air en croix de 1"
+    },
+    {
+     "id": "removes",
+     "param": "2 PA à 6 cases ou plus"
+    },
+    {
+     "id": "moves",
+     "param": "pousse"
+    }
+   ],
+   "detail": "Résiste à 100 % sauf en Air. Au début de son tour, -40 % de résistance Air, en cumul, à tout ce qui l'entoure en croix de 1 case, Gronchon et tes personnages compris. Mort, Gronchon peut le réinvoquer."
+  },
+  "5475": {
+   "tags": [
+    {
+     "id": "removes",
+     "param": "Résistance Terre en croix de 1"
+    },
+    {
+     "id": "removes",
+     "param": "dommages à 6 cases ou moins"
+    }
+   ],
+   "detail": "Résiste à 100 % sauf en Terre. Au début de son tour, -40 % de résistance Terre, en cumul, à tout ce qui l'entoure en croix de 1 case, Gronchon et tes personnages compris. Mort, Gronchon peut le réinvoquer."
+  },
+  "2803": {
+   "tags": [
+    {
+     "id": "buffs_allies",
+     "param": "4 PA aux invocations, cumulable"
+    }
+   ],
+   "detail": "Bénédiction Eolienne donne 4 PA pour 1 tour à une invocation de son camp ; les lancers se cumulent. Protection d'Air réduit de 7 les dommages Air subis par un autre monstre, 2 tours (désenvoûtable)."
+  },
+  "2805": {
+   "tags": [
+    {
+     "id": "redirects",
+     "param": "2 tours, désenvoûtable"
+    }
+   ],
+   "detail": "Bénédiction Hydrolienne : pendant 2 tours, il prend les dommages du monstre visé (désenvoûtable) et gagne de la Vitalité 3 tours. Protection d'Eau réduit de 7 les dommages Eau subis par un autre monstre, 2 tours (désenvoûtable)."
+  },
+  "2807": {
+   "tags": [
+    {
+     "id": "heals",
+     "param": "un autre monstre"
+    }
+   ],
+   "detail": "Bénédiction Pyrolienne soigne en Feu un autre monstre. Protection de Feu réduit de 7 les dommages Feu subis par un autre monstre, 2 tours (désenvoûtable)."
+  },
+  "2809": {
+   "tags": [
+    {
+     "id": "buffs_allies",
+     "param": "Dommages, cumulable"
+    }
+   ],
+   "detail": "Bénédiction Géolienne donne des Dommages pendant 2 tours à un autre monstre (désenvoûtable) ; les lancers se cumulent. Protection de Terre réduit de 7 les dommages Terre subis par un autre monstre, 2 tours (désenvoûtable)."
+  },
+  "2804": {
+   "tags": [
+    {
+     "id": "removes",
+     "param": "3 PM pendant 2 tours"
+    }
+   ],
+   "detail": "Fureur Eolienne retire 3 PM à sa cible au début de chacun des tours de celle-ci, pendant 2 tours (4 PM en coup critique) ; les lancers se cumulent."
+  },
+  "2806": {
+   "tags": [
+    {
+     "id": "removes",
+     "param": "Agi, Chance, Int, Force, Sagesse"
+    }
+   ],
+   "detail": "Fureur Hydrolienne retire de l'Agilité, de la Chance, de l'Intelligence, de la Force et de la Sagesse à sa cible pendant 2 tours ; les lancers se cumulent."
+  },
+  "2808": {
+   "tags": [],
+   "detail": "Fureur Pyrolienne frappe en Feu tes personnages sur une ligne sans limite."
+  },
+  "2810": {
+   "tags": [],
+   "detail": "Fureur Géolienne frappe en Terre tes personnages en cercle de 2 cases autour de la case visée."
+  },
+  "3106": {
+   "tags": [
+    {
+     "id": "one_shot",
+     "param": "à sa mort, croix de 1 case"
+    },
+    {
+     "id": "reflect",
+     "param": "100 dommages par coup"
+    },
+    {
+     "id": "dispels_you",
+     "param": "frappé en Neutre, croix de 1"
+    },
+    {
+     "id": "removes",
+     "param": "Puissance"
+    },
+    {
+     "id": "no_ap_mp_removal",
+     "param": "retrait de PA : +300 Vitalité"
+    },
+    {
+     "id": "heals",
+     "param": "soi-même"
+    },
+    {
+     "id": "summons",
+     "param": "Petit Cadeau animé"
+    }
+   ],
+   "detail": "À sa mort, il tue tes personnages en croix de 1 case autour de lui ; il meurt aussi avec le Minotoboule de Nowel. Il gagne 20 % de résistance 2 tours dans chaque élément qui le frappe et se soigne de 100 PV quand il tacle."
+  },
+  "3133": {
+   "tags": [
+    {
+     "id": "one_shot",
+     "param": "à sa mort, croix de 1 case"
+    },
+    {
+     "id": "reflect",
+     "param": "100 dommages par coup"
+    },
+    {
+     "id": "dispels_you",
+     "param": "frappé en Neutre, croix de 1"
+    },
+    {
+     "id": "no_ap_mp_removal",
+     "param": "retrait de PA : +300 Vitalité"
+    },
+    {
+     "id": "removes",
+     "param": "Puissance"
+    }
+   ],
+   "detail": "Il gagne 20 % de résistance pendant 2 tours dans chaque élément qui le frappe et se soigne de 100 PV quand il tacle. Beco du Cadeau retire 100 Puissance à sa cible."
+  },
+  "4557": {
+   "tags": [
+    {
+     "id": "moves",
+     "param": "repousse de 3, attire de 2"
+    },
+    {
+     "id": "removes",
+     "param": "PM"
+    }
+   ],
+   "detail": "Pousse-moi repousse sa cible de 3 cases, un personnage ou un monstre, et lui retire 1 PM ; à chaque lancer de Pousse-moi, il gagne 20 Dommages Poussée 3 tours, cumulable 10 fois. Chaux Devant lui donne un bouclier de 10 % de ses PV max."
+  },
+  "4558": {
+   "tags": [
+    {
+     "id": "moves",
+     "param": "repousse de 2, attire de 1"
+    },
+    {
+     "id": "removes",
+     "param": "PA, PM et PO en ligne"
+    }
+   ],
+   "detail": "Baril Tournoiement repousse de 2 cases tout le monde en carré de 1 case autour de lui, monstres compris. Micro-onde attire de 1 case les personnages à exactement 3 cases de lui."
+  },
+  "5031": {
+   "tags": [
+    {
+     "id": "kill_condition",
+     "param": "au CaC ; rend Hyrkul vulnérable"
+    }
+   ],
+   "detail": "Statique, indéplaçable, immunisé contre les dommages. Un coup porté depuis une case collée à lui en croix le tue ; à distance ou en diagonale, rien. L'état Invulnérable d'Hyrkul est alors retiré au début du tour suivant."
+  },
+  "5000": {
+   "tags": [
+    {
+     "id": "moves",
+     "param": "attire de 3 qui le frappe"
+    }
+   ],
+   "detail": "Statique, indéplaçable et invulnérable. Frappé, une fois par tour, il attire de 3 cases (forcé) qui le frappe et sa Frappe d'Externam en cours est retirée. Frappe d'Externam : 1000 dommages fixes à tous, 4 cases en ligne dans sa direction."
+  },
+  "5508": {
+   "tags": [],
+   "detail": "Statique, sans sort : Grougalorasalar l'invoque au début du combat sur une case fixe."
+  },
+  "5510": {
+   "tags": [],
+   "detail": "Statique, sans sort : Grougalorasalar l'invoque au début du combat sur une case fixe."
+  },
+  "5512": {
+   "tags": [],
+   "detail": "Statique, sans sort : Grougalorasalar l'invoque au début du combat sur une case fixe."
+  },
+  "5514": {
+   "tags": [],
+   "detail": "Statique, sans sort : Grougalorasalar l'invoque au début du combat sur une case fixe."
+  },
+  "5509": {
+   "tags": [],
+   "detail": "Statique. Selon la case fixe où il se trouve, la relance d'Indécision de tes personnages passe à 63 tours (sort bloqué) ou revient à 0."
+  },
+  "5511": {
+   "tags": [],
+   "detail": "Statique. Selon la case fixe où il se trouve, la relance de Reflet de tes personnages passe à 63 tours (sort bloqué) ou revient à 0."
+  },
+  "5513": {
+   "tags": [],
+   "detail": "Statique. Selon la case fixe où il se trouve, la relance de Rejet de tes personnages passe à 63 tours (sort bloqué) ou revient à 0."
+  },
+  "5515": {
+   "tags": [],
+   "detail": "Statique. Selon la case fixe où il se trouve, la relance d'Attrait de tes personnages passe à 63 tours (sort bloqué) ou revient à 0."
+  },
+  "5519": {
+   "tags": [],
+   "detail": "Il est dans ton camp : chaque personnage en invoque un. Sans PM, il est téléporté d'une case à chaque tour où Grougalorasalar n'avance pas. Au CaC du Dofus Ébène, il fait mourir Grougalorasalar.",
+   "deductions": [
+    {
+     "text": "Sans PM, il est téléporté d'une case à chaque tour où Grougalorasalar n'avance pas.",
+     "status": "validé"
+    }
+   ]
+  },
+  "5637": {
+   "tags": [
+    {
+     "id": "one_shot",
+     "param": "si Grougalorasalar à son CaC"
+    }
+   ],
+   "detail": "Statique. Un Crocoburio à son CaC fait mourir Grougalorasalar ; Grougalorasalar à son CaC tue toute l'équipe."
+  },
+  "5504": {
+   "tags": [],
+   "detail": "Statique. Grougalorasalar les tue et en invoque de nouveaux à chacun de ses tours. Un glyphe noir de la forme autour d'un personnage sur un Pilier fait avancer Grougalorasalar ; un glyphe blanc recharge le sort du Pilier."
+  },
+  "5505": {
+   "tags": [],
+   "detail": "Statique. Grougalorasalar les tue et en invoque de nouveaux à chacun de ses tours. Un glyphe noir de la forme autour d'un personnage sur un Pilier fait avancer Grougalorasalar ; un glyphe blanc recharge le sort du Pilier."
+  },
+  "5506": {
+   "tags": [],
+   "detail": "Statique. Grougalorasalar les tue et en invoque de nouveaux à chacun de ses tours. Un glyphe noir de la forme autour d'un personnage sur un Pilier fait avancer Grougalorasalar ; un glyphe blanc recharge le sort du Pilier."
+  },
+  "5507": {
+   "tags": [],
+   "detail": "Statique. Grougalorasalar les tue et en invoque de nouveaux à chacun de ses tours. Un glyphe noir de la forme autour d'un personnage sur un Pilier fait avancer Grougalorasalar ; un glyphe blanc recharge le sort du Pilier."
   }
  }
 }
