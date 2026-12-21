@@ -3,8 +3,11 @@
   "title": "Tortues du Sphincter Cell",
   "gist": "Le Sphincter Cell a 200 % de résistances partout : ses Tortues les lui retirent, une couleur par élément.",
   "points": [
-   "Rouge : Feu ; jaune : Air ; verte : Terre ; bleue : Eau.",
    "Une Tortue au contact du Cell, avec un personnage à son contact : à son tour, -200 % de résistance dans son élément au Cell et à ce personnage, 2 tours.",
+   "Tortue rouge : Feu",
+   "Tortue jaune : Air",
+   "Tortue verte : Terre",
+   "Tortue bleue : Eau",
    "Sans personnage au contact de la Tortue, rien.",
    "Le Cell bondit : le mettre en Pesanteur et à 0 PM, et la Tortue à 0 PM."
   ],
@@ -15,7 +18,10 @@
   "title": "Tynrils",
   "gist": "Quatre Tynrils, 200 % de résistances sauf dans leur élément ; ils ne frappent qu'au CaC, dans cet élément.",
   "points": [
-   "Perfide : Feu ; Déconcerté : Eau ; Consterné : Air ; Ahuri : Terre.",
+   "Perfide : Feu",
+   "Déconcerté : Eau",
+   "Consterné : Air",
+   "Ahuri : Terre",
    "Chacun met -2000 % de résistance dans son élément au personnage le plus proche : son CaC le tue ensuite.",
    "Deux Tynrils au contact l'un de l'autre se soignent.",
    "À chaque tour, un Tynril échange de place avec un autre.",
@@ -53,32 +59,18 @@
   "guide": "https://www.dofuspourlesnoobs.com/antre-de-crocabulia.html",
   "status": "draft"
  },
- "grozilla-grasmera": {
-  "title": "Tyrannisé et Météoroïde",
-  "gist": "Grozilla met Tyrannisé, Grasmera met Météoroïde : chacun punit l'état que l'autre a mis.",
-  "points": [
-   "Tyrannisation (Grozilla, au CaC) met Tyrannisé ; sur une cible Météoroïde, retire aussi 50 % de ses PV actuels.",
-   "Météore (Grasmera, jusqu'à 4 PO) met Météoroïde ; sur une cible Tyrannisée, retire aussi 50 % de ses PV actuels.",
-   "Gravité (Grozilla) attire de 4 cases ; sur une cible Météoroïde, annule son prochain tour.",
-   "Magnétisme : Grasmera s'attire de 4 cases sur toi ; une cible Tyrannisée passe son prochain tour.",
-   "Niveau 190 seulement : celui qui survit à l'autre OS un personnage par tour : les tuer dans le même tour global.",
-   "Niveau 190 seulement : aux tours 6, 11, 16…, Grozilla doit commencer son tour à 2 PO ou moins de Grasmera, sinon Apocalypse OS toute l'équipe."
-  ],
-  "guide": "https://www.dofuspourlesnoobs.com/grozilla-et-grasmera.html",
-  "status": "draft"
- },
  "seasonal-reaction": {
   "title": "Réaction saisonnière",
-  "gist": "Après 5 attaques subies, chaque monstre déclenche un effet selon la saison. Face à la Déchireuse, l'Autel de la Chasse le rejoue, affaibli, en fin de tour.",
+  "gist": "Au 5e dommage subi, chaque monstre déclenche un effet selon la saison. Face à la Déchireuse, l'Autel de la Chasse le rejoue, affaibli, en fin de tour.",
   "points": [
-   "Naissances : Ébourifauve -1 PO à tous ; Voracle invisible et soigné ; Domptueuse passe ton tour ; Déchireuse attire d'1 case.",
-   "Chasse : Ébourifauve pose un glyphe (50 % des PV actuels) ; Voracle +10 % critique aux monstres ; Domptueuse échange de place ; Déchireuse +200 Puissance.",
-   "Repos : Ébourifauve renvoie le prochain sort ; Voracle repousse de 3 ; Domptueuse téléporte symétriquement ; Déchireuse désenvoûte tout le monde.",
-   "Bonus de saison pour tout le combat : Naissances +1 PM, Chasse +20 % de dommages finaux, Repos +20 % de vitalité.",
-   "Achever un monstre à 4 attaques subies évite son effet."
+   "Naissance : +1 PM ; Ébourifauve -1 PO à tous ; Voracle invisible et soigné ; Domptueuse passe ton tour ; Déchireuse attire d'1 case.",
+   "Chasse : +20 % de dommages finaux ; Ébourifauve pose un glyphe (50 % des PV actuels) ; Voracle +10 % critique aux monstres ; Domptueuse échange de place ; Déchireuse +200 Puissance.",
+   "Repos : +20 % de vitalité ; Ébourifauve renvoie le prochain sort ; Voracle repousse de 3 ; Domptueuse téléporte symétriquement ; Déchireuse désenvoûte tout le monde.",
+   "Achever un monstre à 4 dommages subis évite son effet ; un sort d'un autre monstre compte aussi."
   ],
   "guide": "https://www.dofuspourlesnoobs.com/autel-de-la-dechireuse.html",
-  "status": "draft"
+  "status": "draft",
+  "steps": true
  },
  "kimbo-glyphs": {
   "title": "Glyphes du Disciple",
@@ -101,24 +93,15 @@
    "Finir son tour sur un glyphe blanc soigne entièrement.",
    "Dès le tour 2, chaque monstre (sauf le Chalœil) érode et frappe les personnages qui ont le même Dé que lui : finir sur un autre chiffre.",
    "Gros Yeux (tours 3, 6, 9…) : lui et ses alliés gagnent un bonus selon leur Dé, 1 tour.",
-   "Dé 1 : 200 Esquive PM ; Dé 2 : +5 PO ; Dé 3 : Indéplaçable.",
-   "Dé 4 : +3 PM ; Dé 5 : soin de 20 % des PV ; Dé 6 : +600 Puissance.",
+   "Dé 1 : 200 Esquive PM",
+   "Dé 2 : +5 PO",
+   "Dé 3 : Indéplaçable",
+   "Dé 4 : +3 PM",
+   "Dé 5 : soin de 20 % des PV",
+   "Dé 6 : +600 Puissance",
    "Routourne : chaque monstre du Grand Jeu a un bonus différent à chaque tour, en cycle de 3 tours ; seul le bonus en cours se désenvoûte."
   ],
   "guide": "https://www.dofuspourlesnoobs.com/defi-du-chaloeil.html",
-  "status": "draft"
- },
- "hell-mina-rage": {
-  "title": "Rage d'Hell Mina",
-  "gist": "Hell Mina est Lourde et invulnérable jusqu'à 6 attaques dans les éléments qu'elle impose.",
-  "points": [
-   "À chacun de ses tours, chaque personnage reçoit un élément (état Rage Terre, Eau, Feu ou Air).",
-   "Un sort de cet élément, même lancé dans le vide, ajoute 1 à sa Rage : une fois par personnage et par élément reçu.",
-   "Sans attaque de l'élément reçu : des dégâts dans cet élément, et rien n'est ajouté.",
-   "À 5, plus aucun état n'est affiché : une dernière attaque de l'élément suffit.",
-   "À 6, elle devient vulnérable, avec +3 PM, +40 % de dommages finaux et +50 % de critique : tuer les monstres avant."
-  ],
-  "guide": "https://www.dofuspourlesnoobs.com/tertre-du-long-sommeil.html",
   "status": "draft"
  },
  "demonic-arms": {
@@ -228,7 +211,10 @@
   "title": "Scarafeuilles du Scarabosse Doré",
   "gist": "Le Scarabosse Doré résiste fort partout sauf en Neutre : chaque Scarafeuille tué lui retire 50 % de résistance dans son élément.",
   "points": [
-   "Blanc : Air ; Vert : Terre ; Bleu : Eau ; Rouge : Feu.",
+   "Scarafeuille Blanc : Air",
+   "Scarafeuille Vert : Terre",
+   "Scarafeuille Bleu : Eau",
+   "Scarafeuille Rouge : Feu",
    "Chaque Scarafeuille mort le booste aussi (PM, dommages de poussée, caractéristique de son élément) : n'en tuer que 1 ou 2.",
    "Chacun laisse une Flammèche de son élément qui tape fort autour d'elle : la tuer avant son tour.",
    "Il invoque un Scarafeuille Immature au tour 1 puis tous les 5 tours ; en 2 tours, l'Immature devient un Scarafeuille aléatoire.",
@@ -351,16 +337,16 @@
   "status": "draft"
  },
  "lotus-form": {
-  "title": "Forme Lotus",
-  "gist": "Dans les royaumes d'encre et de papier et leurs donjons, un monstre à 10 % PV passe en Lotus et invoque son double de l'autre royaume.",
+  "title": "Forme lotus",
+  "gist": "Dans les royaumes d'encre et de papier et leurs donjons, un monstre à 10 % PV se change en lotus et invoque son double de l'autre royaume.",
   "points": [
-   "En Lotus, le monstre est Invulnérable et Enraciné, et passe son tour pendant 4 tours.",
-   "Il se soigne de 25 % de ses PV max à son 2e tour de Lotus, puis de 50 % au 3e.",
+   "En lotus, le monstre est Invulnérable et Enraciné, et passe son tour pendant 4 tours.",
+   "Il se soigne de 25 % de ses PV max à son 2e tour en lotus, puis de 50 % au 3e.",
    "Son double apparaît sur la case au-dessus de lui, avec 25 % de PV en moins.",
-   "Tuer le double avant le 4e tour du Lotus : le monstre meurt pour de bon.",
-   "Sinon, le monstre tue lui-même son double et sort du Lotus : il faut le redescendre à 10 % PV.",
+   "Tuer le double avant le 4e tour du lotus : le monstre meurt pour de bon.",
+   "Sinon, le monstre tue lui-même son double et quitte sa forme de lotus : il faut le redescendre à 10 % PV.",
    "Doubles : Imetsu et Tsunam, Imiyama et Mabram, Imorok et Rokoram, Imushin et Shinlam, Imafugo et Fugokam.",
-   "Un monstre en Lotus peut être porté."
+   "Un monstre en lotus peut être porté."
   ],
   "guide": "https://www.dofuspourlesnoobs.com/memoire-d-orukam.html",
   "status": "draft"
@@ -621,13 +607,14 @@
   "gist": "Chaque Bwork Élémental met à tes personnages l'état Bwork de son élément ; sur cet état, le sort de l'élément suivant ajoute un effet à la place.",
   "points": [
    "Chaque Bwork Élémental met l'état Bwork de son élément (Feu, Eau, Air, Terre) pour tout le combat et retire les trois autres.",
-   "Sur un personnage en état Bwork Air, Poussière Temporelle Bwork (Feu) tape plus et ne met pas l'état Bwork Feu.",
-   "Sur un personnage en état Bwork Feu, Épée du Bwork (Terre) met dommages subis x110 % pendant 1 tour, à la place de l'état Bwork Terre.",
-   "Sur un personnage en état Bwork Terre, Larme Bwork (Eau) met les états Insoignable et Pesanteur 1 tour, à la place de l'état Bwork Eau.",
-   "Sur un personnage en état Bwork Eau, Épée Céleste Bwork (Air) retire aussi 20 Tacle et 20 Fuite 1 tour, sans mettre l'état Bwork Air.",
-   "Après un de ces effets, le personnage n'a plus d'état Bwork : le cycle repart au sort suivant."
+   "Après l'un des effets ci-dessous, le personnage n'a plus d'état Bwork : le cycle repart au sort suivant.",
+   "État Bwork Air : Poussière Temporelle Bwork (Feu) frappe plus fort et ne met pas l'état Bwork Feu",
+   "État Bwork Feu : Épée du Bwork (Terre) met dommages subis x110 % pendant 1 tour, à la place de l'état Bwork Terre",
+   "État Bwork Terre : Larme Bwork (Eau) met les états Insoignable et Pesanteur 1 tour, à la place de l'état Bwork Eau",
+   "État Bwork Eau : Épée Céleste Bwork (Air) retire aussi 20 Tacle et 20 Fuite 1 tour, sans mettre l'état Bwork Air"
   ],
-  "status": "draft"
+  "status": "draft",
+  "steps": true
  },
  "gen-59-2968": {
   "title": "Glyphes de Kète",
@@ -636,7 +623,7 @@
    "Au début du tour de chaque joueur (pas des invocations), un Glyphe Daivain et un Glyphe Daidisse sont posés sous ce joueur, pour tout le combat.",
    "Glyphe Daivain : tue qui commence son tour dessus. Glyphe Daidisse : tue qui finit son tour dessus, Sporakne compris.",
    "Les glyphes ne disparaissent pas : les cases mortelles s'ajoutent à chaque tour de joueur.",
-   "Loute attire de 3 cases : un personnage attiré sur un Glyphe Daivain y commence son tour suivant.",
+   "Loute attire de 3 cases : un personnage attiré sur un Glyphe Daivain (tue en début de tour) y commence son tour suivant.",
    "Tant qu'il a l'état Invulnérable, le Korriandre peut invoquer un Sporakne (tous les 3 tours).",
    "Quand un Sporakne qu'il a invoqué meurt sur un Glyphe Daidisse : état Invulnérable du Korriandre retiré, +1 PM et +200 Puissance cumulables (tout le combat).",
    "Sans l'état Invulnérable, il peut se téléporter (Riraule) et n'invoque plus de Sporakne.",
@@ -801,7 +788,7 @@
    "Quand il est poussé, l'état Invulnérable est retiré pour 1 tour et il gagne 4 PM pour 1 tour.",
    "S'il subit des dommages de poussée, il lance Berserkmouth : il désenvoûte et tue les personnages en ligne avec lui.",
    "Berserkmouth donne aussi 100 Dommages pour 1 tour à lui et à tous les autres monstres de la carte.",
-   "Ne pas lui faire heurter un obstacle, un personnage ou un monstre, ni pousser personne contre lui : sinon le choc déclenche Berserkmouth.",
+   "Ne pas lui faire heurter un obstacle, un personnage ou un monstre, ni pousser personne contre lui : sinon le choc déclenche Berserkmouth (tue en ligne).",
    "Il peut invoquer au hasard, au plus une fois tous les 3 tours, un Boufmouth, un Boufmouth de guerre, un Boufmouth légendaire ou un Bouftonmouth.",
    "À chaque Aléamouth, il gagne pour tout le combat un bonus selon le monstre qu'il invoque ; ces bonus se cumulent.",
    "Par Boufmouth : 200 Puissance. Par Boufmouth de guerre : dommages subis x95 %.",
@@ -1000,7 +987,7 @@
  },
  "gen-165-room": {
   "title": "Réaction saisonnière",
-  "gist": "Chaque monstre porte la saison du combat et lance la réaction de cette saison au 5e coup qu'il subit.",
+  "gist": "Chaque monstre porte la saison du combat et lance la réaction de cette saison au 5e dommage qu'il subit.",
   "points": [
    "Le combat a une saison : Naissance, Chasse ou Repos. Chaque monstre prend l'état de cette saison pour tout le combat.",
    "En Naissance, chaque monstre gagne 1 PM ; en Chasse, 20 % de dommages finaux ; en Repos, 20 % de Vitalité.",
@@ -1040,12 +1027,16 @@
    "Brutalyte : +20 % de dommages finaux, dommages subis x120 %, ses attaques frappent aussi tes personnages à 3 cases. Tétanyte : dommages fixes si déplacé.",
    "Gangrainyte : dommages Terre en fin de tour, -200 Soins. Parasityte : dommages Feu en début de tour, à lui et à sa créature liée. Flemingyte : -25 % PV max.",
    "Une infection arrive avec 3 cumuls. Chaque soin reçu en retire un à chacune ; l'état Corruption ne perd un cumul qu'au 3e soin, quand l'infection disparaît.",
-   "Chaque infection ajoute un cumul de l'état Corruption. États 1, 2, 3 : soins reçus x85, x70, x55 %, dommages subis x125, x150, x175 %, Érosion 10, 20, 30 %.",
-   "À Corruption 4, l'état GERMINAL remplace tout : soins reçus x40 %, dommages subis x200 %, Érosion 40 %, et un Germinial apparaît dans ton camp.",
+   "Chaque infection ajoute un cumul de l'état Corruption ; au 4e, l'état GERMINAL remplace tout.",
+   "Corruption 1 : soins reçus x85 %, dommages subis x125 %, Érosion 10 %",
+   "Corruption 2 : soins reçus x70 %, dommages subis x150 %, Érosion 20 %",
+   "Corruption 3 : soins reçus x55 %, dommages subis x175 %, Érosion 30 %",
+   "Corruption 4 (GERMINAL) : soins reçus x40 %, dommages subis x200 %, Érosion 40 %, et un Germinial apparaît dans ton camp",
    "Au début de son premier tour, le premier de tes personnages qui joue invoque le Feu primordial (état Feu primordial invocateur), qui renforce toute ton équipe.",
    "Le Feu primordial est Invulnérable et meurt avec son invocateur. Sa mort tue tous tes personnages et invocations : garder son invocateur en vie."
   ],
-  "status": "draft"
+  "status": "draft",
+  "steps": true
  },
  "gen-136-room": {
   "title": "Ahcos",
@@ -1150,15 +1141,17 @@
    "Tant qu'un personnage a l'état Peau Pourrissante ou GERMINAL, il ne prend aucune maladie : ne retirer la Peau Pourrissante qu'aux personnages qui frappent.",
    "Tout monstre a l'état Kissiphrot Sipique : qui le frappe prend un poison Terre. Soigner un personnage collé à un monstre le retire à ce monstre.",
    "Les maladies viennent des sorts des monstres et de ce que subit le personnage : retrait de PA (Péhatyte), de PO (Péhotyte), de PM (Péhaimyte), tacle (Taclyte).",
-   "Une maladie monte au stade 3 et ajoute un cumul de l'état Corruption. Chaque soin la baisse d'un stade ; au 3e elle disparaît, l'état Corruption perd un cumul.",
-   "Dans les états Corruption 1 à 3 : soins reçus x85, x70, x55 % ; dommages subis x125, x150, x175 % ; érosion 10, 20, 30 %.",
    "Péhatyte, Péhotyte, Péhaimyte, Taclyte : dommages fixes au début du tour du porteur ; -40 Esquive PA, -20 % dommages distance, -30 Esquive PM, -20 Fuite.",
    "Brutalyte : dommages subis x120 %, +20 % dommages finaux ; chaque sort de dommages ou coup d'arme du porteur touche tes personnages en cercle de 3 cases.",
    "Tétanyte : dommages fixes si déplacé ou téléporté. Gangrainyte : fixes en fin de tour, -200 Soins. Parasityte : fixes au porteur seul en début de tour.",
-   "Au 4e cumul de l'état Corruption d'un personnage : maladies retirées, état GERMINAL (soins reçus x40 %, dommages subis x200 %, érosion 40 %), Germinial invoqué.",
-   "Chaque soin retire un cumul de l'état GERMINAL (3 au départ) ; au dernier, tous ses effets sont retirés."
+   "Une maladie monte au stade 3 et ajoute un cumul de l'état Corruption. Chaque soin la baisse d'un stade ; au 3e elle disparaît, l'état Corruption perd un cumul.",
+   "Corruption 1 : soins reçus x85 %, dommages subis x125 %, érosion 10 %",
+   "Corruption 2 : soins reçus x70 %, dommages subis x150 %, érosion 20 %",
+   "Corruption 3 : soins reçus x55 %, dommages subis x175 %, érosion 30 %",
+   "Corruption 4 : maladies retirées, Germinial invoqué, état GERMINAL : soins reçus x40 %, dommages subis x200 %, érosion 40 % ; 3 soins le retirent"
   ],
-  "status": "draft"
+  "status": "draft",
+  "steps": true
  },
  "gen-123-6256": {
   "title": "L'îlot de Nagate",
@@ -1433,7 +1426,7 @@
   "points": [
    "Chaque coup qu'il subit soigne celui qui frappe 2 fois de 100 % des dommages infligés ; ses PV baissent quand même.",
    "Chaque coup le téléporte à sa position précédente. Si une entité s'y trouve (téléfrag), il se soigne de 15 % de ses PV max.",
-   "Case départ : il se téléporte en symétrique, renvoie le personnage visé à sa case de début de combat et lui retire 6 PA (1 tour). Les retraits se cumulent.",
+   "Case départ : il se téléporte de l'autre côté de sa cible, la renvoie à sa case de début de combat et lui retire 6 PA (1 tour). Les retraits se cumulent.",
    "Dansorcellement, 2 fois par tour : il échange sa place avec un personnage, lui retire 4 PM (1 tour) et le met en Pesanteur.",
    "Tourbilaule attire tes personnages vers lui : de 6 cases à 4 cases ou moins, de 3 cases à 5 cases, de 1 case jusqu'à 11 cases.",
    "Enfumage : il se téléporte et retire 100 Puissance (1 tour) à tes personnages à 2 cases ou moins de sa case d'arrivée."
@@ -1532,8 +1525,8 @@
    "Quand sa Syncrise touche une cible, il passe à la forme suivante et l'état Invulnérable lui est retiré ; il le reprend au début d'un de ses tours suivants.",
    "Coniféroce : +30 % dommages finaux ; Syncrise : dommages Terre en croix de 10 cases",
    "Scorbois : +50 % dommages finaux ; Syncrise : dommages Air en croix diagonale de 10 cases",
-   "Dracinaire : +25 % dommages finaux ; Syncrise : attire de 3 cases tous les personnages en ligne de vue",
-   "Troncaille : aucun bonus de dommages finaux ; Syncrise : échange de place avec le personnage le plus proche",
+   "Dracinaire : +25 % dommages finaux ; Syncrise : attire de 3 cases tous les personnages et invocations en ligne de vue",
+   "Troncaille : aucun bonus de dommages finaux ; Syncrise : échange de place avec le personnage ou l'invocation le plus proche",
    "En mode Avancé, chaque Mandragon prend l'état Invulnérable au début de son premier tour.",
    "Un Mandragon qui commence son tour seul et avec l'état Invulnérable invoque un Mandragon de forme au hasard.",
    "Lui retirer PA, PM ou PO pour lui donner la forme d'un autre monstre : il lance alors une Syncrise, et si elle touche, l'état Invulnérable lui est retiré.",
@@ -1567,7 +1560,7 @@
    "Au début de son tour à Nimbos 3, il perd ses états Nimbos et ses bonus cumulés, puis gagne 3 PM et 150 % de dommages finaux pour 2 tours.",
    "Pendant ces 2 tours, chaque fois qu'il est déplacé, il perd 5 % de résistances dans tous les éléments, pour tout le combat (se cumule).",
    "Pendant ces 2 tours, chaque fois qu'il subit des dommages de poussée en étant poussé, il gagne 10 % de résistances dans tous les éléments (se cumule).",
-   "Pendant ces 2 tours, l'état Capture OK l'empêche de gagner un cumul Nimbos.",
+   "Pendant ces 2 tours, il ne gagne pas de cumul Nimbos.",
    "Le déplacer sans dommages de poussée pendant ces 2 tours baisse ses résistances : sous 100 %, il subit des dommages.",
    "Empalement royal retire 10 % de résistances à sa cible pour tout le combat, cumulable, et lui met 40 % d'érosion.",
    "Ninflitration : il se téléporte et retire 4 PM pour 1 tour à tes personnages jusqu'à 1 case autour de sa case d'arrivée.",
@@ -1627,7 +1620,7 @@
    "Exhalation Toxique retire 30 % de résistances dans tous les éléments (2 tours) aux personnages à 3 cases de la case visée, qui est à son contact.",
    "Toxine surprise : si un personnage touché subit des dommages sous 2 tours, ceux des monstres à 3 cases lui sont redirigés 2 tours (désenvoûtable).",
    "Mord Mollet retire 2 PM (3 en coup critique) (1 tour) au CaC pour 1 PA : il peut le lancer sur plusieurs personnages à son contact.",
-   "Soin Diffus vole de la vie. Si sa cible est soignée dans le tour, les monstres au contact de la cible sont soignés de 100 % des dommages subis (?)."
+   "Soin Diffus vole de la vie. Si sa cible est soignée dans le tour, les monstres à son contact sont soignés de 100 % des dommages qu'elle vient de subir."
   ],
   "status": "draft"
  },
@@ -2162,19 +2155,21 @@
   "title": "Scararmure",
   "gist": "Les Scarafeuilles en vie protègent le Scarabosse Doré ; quand l'un d'eux meurt, il perd cette protection mais se renforce.",
   "points": [
-   "Tant que le Scarafeuille Vert, Rouge, Bleu ou Blanc vit, le Scarabosse Doré a l'état Scarafeuille Terre, Feu, Eau ou Air : 100 % de résistance dans cet élément.",
-   "Sa mort retire l'état au Scarabosse Doré : sa résistance dans cet élément redescend à 50 %.",
-   "Au même moment, le Scarabosse Doré gagne pour tout le combat 1 PM, 100 Dommages Poussée et 400 Force, Intelligence, Chance ou Agilité selon l'élément.",
-   "Une Flammèche de son élément prend alors la place du Scarafeuille mort.",
-   "Tant que le Scarafeuille Noir vit, le Scarabosse Doré a l'état Scarafeuille Noir : 150 résistances fixes de plus.",
-   "Sa mort retire l'état et donne au Scarabosse Doré pour tout le combat 250 Dommages Terre, Feu, Eau et Air.",
+   "Tant qu'un Scarafeuille de couleur vit, le Scarabosse Doré a l'état de son élément : 100 % de résistance dans cet élément.",
+   "Sa mort retire l'état (résistance à 50 %) et donne au Scarabosse Doré 1 PM, 100 Dommages Poussée et la caractéristique ci-dessous, tout le combat.",
+   "Scarafeuille Vert : état Scarafeuille Terre ; à sa mort, +400 Force et une Flammèche Terre à sa place",
+   "Scarafeuille Rouge : état Scarafeuille Feu ; à sa mort, +400 Intelligence et une Flammèche Feu à sa place",
+   "Scarafeuille Bleu : état Scarafeuille Eau ; à sa mort, +400 Chance et une Flammèche Eau à sa place",
+   "Scarafeuille Blanc : état Scarafeuille Air ; à sa mort, +400 Agilité et une Flammèche Air à sa place",
+   "Scarafeuille Noir : état Scarafeuille Noir, 150 résistances fixes de plus ; à sa mort, +250 Dommages Terre, Feu, Eau et Air, tout le combat",
    "Brouillard Empoisonné met à tes personnages un poison par élément dont le Scarafeuille est mort : il frappe au début du tour de chacun, pendant 3 tours.",
    "Il invoque un Scarafeuille Immature tous les 5 tours au plus. Après 2 tours, celui-ci devient le Scarafeuille d'un élément perdu et en rend l'état au boss.",
    "Si le Scarabosse Doré a les quatre états, l'Immature devient un Scarafeuille Noir ; sinon, il a une petite chance de le devenir.",
    "Se tenir loin des obstacles près de lui : Libération repousse de 4 cases, et il gagne des Dommages Poussée quand un Scarafeuille de couleur meurt.",
    "Tant que le Scarabosse Doré vit, ne tuer que les Scarafeuilles des éléments que ton équipe frappe, et pas le Scarafeuille Noir : chaque mort renforce le boss."
   ],
-  "status": "draft"
+  "status": "draft",
+  "steps": true
  },
  "gen-x-garde-manger-du-rat-blanc-7913": {
   "title": "En garde !",
@@ -2185,7 +2180,7 @@
    "Les dommages de poussée le blessent quand même : il n'a aucune résistance aux dommages de poussée.",
    "Au premier coup qu'un autre monstre lui inflige, l'état Parade d'Arat'mis devient l'état Contre de Rathos.",
    "Au deuxième coup d'un autre monstre, l'état Contre de Rathos devient l'état Exécution d'Artrat'gnan.",
-   "Au troisième coup d'un autre monstre, il prend l'état RB Delock et perd tout En garde ! pour le reste du combat : plus de réduction ni de renvoi.",
+   "Au troisième coup d'un autre monstre, il perd tout En garde ! pour le reste du combat : plus de réduction ni de renvoi.",
    "Placer le Rat Blanc dans les zones du Capoei Rat, de la Scélée Rate ou du Chak Rat : chaque coup d'un autre monstre le rapproche de la perte d'En garde !.",
    "Le touchent aussi : Déchiquetterat, Stabiliserat et le glyphe Confinerat du Capoei Rat, Collapserat de la Scélée Rate, Affinerat du Chak Rat.",
    "Soignerat de l'Aloevée Rate le soigne de 20 % de ses PV max (30 % en coup critique)."
@@ -2335,9 +2330,9 @@
   "points": [
    "Un coup au CaC subi par un monstre lui retire 1 PM non esquivable pour tout le combat, 5 fois par tour au plus ; les retraits se cumulent.",
    "Pour chaque PM qu'il utilise, il prend l'état Tofulcamp pour 1 tour.",
-   "S'il finit son tour sans l'état Tofulcamp (aucun PM utilisé) : x200 % de dommages subis et -4 PA 1 tour ; il récupère ses PM retirés, prend l'état Tofulcamp CD.",
-   "L'état Tofulcamp CD dure 2 tours (désenvoûtable) : tant qu'il l'a, finir son tour sans utiliser de PM ne lui fait rien.",
-   "Un monstre vidé de ses PM par les coups au CaC ne peut plus en utiliser : sans l'état Tofulcamp CD, il subit x200 % de dommages à la fin de son tour.",
+   "S'il finit son tour sans l'état Tofulcamp (aucun PM utilisé) : x200 % de dommages subis et -4 PA 1 tour ; il récupère ses PM retirés ; répit de 2 tours.",
+   "Ce répit de 2 tours est désenvoûtable : tant qu'il dure, finir son tour sans utiliser de PM ne lui fait rien.",
+   "Un monstre vidé de ses PM par les coups au CaC ne peut plus en utiliser : hors de ce répit, il subit x200 % de dommages à la fin de son tour.",
    "La Bécooptation du Tofuzmo donne 2 PM à un autre monstre.",
    "Tous les 8 tours, la Galliformation Royale du Tofu Royal rend tous les monstres Intaclables pendant 1 tour.",
    "Le Tofu Royal a sa propre version : il est invulnérable, et l'état Invulnérable lui est retiré 2 tours s'il finit son tour sans utiliser de PM (voir sa fiche)."
@@ -2378,19 +2373,26 @@
  },
  "gen-86-3849": {
   "title": "L'horloge de l'Auroraire",
-  "gist": "L'heure de l'Auroraire avance au début du tour de chaque personnage et règle les dégâts subis et infligés par les monstres.",
+  "gist": "L'heure de l'Auroraire avance au début du tour de chaque personnage (pas des invocations) et règle les dommages subis et infligés par les monstres.",
   "points": [
-   "Au début du combat, il invoque l'Auroraire : statique, invulnérable et indéplaçable, dans l'état Douzième heure.",
-   "Au début du tour de chaque personnage (pas des invocations), l'heure avance d'une heure : Douzième, Première… Onzième, puis de nouveau Douzième.",
-   "À chaque heure, l'Auroraire se téléporte sur une case fixe de la carte et échange sa place avec qui s'y trouve.",
-   "Dégâts subis par les monstres, de la Douzième heure (puis Première…) à la Onzième : x40, x50, x60, x70, x80, x90, x100, x110, x120, x130, x140, x150 %.",
-   "Dommages finaux des monstres, dans le même ordre : -60, -50, -40, -30, -20, -10, +10, +20, +30, +40, +50, +60 %.",
+   "Statique, invulnérable et indéplaçable, l'Auroraire se téléporte à chaque heure sur une case fixe de la carte et échange sa place avec qui s'y trouve.",
+   "Frapper l'Auroraire téléporte l'attaquant en symétrie ; téléfraguée puis frappée, elle répercute aux monstres 100 % des dommages initiaux et avance d'une heure.",
    "Frapper les monstres à la Dixième et la Onzième heure : ils y subissent x140 et x150 % des dégâts.",
-   "Frapper l'Auroraire téléporte l'attaquant en symétrie par rapport à elle.",
-   "Frappée une fois téléfraguée, l'Auroraire répercute sur les monstres 100 % des dommages initiaux qu'elle subit, et l'heure avance d'une heure de plus.",
-   "Éviter de déplacer XLII : déplacé, il prend l'état Feinte pour 1 tour et peut alors échanger sa place avec un autre monstre, à toute distance."
+   "Douzième heure (après un tour d'horloge, pas au départ) : dommages subis x40 %, dommages finaux -60 %",
+   "Première heure : dommages subis x50 %, dommages finaux -50 %",
+   "Deuxième heure : dommages subis x60 %, dommages finaux -40 %",
+   "Troisième heure : dommages subis x70 %, dommages finaux -30 %",
+   "Quatrième heure : dommages subis x80 %, dommages finaux -20 %",
+   "Cinquième heure : dommages subis x90 %, dommages finaux -10 %",
+   "Sixième heure : dommages subis x100 %, dommages finaux +10 %",
+   "Septième heure : dommages subis x110 %, dommages finaux +20 %",
+   "Huitième heure : dommages subis x120 %, dommages finaux +30 %",
+   "Neuvième heure : dommages subis x130 %, dommages finaux +40 %",
+   "Dixième heure : dommages subis x140 %, dommages finaux +50 %",
+   "Onzième heure : dommages subis x150 %, dommages finaux +60 %"
   ],
-  "status": "draft"
+  "status": "draft",
+  "steps": true
  },
  "gen-163-8052": {
   "title": "Zœuf'd",
@@ -2650,11 +2652,11 @@
    "Au début du combat, il invoque un Phylactère d'Hyrkul et 16 Pylônes sur des cases fixes : statiques, indéplaçables et invulnérables.",
    "Un coup sur le Phylactère depuis une case collée à lui en croix le tue, pas celui d'une invocation ; Hyrkul perd l'état Invulnérable à son tour suivant.",
    "Chaque Pylône porte un état de direction (Haut, Droite, Bas ou Gauche) qui dépend de sa case.",
-   "Une fois le Phylactère frappé, au début du tour suivant d'Hyrkul, chaque Pylône prend un compte à rebours (états Trois, Deux, Un), puis lance Frappe d'Externam.",
+   "Une fois le Phylactère frappé, au début du tour suivant d'Hyrkul, chaque Pylône prend un compte à rebours, puis lance Frappe d'Externam.",
    "Frappe d'Externam : 1000 dommages fixes et -10 % de résistances pour tout le combat (cumulable) à tous sur 4 cases en ligne, monstres compris.",
    "L'élément de Frappe d'Externam est tiré au hasard et dépend de la direction. Elle revient tous les 1, 2 ou 3 tours et dévoile les invisibles à 2 cases.",
    "Un coup sur un Pylône, une fois par tour, attire de 3 cases (forcé) celui qui frappe ; sa Frappe d'Externam en cours est retirée et son compte repart du début.",
-   "Frapper un Pylône en état Un retire la Frappe d'Externam qu'il allait lancer au tour suivant."
+   "Frapper un Pylône au dernier tour de son compte retire la Frappe d'Externam qu'il allait lancer au tour suivant."
   ],
   "status": "draft"
  },
@@ -2700,14 +2702,14 @@
   "title": "Les quatre Pépites",
   "gist": "Frappé dans un élément puis déplacé, le Croqueleur invulnérable invoque tour à tour quatre Pépites : chaque mort change son état, celle de la quatrième le tue.",
   "points": [
-   "Il commence dans l'état Entier et reste invulnérable tout le combat.",
-   "Élément attendu : Feu dans l'état Entier, Air dans Enrobage Fondu, Eau dans Morceaux Soufflés, Terre dans Mousse Lavée.",
+   "Il reste invulnérable tout le combat.",
+   "Élément attendu : Feu au début, puis, selon son état, Air (Enrobage Fondu), Eau (Morceaux Soufflés), Terre (Mousse Lavée).",
    "Frappé dans cet élément, il prend pour 1 tour l'état Fondu, Soufflé, Lavé ou Brisé.",
    "Poussé, attiré ou échangé de place pendant ce tour, il invoque une Pépite statique à exactement 2 cases de lui. Une seule Pépite à la fois.",
    "À chaque Pépite invoquée, il gagne 1 PA et 1 PM, perd 20 Puissance et 25 % de ses PV max, pour tout le combat.",
    "Pépite 1 invulnérable à distance, puis 70, 40 et 10 % de résistance à distance.",
    "La Pépite a 25, 35, 45 puis 55 % des PV max du Croqueleur.",
-   "Sa mort le fait passer à l'état suivant : Entier, puis Enrobage Fondu, Morceaux Soufflés, Mousse Lavée.",
+   "Sa mort le fait passer à l'état suivant : Enrobage Fondu, puis Morceaux Soufflés, puis Mousse Lavée.",
    "Encore en vie après 1 tour (Pépite 1), 2 tours (Pépites 2 et 3) ou 3 tours (Pépite 4), la Pépite meurt : il perd le bonus de cette Pépite et garde son état.",
    "Attraction gourmande : -20 Fuite (Entier), -50 % dommages mêlée (Enrobage Fondu) ; en Mousse Lavée, frappe et rend Indéplaçable tes personnages au contact.",
    "Dans l'état Mousse Lavée, Total Impwâkt soigne la Pépite et Croustichoc donne un bouclier à la Pépite, une fois pour chaque cible touchée.",
@@ -2775,7 +2777,7 @@
  },
  "gen-117-6026": {
   "title": "Monture de Corruption",
-  "gist": "Corruption commence monté ; ses sorts changent selon l'état Monture, qu'il perd quand un personnage collé à lui reçoit un soin.",
+  "gist": "Corruption commence monté ; ses sorts changent selon l'état Monture, qu'il perd pour 3 tours quand un personnage collé à lui reçoit un soin.",
   "points": [
    "Au début du combat, il a l'état Monture. Il peut lancer Bêche corrompue monté comme à pied.",
    "Monté, en fin de tour, il pose un glyphe-aura (cercle de 3 cases) : dommages Air et maladie au hasard à qui y entre, invocations comprises ; reposé si déplacé.",
@@ -2898,7 +2900,7 @@
   "points": [
    "Le Moon invoque le Darkli Moon une seule fois. Le Darkli Moon a l'état Invulnérable tout le combat.",
    "Le Darkli Moon invoque un totem par tour pendant 4 tours : Feu, Eau, Air et Terre, dans un ordre au hasard.",
-   "Le Darkli Moon pose un glyphe de la couleur de chaque totem.",
+   "À la fin de son tour, le Darkli Moon pose sur sa case un glyphe de la couleur de chaque totem.",
    "Un totem sur son glyphe retire au Moon 200 % de résistance dans son élément, tant que ce totem est en vie.",
    "Frappé dans son élément, un totem est attiré en ligne vers l'attaquant. Il a 100 % de résistance dans cet élément.",
    "Tous les 5 tours, le Darkli Moon tue tous les totems et recommence, dans un nouvel ordre.",
@@ -2949,17 +2951,20 @@
    "Phase 1 : elle reste sur son îlot, invulnérable. Le glyphe noir de son îlot tue le personnage qui entre dessus.",
    "Enchantement fatal donne bouclier, PM et PO à tous les monstres. Charme maléfique soigne un monstre et lui donne des dommages finaux.",
    "Quand un monstre meurt, elle gagne un cumul d'Ensorcellement (I, II, III) : ses boucliers, soins, bonus et explosions grandissent.",
-   "Sans Ensorcellement, puis I, II, III : bouclier 2, 4, 6, 8 % de ses PV max ; +1, 2, 3, 4 PM et PO ; soin 10, 12, 14, 18 % ; dommages finaux +10, 13, 16, 22 %.",
+   "Sans Ensorcellement : bouclier 2 % de ses PV max, +1 PM et +1 PO, soin 10 %, dommages finaux +10 %",
+   "Ensorcellement I : bouclier 4 %, +2 PM et +2 PO, soin 12 %, dommages finaux +13 %",
+   "Ensorcellement II : bouclier 6 %, +3 PM et +3 PO, soin 14 %, dommages finaux +16 %",
+   "Ensorcellement III : bouclier 8 %, +4 PM et +4 PO, soin 18 %, dommages finaux +22 %",
    "Ensorcellement explosif (désenvoûtable) marque le monstre le plus proche d'elle, qui explose au début de son tour 2 tours après (Feu, 1-2 cases). Poussé, +3 PM.",
    "Le premier tour, le premier personnage qui frappe le monstre marqué échange sa place avec lui, au centre de l'explosion. Pesanteur ou Enraciné l'en empêchent.",
-   "Tant qu'elle est sur son îlot, un personnage en ligne de vue quand elle joue reçoit le Glyphe de condamnation : poison Neutre par PA utilisé, glyphe en étoile.",
-   "Ce glyphe en étoile ne couvre pas sa case : il tue un personnage qui y commence son tour. La ligne de vue ne tue pas directement.",
+   "Glyphe de condamnation, à qui est en ligne de vue quand elle joue sur son îlot : poison Neutre par PA utilisé, étoile autour de sa case, où débuter son tour tue",
    "Phase 2, quand tous les monstres sont morts : elle entre au contact du personnage le plus proche ; l'état Invulnérable lui est retiré à la fin de ce tour.",
    "Téléportation enivrante la met au contact du personnage le plus éloigné et ne frappe que lui.",
    "Maléfice immobile pose un glyphe sur sa case et échange sa place avec sa cible, mise à 0 PM : finir son tour sur ce glyphe tue, il faut la déplacer.",
    "À 50 % PV : tes personnages reviennent à leur case de départ, tous les monstres morts reviennent (état Zombi), invulnérables 1 tour, et la phase 1 reprend."
   ],
-  "status": "draft"
+  "status": "draft",
+  "steps": true
  },
  "gen-115-5819": {
   "title": "Assourdi et Mort sûre",
@@ -3054,23 +3059,24 @@
   "status": "draft"
  },
  "gen-z-05-5394": {
-  "title": "Attributs de Crocoburio",
-  "gist": "À 75, 50 et 25 % de ses PV, Crocoburio perd une phase, son aura grandit et un Attribut invulnérable le rend invulnérable tant qu'il vit.",
+  "title": "Phases de Crocoburio",
+  "gist": "À 75, 50 et 25 % de ses PV, Crocoburio perd une phase, son aura grandit et une invocation invulnérable le rend invulnérable tant qu'elle vit.",
   "points": [
-   "Au début de son tour, une aura de 1 à 5 cases autour de lui : Pesanteur et -2 PM, +25 % de résistance à distance à tous, dommages Eau à qui s'y trouve.",
+   "Au début de son tour, une aura autour de lui (taille ci-dessous) : Pesanteur et -2 PM, +25 % de résistance à distance à tous, dommages Eau à qui s'y trouve.",
    "Au début du tour de chacun de tes personnages, un Bourbier apparaît sous lui : y finir son tour inflige des dommages Eau et l'état Enraciné 2 tours.",
-   "Entre 75 et 50 % de ses PV : il invoque la Force de Crocoburio à 15 cases ou plus, gagne 4 PM et l'état Indéplaçable 1 tour.",
-   "Entre 50 et 25 % : la Puissance de Crocoburio, et +100 % de dommages finaux 1 tour. Sous 25 % : l'Esprit, 1000 Esquive PA et PM, Crocoryza sans ligne de vue.",
    "À chaque seuil, ses glyphes et les Bourbiers disparaissent, et une Âme de Guerrier Crocodaille apparaît à 2 ou 3 cases de lui.",
-   "L'Attribut (Force, Puissance ou Esprit de Crocoburio) est invulnérable et le rend invulnérable tant qu'il vit.",
+   "L'invocation (Force, Puissance ou Esprit de Crocoburio) est invulnérable et le rend invulnérable tant qu'elle vit.",
+   "Si l'invocation finit son tour collée à lui, il est soigné de 25 % de ses PV max, reprend sa phase, +200 Puissance ; l'invocation meurt.",
    "Pour ce combat, ton personnage a Planter Crocobur (pose l'épée Crocobur) et Récupérer Crocobur ; l'épée vole 16 à 20 PV aux monstres collés à elle.",
-   "Au début de son tour, l'épée tue l'Attribut collé à elle : Crocoburio n'est plus invulnérable. Si l'épée meurt, Planter Crocobur ne revient que dans 3 tours.",
-   "Si l'Attribut finit son tour collé à lui, il est soigné de 25 % de ses PV max, reprend sa phase, +200 Puissance, perd l'état Invulnérable ; l'Attribut meurt.",
-   "Phase par phase : aura de 5, 8 puis 11 cases ; Fuite -50, -75, -100 ; soins reçus x75 %, x50 %, puis l'état Insoignable ; Érosion 10, 20, 30 %.",
-   "Sous 25 % de ses PV, sans l'état Esprit de Crocoburio : plus d'aura ni de Bourbier, et ses sorts n'ont plus leurs malus de Fuite, de soins ni d'Érosion.",
-   "Si l'Esprit de Crocoburio meurt après la fin de son premier tour, Crocoburio meurt aussi."
+   "Au début de son tour, l'épée tue l'invocation collée à elle : Crocoburio n'est plus invulnérable. Si l'épée meurt, Planter Crocobur ne revient que dans 3 tours.",
+   "Si l'Esprit de Crocoburio meurt après la fin de son premier tour, Crocoburio meurt aussi.",
+   "75 % de ses PV et plus : aura de 5 cases ; ses sorts mettent -50 Fuite, soins reçus x75 %, Érosion 10 %",
+   "75 à 50 % : il invoque la Force de Crocoburio à 15 cases ou plus, +4 PM et Indéplaçable 1 tour ; aura de 8 cases ; -75 Fuite, soins reçus x50 %, Érosion 20 %",
+   "50 à 25 % : il invoque la Puissance de Crocoburio, +100 % de dommages finaux 1 tour ; aura de 11 cases ; -100 Fuite, l'état Insoignable, Érosion 30 %",
+   "Sous 25 % : l'Esprit, 1000 Esquive PA et PM, Crocoryza sans ligne de vue ; sans l'état Esprit, ni aura, ni Bourbier, ni malus de Fuite, de soins ou d'Érosion"
   ],
-  "status": "draft"
+  "status": "draft",
+  "steps": true
  },
  "gen-z-05-5476": {
   "title": "Glutins",
@@ -3095,17 +3101,18 @@
    "Au début du combat, il est en phase I avec l'état Invulnérable, et dans un état de saison : Naissance, Chasse ou Repos.",
    "Rituel Primordial : le personnage visé prend l'état Bénidyas ; son aura le donne à ceux qui s'y tiennent. Au tour suivant, tout personnage sans Bénidyas meurt.",
    "Rester dans l'aura du personnage visé par Rituel Primordial : sans l'état Bénidyas qu'elle donne, un personnage meurt au tour suivant.",
-   "Tous les 2 tours, en Feu : Impact Sauvagial (phase I, bande 5 × 64), Impact Primobestial (phase II, 2 bandes 127 × 5). Y passer frappe, y finir son tour tue.",
    "Tous les 2 tours dès le tour 2, Rafale Bestiale repousse tes personnages de 7 cases, même Indéplaçables (forcé), sur 5 × 64 : Air, -20 % résistances 3 tours.",
-   "Phase III : tous les 3 tours, Souffle Cataclysmique repousse tes personnages de 6 cases, puis les attire de 6 cases au tour suivant.",
-   "Quand un monstre de son camp meurt, un compteur baisse : 3 morts en phase I, 4 en phase II retirent l'état Invulnérable 2 tours ; il lui est ensuite rendu.",
+   "Quand un monstre de son camp meurt, un compteur baisse ; à zéro, en phases I et II, l'état Invulnérable lui est retiré 2 tours, puis rendu.",
    "Vulnérable (phases I et II), il ne joue pas et subit des dommages doublés. Tout combattant sur 6 cases fixes meurt ; glyphes et état Bénidyas sont retirés.",
-   "Sous 50 % de ses PV en phase I, puis 1 % en phase II, il change de phase. Sinon, il en change après 2 tours ; Éboulement frappe et réduit de 3 tours tes effets.",
+   "Sous le seuil de PV de sa phase pendant ces 2 tours, il change de phase ; sinon il en change à leur fin, et Éboulement frappe et réduit de 3 tours tes effets.",
    "Frapper pendant les 2 tours où il est vulnérable : passer sous le seuil de PV évite l'Éboulement.",
-   "Phase III, 5 morts : tout combattant sur 9 et 8 cases fixes meurt. Il passe dans ton camp, invulnérable, et ne joue plus tant que la Corruption du graogarm vit.",
-   "Phase IV : il se bat dans ton camp ; l'aura de son Rituel Primordial donne +10 % de dommages finaux à tes personnages."
+   "Phase I : tous les 2 tours, Impact Sauvagial (Feu, bande 5 × 64 : y passer frappe, y finir son tour tue) ; vulnérable après 3 morts ; seuil à 50 % de ses PV",
+   "Phase II : tous les 2 tours, Impact Primobestial (Feu, 2 bandes 127 × 5, mêmes effets) ; vulnérable après 4 morts ; seuil à 1 % de ses PV",
+   "Phase III : tous les 3 tours, Souffle Cataclysmique repousse puis attire de 6 cases ; à 5 morts, tout combattant sur 9 et 8 cases fixes meurt, il change de camp",
+   "Phase IV, à la mort de la Corruption du graogarm (invulnérable, inactif jusque-là) : il se bat dans ton camp ; aura du Rituel Primordial : +10 % dommages finaux"
   ],
-  "status": "draft"
+  "status": "draft",
+  "steps": true
  },
  "gen-165-8037": {
   "title": "Invulnérabilité et saut de la Déchireuse",
@@ -3945,7 +3952,7 @@
    "Avec les états Lumière Rouge, Verte, Bleue et Jaune, il passe en état Lumière Prismatique (2 tours) : son aura retire des Résistances dans tous les éléments.",
    "Avec l'état Lumière Prismatique (aura), Face cachée de la Lune tape en Terre, Feu, Eau et Air au lieu de Neutre, puis cet état est retiré à tous.",
    "Glaive Impartial tape selon ses PV actuels ; avec l'état Lumière Prismatique (aura), il tape aussi selon ses PV manquants.",
-   "En mode Aventure : ses résistances sont plus basses, Face cachée de la Lune retire moins de Portée et il n'invoque pas les Prismantiques."
+   "En mode Aventure : résistances plus basses, Face cachée de la Lune retire moins de Portée ; un de chaque Prismantique est là dès le début."
   ],
   "status": "draft"
  },
@@ -4107,7 +4114,7 @@
   "gist": "La Haute Truche gagne des PA pour pouvoir lancer Tête dans le sable, et réagit à chaque façon de la frapper.",
   "points": [
    "À la fin de chacun de ses tours, il gagne 1 PA pour son tour suivant (se cumule sans limite, désenvoûtable).",
-   "Collé à un monstre qui déclenche Struthio, il gagne lui aussi 1 PA (2 tours, désenvoûtable).",
+   "Collé à un monstre qui déclenche Struthio (1 PA autour de lui, à une condition propre à chaque monstre), il gagne lui aussi 1 PA (2 tours, désenvoûtable).",
    "Avec 12 PA, il peut lancer Tête dans le sable : dommages Terre, -3 PM non esquivables et l'état Pesanteur sur toute l'équipe.",
    "Frappé à l'arme, il prend l'état Invulnérable pour 2 tours ; les autres monstres gagnent 200 Puissance et perdent 20 % de résistances (1 tour, désenvoûtable).",
    "Au CaC, il subit 15 dommages de moins à chaque coup (environ 112 au niveau 130), dès le début du combat.",
@@ -4284,7 +4291,7 @@
   "title": "Garde-bouclier",
   "gist": "Un coup à distance le fait se téléporter.",
   "points": [
-   "Quand il subit des dommages à distance et n'a pas l'état Feinte, il se téléporte.",
+   "Quand il subit des dommages à distance, il se téléporte, une fois tous les 2 tours au plus.",
    "Provocaspion attire tes personnages de 3 cases, où qu'ils soient sur la carte, puis lui donne 50 Puissance 3 tours pour chaque personnage au CaC de lui.",
    "Au CaC, un premier Darmoclès met sa cible dans l'état Sursis 2 tours.",
    "Un second Darmoclès sur une cible dans l'état Sursis fait plus de dommages, retire l'état Sursis et soigne le Mantiscore.",
@@ -4434,20 +4441,20 @@
  },
  "gen-87-3835": {
   "title": "Les Heures de Vortex",
-  "gist": "Un monstre tué revient avec le bonus de l'Heure de l'Auroraire, jusqu'à l'Action, où l'état Invulnérable de Vortex est retiré.",
+  "gist": "Un monstre tué revient avec le bonus de l'Heure de sa mort ; Vortex le gagne aussi dès cette mort, une fois par Heure, et le garde tout le combat.",
   "points": [
-   "Jusqu'à l'Action, Vortex a les états Invulnérable et Indéplaçable et -100 PM. Au début du combat, il invoque l'Auroraire sur la 12e Heure.",
+   "Tant qu'il n'est pas vulnérable, Vortex a les états Invulnérable et Indéplaçable et -100 PM. Au début du combat, il invoque l'Auroraire sur la 12e Heure.",
    "L'Auroraire avance d'une Heure au début du tour de chaque personnage, et quand un personnage déclenche le Glyphe téléporteur d'un monstre.",
-   "Un monstre tué revient au début du tour suivant en état Zombi, avec 20 % de ses PV : lui et Vortex gagnent le bonus de l'Heure en cours, une fois par Heure.",
+   "Un monstre tué revient au début du tour de Vortex en état Zombi (20 % de ses PV) avec le bonus de l'Heure de sa mort ; ces bonus se cumulent de mort en mort.",
    "Heures I à VI : +10 % Critique et +200 Dommages Critiques ; Intaclable ; +400 Intelligence ; +2 PM ; dommages subis x70 % ; +400 Chance.",
    "Heures VII à XII : +150 Résistances Critiques ; +4 PA ; +400 Force ; Inébranlable ; +30 % Vitalité ; +400 Agilité.",
    "Un monstre tué de nouveau à la même Heure (état Même heure) n'est plus ressuscité. Si Vortex meurt, les monstres en état Zombi meurent aussi.",
-   "Avant l'Action, tous les 3 tours dès son tour 4, Heurage donne aux autres monstres le bonus de l'Heure en cours ; ces bonus se cumulent tant que Vortex vit.",
-   "Avant l'Action, Vortex met en état Insoignable (1 tour) tes personnages à 2 cases ou moins du monstre en état Zombi qu'il vise.",
-   "L'Action vient après 25 tours, quand plus aucun monstre n'accompagne Vortex : tout le monde est téléporté à sa position de début de combat.",
-   "À l'Action, les états Invulnérable et Indéplaçable et le malus de PM de Vortex sont retirés, et les monstres encore en vie meurent (sauf l'Auroraire).",
+   "Tant qu'il est invulnérable, tous les 3 tours dès son tour 4, Heurage donne aux autres monstres le bonus de l'Heure en cours ; ces bonus se cumulent.",
+   "Tant qu'il est invulnérable, Vortex met en état Insoignable (1 tour) tes personnages à 2 cases ou moins du monstre en état Zombi qu'il vise.",
+   "Action ! (passif, dès son 26e tour) : quand chaque monstre a été tué deux fois à la même Heure, Vortex devient vulnérable et chacun revient à sa case de départ.",
+   "À ce moment, ses états Invulnérable et Indéplaçable et son malus de PM sont retirés, et les monstres encore en vie meurent (sauf l'Auroraire).",
    "Vortex reprend l'état Invulnérable 1 tour et passe son tour : on le frappe au tour suivant. Ensuite, Heurage le téléporte au corps à corps de l'Auroraire.",
-   "À l'Action, si un monstre a été tué à chacune des 12 Heures, tes personnages subissent ensuite x75 % de dommages."
+   "Quand il devient vulnérable, si un monstre a été tué à chacune des 12 Heures, tes personnages subissent ensuite x75 % de dommages."
   ],
   "status": "draft"
  },
@@ -4795,7 +4802,6 @@
   "gist": "Le sort de quête Craquelure désactive son état Invulnérable pour 1 tour.",
   "points": [
    "La quête « Lumière sur l'ombre » donne à tes personnages le sort Craquelure (1 PO) : il désactive l'état Invulnérable du Craqueleur 1 tour, puis l'état revient.",
-   "Le lanceur de Craquelure prend l'état Thermolacté pour 1 tour : Brume Glaciale, Enchevêtrement Glacial et Érosion Glaciale l'épargnent.",
    "Le lancer à chaque tour avec un personnage différent, et le frapper ce tour-là."
   ],
   "status": "draft"
