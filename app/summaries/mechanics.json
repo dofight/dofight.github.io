@@ -824,8 +824,7 @@
    "Les monstres collés à ce personnage gagnent alors 50 Dommages pendant 4 tours (désenvoûtable).",
    "Quand un monstre subit des dommages de poussée, les monstres collés à lui sont soignés et gagnent 50 Dommages pendant 4 tours (désenvoûtable).",
    "Sans l'état Invulnérable, il peut ressusciter le dernier monstre mort avec 10 % de ses PV, en état Zombi.",
-   "Sans l'état Invulnérable, il peut lancer Scie licate : dommages Terre selon les PV qu'il a perdus, et il échange sa place avec sa cible.",
-   "Au bout des 3 tours, l'état Invulnérable revient."
+   "Sans l'état Invulnérable, il peut lancer Scie licate : dommages Terre selon les PV qu'il a perdus, et il échange sa place avec sa cible."
   ],
   "status": "draft"
  },
@@ -857,8 +856,8 @@
    "Quand un de tes personnages subit des dommages de poussée, il subit aussi 100 dommages Neutre et 20 % d'érosion (1 tour).",
    "Quand Missiz Frizz subit des dommages, elle attire de 6 cases tes personnages en étoile de 7 cases autour d'elle et les met en état Surgelé (1 tour).",
    "Avant de la frapper, sortir tes personnages de ses lignes et diagonales (jusqu'à 7 cases) : sinon elle les attire et les met en état Surgelé.",
-   "Sur un personnage en état Surgelé, son sort Sang froid ajoute des dommages Eau en vol de vie.",
-   "Glace trop physique érode sa cible de 20 % et ajoute des dommages Air égaux à 35 % de ses PV érodés.",
+   "Sur un personnage en état Surgelé, son sort Sang froid inflige aussi des dommages Eau en vol de vie.",
+   "Glace trop physique érode sa cible de 20 %, puis inflige des dommages Air égaux à 35 % des PV érodés de sa cible.",
    "À partir du tour 2, tous les 3 tours, elle et ses monstres sont en état Intacleur 1 tour ; ce tour-là, tenter de retirer des PM à l'un d'eux lui donne 3 PM."
   ],
   "status": "draft"
@@ -1316,7 +1315,7 @@
    "À la fin du tour d'un personnage, les monstres à 9 cases ou plus de ce personnage gagnent 250 Bouclier et 1 PM (1 tour, désenvoûtables).",
    "Au même moment, les autres personnages à 4 cases ou moins de ce personnage gagnent un bouclier de 150 % du niveau (1 tour).",
    "Finir son tour à 8 cases ou moins des monstres : ceux à 9 cases ou plus de ce personnage gagnent ce bouclier et ce PM.",
-   "Phorce ajoute des dommages Neutre égaux à 50 % des PV qu'il a perdus par érosion.",
+   "Phorce inflige des dommages Neutre égaux à 50 % des PV que le Phossile a perdus par érosion.",
    "Bain de lave réduit de 2 tours la durée de tous les effets, bonus et malus, des personnages et invocations touchés, en croix de 1 case."
   ],
   "status": "draft"
@@ -1555,7 +1554,7 @@
    "À partir de son tour 2 (relance 3 tours), il invoque un Yokaï Givrefoux ou un Yomi Givrefoux, celui des deux qui manque.",
    "Quand le Yokaï Givrefoux est déplacé dans une diagonale du Tengu Givrefoux, celui-ci prend l'état Floutage (2 tours).",
    "Quand le Yomi Givrefoux subit des dommages d'arme, tout ce qui est en ligne avec lui prend l'état Fulguration (2 tours), le Tengu Givrefoux compris.",
-   "Avec les états Floutage et Fulguration à la fois, il peut lancer Toison givrée : l'état Invulnérable est retiré pendant 4 tours, puis il revient.",
+   "Avec les états Floutage et Fulguration à la fois, il peut lancer Toison givrée : l'état Invulnérable est retiré pendant 4 tours.",
    "Sans l'état Invulnérable, il peut lancer Farce au CaC (dommages Air selon ses PV perdus, et Terre).",
    "Avec l'état Floutage seul, il peut lancer Torgnole givrée : 30 % d'érosion à tes personnages sur toute la carte (1 tour).",
    "Avec l'état Fulguration seul, il peut lancer Mornifle : il tue le personnage ou l'invocation visé au CaC (relance 3 tours).",
@@ -2173,7 +2172,7 @@
    "Quand il prend l'état Infection, il entre en Déphasage : son bonus de Puissance repart de zéro, il gagne 2 PM et il se tue au bout de 6 tours.",
    "S'il n'a plus l'état Infection à la fin de son tour, le Déphasage s'arrête et ce délai repart de zéro.",
    "En état Infection, Jet Proto attire de 10 cases et Électrocution retire 6 PA au lieu de 6 PM.",
-   "Le sort Infection (dès le tour 3, tous les 3 tours) érode toute l'équipe et repousse ; en état Infection, il attire et frappe en Eau selon les PV érodés.",
+   "Le sort Infection (dès le tour 3, tous les 3 tours) érode l'équipe et repousse ; en état Infection, il attire et frappe en Eau selon les PV érodés de chacun.",
    "Le sort Infection tue les invocations des joueurs en croix de 1 case autour de lui."
   ],
   "status": "draft"
@@ -3625,7 +3624,7 @@
   "gist": "Klime est invulnérable ; au début du tour de chaque monstre, tes personnages sans l'état Peau lisse prennent l'état Pacifiste.",
   "points": [
    "Au début du combat, il est en état Invulnérable et tes personnages prennent l'état Peau lisse (2 tours).",
-   "Dès son tour 3, quand il subit des dommages de poussée sans être poussé lui-même, l'état Invulnérable est retiré 1 tour ; ce coup-là ne passe pas.",
+   "Dès son tour 3, pousser une autre entité contre lui (personnage, invocation ou monstre) lui retire l'état Invulnérable 1 tour ; ce coup-là ne passe pas.",
    "Chaque monstre, au début de son tour, pose sous lui un glyphe Peau de pêche (2 tours) ; tes personnages sans Peau lisse prennent l'état Pacifiste (1 tour).",
    "Un personnage qui finit son tour sur un glyphe Peau de pêche prend l'état Peau lisse (1 tour) ; un monstre y gagne +300 Dommages (2 tours, désenvoûtable).",
    "Sans l'état Invulnérable, il peut lancer Cuir à feu doux : lui et les autres monstres retournent à leur position de début de tour.",
@@ -4252,7 +4251,7 @@
   "gist": "Le Shogun Tofugawa est dans l'état Invulnérable : quand il gagne l'état Lueur d'Externam, donné par Lanterne des Spiritueurs, cet état lui est retiré 2 tours.",
   "points": [
    "Au début du combat, il est dans l'état Invulnérable et l'état Intaclable.",
-   "Quand il gagne l'état Lueur d'Externam, l'état Invulnérable lui est retiré 2 tours, puis revient.",
+   "Quand il gagne l'état Lueur d'Externam, l'état Invulnérable lui est retiré 2 tours.",
    "Au même moment, l'état Intaclable lui est retiré 1 tour et il perd 50 % d'Esquive PM.",
    "Il gagne l'état Brume Spectrale 4 tours : tant qu'il l'a, gagner de nouveau l'état Lueur d'Externam ne retire pas l'état Invulnérable.",
    "Il invoque un Assaïshin n'importe où sur la carte.",
@@ -4285,8 +4284,7 @@
    "Gouverne ail frappe aussi en Eau tes personnages sur une ligne de 3 cases en travers, centrée sur la case visée.",
    "À ce moment, tous les autres Hamracks frappent en Feu à 1 ou 2 cases autour d'eux et meurent.",
    "Sans l'état Invulnérable, Ben attire de 3 cases en croix de 4 cases autour de lui et frappe selon les PV qu'il a perdus.",
-   "Dès son 5e tour, un Hamrack tue tout personnage en croix de 1 case autour de lui, et meurt.",
-   "Après 5 tours, l'état Invulnérable de Ben revient."
+   "Dès son 5e tour, un Hamrack tue tout personnage en croix de 1 case autour de lui, et meurt."
   ],
   "status": "draft"
  },
@@ -4296,7 +4294,7 @@
   "points": [
    "Au début du combat, il invoque les Marionnettes Blanche, Bleue, Rouge, Verte et Grise, et prend l'état Invulnérable.",
    "Chaque Marionnette a 200 % de résistance dans un élément. Quand l'une d'elles meurt, le Maître des Pantins perd l'état Acte qui lui est lié (1 à 5).",
-   "Au début de son tour, s'il n'a plus aucun état Acte, l'état Invulnérable est retiré pendant 2 tours, puis revient.",
+   "Au début de son tour, s'il n'a plus aucun état Acte, l'état Invulnérable est retiré pendant 2 tours.",
    "Invulnérable, il peut lancer Ensecret dès son tour 5, tous les 4 tours : il réinvoque chaque Marionnette morte.",
    "Vulnérable, Tirer les ficelles : en croix de 1 case, les effets sur tes personnages perdent 2 tours ; il leur vole 100 d'une caractéristique et les frappe.",
    "Bunraku : dans 1 tour, une Petite Marionnette apparaît près du personnage visé, dans ton camp, sauf si un autre de tes personnages frappe celui-ci avant.",
@@ -4312,7 +4310,7 @@
    "Il invoque un Pantin à 1 ou 2 cases de lui, tous les 3 tours au plus.",
    "Quand le Pantin passe sous 10 % de ses PV, le personnage le plus proche du Pantin en prend le contrôle 2 tours, et le Pantin prend l'état Invulnérable 2 tours.",
    "Approcher du Pantin le personnage qui doit le jouer avant de le passer sous 10 % de ses PV : c'est le plus proche qui en prend le contrôle.",
-   "Contrôlé, le Pantin peut lancer Dénouement à 1 ou 2 PO, sur la case de Dramak : l'état Invulnérable de Dramak est retiré 2 tours, puis revient.",
+   "Contrôlé, le Pantin peut lancer Dénouement à 1 ou 2 PO, sur la case de Dramak : l'état Invulnérable de Dramak est retiré 2 tours.",
    "Le Pantin meurt après son Dénouement, au bout de 2 tours, ou dès qu'il n'est plus contrôlé.",
    "Marionnette : le personnage visé perd tous ses PA et PM 1 tour ; au début de son tour, il soigne les monstres et frappe tes personnages à 2 cases de lui.",
    "Écarter tes personnages de celui en état Marionnette : au début de son tour, il frappe ceux à 2 cases de lui."
@@ -4467,7 +4465,7 @@
    "Cycle, tous les 2 tours (toute la carte) : le dernier monstre mort revient avec 25 % de ses propres PV, en état Zombi.",
    "État Zombi : si Grolloum meurt, ses Zombis meurent aussi.",
    "Gelée blanche, sur un monstre en état Zombi : +200 Dommages pendant 1 tour.",
-   "Quand ce Zombi meurt collé à Grolloum (croix de 1 case) avant le tour suivant de Grolloum, l'état Invulnérable de Grolloum est retiré 1 tour, puis revient.",
+   "Quand ce Zombi meurt collé à Grolloum (croix de 1 case) avant le tour suivant de Grolloum, l'état Invulnérable de Grolloum est retiré 1 tour.",
    "Invulnérable, il peut lancer Banquise : au CaC, sur une ligne de 5 cases, dégâts Eau en vol de vie et -4 PO à tes personnages ; il se soigne.",
    "Sans l'état Invulnérable, il peut lancer Frimas : dégâts Feu qui grandissent avec les PV qu'il a perdus, et il échange de place avec sa cible.",
    "Toute tentative de lui retirer des PM, esquivée ou non, lui donne 8000 % de résistances pendant 1 tour.",
@@ -4483,7 +4481,7 @@
    "Au début du combat, Klime prend l'état Invulnérable et tes personnages l'état Peau lisse pour 2 tours (pas les invocations).",
    "Au début du tour de chaque monstre, Klime compris : glyphe Peau de pêche (2 tours) sur sa case, et état Pacifiste (1 tour) à tes personnages sans Peau lisse.",
    "Qui finit son tour sur un glyphe Peau de pêche : un personnage prend l'état Peau lisse pour 1 tour, un monstre gagne des dommages pour 2 tours (désenvoûtable).",
-   "À partir de son tour 3, des dommages de poussée subis sans être déplacé lui retirent l'état Invulnérable pour 1 tour, après ce coup : ce coup-là reste bloqué.",
+   "À partir de son tour 3, pousser une autre entité contre lui (personnage, invocation ou monstre) lui retire l'état Invulnérable 1 tour ; ce coup-là reste bloqué.",
    "Sans l'état Invulnérable, il peut lancer Cuir à feu doux : lui et les autres monstres reviennent à leur case de début de tour et gagnent Tacle et dommages.",
    "Un personnage téléfragué par ce retour perd 6 PM pour 1 tour (8 en coup critique)."
   ],
@@ -4885,7 +4883,7 @@
   "title": "Craquelure",
   "gist": "Le sort de quête Craquelure désactive son état Invulnérable pour 1 tour.",
   "points": [
-   "La quête « Lumière sur l'ombre » donne à tes personnages le sort Craquelure (1 PO) : il désactive l'état Invulnérable du Craqueleur 1 tour, puis l'état revient.",
+   "La quête « Lumière sur l'ombre » donne à tes personnages le sort Craquelure (1 PO) : il désactive l'état Invulnérable du Craqueleur 1 tour.",
    "Le lancer à chaque tour avec un personnage différent, et le frapper ce tour-là."
   ],
   "status": "draft"
